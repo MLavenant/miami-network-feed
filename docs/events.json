@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T21:48:31.648346+00:00",
+  "generated_at": "2026-11-28T20:44:00.579287+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 25,
+  "event_count": 23,
   "industries": [
     "hospitality",
     "sports",
@@ -578,17 +578,17 @@
   ],
   "events": [
     {
-      "id": "7598f9073327a491d3e76b7e6436116bdc3582b0",
+      "id": "5f37bfa592fbcffc20c7dc2b225ff20f46145add",
       "title": "Exclusive Wine Tasting Experience",
       "summary": "*A multi-sensory journey of flavor, aroma, and texture.*",
-      "starts_at": "2026-11-27T15:00:00-05:00",
-      "ends_at": "2026-11-27T17:30:00-05:00",
+      "starts_at": "2026-11-28T15:00:00-05:00",
+      "ends_at": "2026-11-28T17:30:00-05:00",
       "all_day": false,
       "venue": "Hakkasan Miami",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-11-27-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-11-27-6",
+      "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-11-28-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-11-28-6",
       "image_url": "https://image.resy.com/3/003/2/93714/3a62529ac81adbb946f1fecabe4cddca1a912523/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
@@ -606,15 +606,15 @@
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-11-27T21:48:00.414113+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
-      "lead_hours": -2,
+      "first_seen_at": "2026-11-28T20:43:29.300090+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
+      "lead_hours": -1,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-11-27T21:48:00.414113+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-11-27-6"
+          "seen_at": "2026-11-28T20:43:29.300090+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-11-28-6"
         }
       ]
     },
@@ -622,8 +622,8 @@
       "id": "e66eaee00649fc5316ca99405a23e798cfa5b654",
       "title": "Embers Over South Beach – A Woodfire Grill Dinner Experience",
       "summary": "Fire. Flavor. Miami nights.\n\nExperience the spirit of the Argentine asado reimagined for South Beach at Loews Miami Beach Hotel. Set beneath the palms on our poolside, oceanfront terrace, this open-flame dining experience features an expansive wood fire grill menu of prime steaks, fresh seafood and house-made sausages alongside vibrant crudos, seasonal salads and more.\n\nWith smoky flavors, handcrafted cocktails and ocean breezes setting the tone, it’s an al fresco evening designed for nights to ",
-      "starts_at": "2026-11-28T18:00:00-05:00",
-      "ends_at": "2026-11-28T20:00:00-05:00",
+      "starts_at": "2026-11-28T19:15:00-05:00",
+      "ends_at": "2026-11-28T21:15:00-05:00",
       "all_day": false,
       "venue": "Preston's Market at Loews Miami Beach Hotel",
       "neighborhood": "Miami Beach",
@@ -648,8 +648,8 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-11-27T21:48:00.414196+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
-      "lead_hours": 25,
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
+      "lead_hours": 26,
       "source_trail": [
         {
           "source_id": "resy_experiences",
@@ -662,7 +662,7 @@
     {
       "id": "28c024dfb35883bb68ae1f1293657d76b8a94697",
       "title": "Cin Cin Brunch | Bottomless Cocktails $35",
-      "summary": "This Sunday, November 29, we're open from 12pm to 3pm with two menus to choose from: our regular lunch menu and our new brunch menu. Add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. The Cin Cin Brunch is paid at the restaurant. Save the date: next Sunday, December 6, live jazz during brunch & lunch at LITO. This booking reserves your table for lu",
+      "summary": "BRUNCH LAUNCH: 15% off your check for everyone joining us for brunch this Sunday, November 29. This Sunday, November 29, we're open from 12pm to 3pm with two menus to choose from: our regular lunch menu and our new brunch menu. Add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. The Cin Cin Brunch is paid at the restaurant. Save the date: next Sunda",
       "starts_at": "2026-11-29T12:00:00-05:00",
       "ends_at": "2026-11-29T15:00:00-05:00",
       "all_day": false,
@@ -684,12 +684,12 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Lito Miami",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury + networking keywords — at Lito Miami",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-11-27T21:48:00.414258+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 43,
       "source_trail": [
         {
@@ -730,7 +730,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-11-27T21:48:00.414279+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 73,
       "source_trail": [
         {
@@ -771,7 +771,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-11-27T21:48:00.414297+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 75,
       "source_trail": [
         {
@@ -812,7 +812,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-11-27T21:48:00.414392+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 121,
       "source_trail": [
         {
@@ -820,6 +820,48 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-11-27T21:48:00.414392+00:00",
           "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-02-6"
+        }
+      ]
+    },
+    {
+      "id": "dddf25870b27d311ae7d3cd1364283a1ac42e5c5",
+      "title": "303 Studio Special Reception Presented by One Love Art",
+      "summary": "",
+      "starts_at": "2026-12-04T18:00:00-05:00",
+      "ends_at": "2026-12-04T21:00:00-05:00",
+      "all_day": false,
+      "venue": "Celia's kitchen and Social Bar",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://luma.com/ekyem6hh",
+      "rsvp_url": "https://luma.com/ekyem6hh",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/6o/f6226261-5478-40f1-b32a-95742212ffdc.png",
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality",
+        "networking"
+      ],
+      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
+      "contact_url": null,
+      "contact_email": null,
+      "ask_for": "One Love Art, Yuseph Zapata, Juan Salazar, N3XTCULTURE",
+      "score": 96,
+      "confidence": 0.9,
+      "why_it_matters": "From Luma Miami · Food & Chef — luxury / hospitality keywords — at Celia's kitchen and Social Bar",
+      "source_id": "luma_culinary_miami",
+      "source_name": "Luma Miami · Food & Chef",
+      "source_url": "https://luma.com/miami",
+      "first_seen_at": "2026-11-20T20:54:14.386257+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
+      "lead_hours": 338,
+      "source_trail": [
+        {
+          "source_id": "luma_culinary_miami",
+          "source_name": "Luma Miami · Food & Chef",
+          "seen_at": "2026-11-20T20:54:14.386257+00:00",
+          "url": "https://luma.com/ekyem6hh"
         }
       ]
     },
@@ -854,7 +896,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -862,6 +904,48 @@
           "source_name": "The Backgammon Society",
           "seen_at": "2026-11-19T21:09:27.814067+00:00",
           "url": "https://www.thebackgammonsociety.com/tournaments/miami/rare-collects-x-yellowpop-collab"
+        }
+      ]
+    },
+    {
+      "id": "216804d077f130fe5eaa2d1b6fa2ccc3d3ce16f2",
+      "title": "Frequent Seat Watch Party Episode Screening & Listening Session: Los Mirlos x Chef Anthony Verastegui @ Lulo Records",
+      "summary": "",
+      "starts_at": "2026-11-29T18:00:00-05:00",
+      "ends_at": "2026-11-29T22:00:00-05:00",
+      "all_day": false,
+      "venue": "Lulo Records Warehouse Experience",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://luma.com/l2ybkqja",
+      "rsvp_url": "https://luma.com/l2ybkqja",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/u1/4405b4a6-e225-4ac9-94dd-8b583a3486c4.png",
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality",
+        "networking"
+      ],
+      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
+      "contact_url": null,
+      "contact_email": null,
+      "ask_for": "Karen Cardenas",
+      "score": 94,
+      "confidence": 0.8,
+      "why_it_matters": "From Luma Miami · Food & Chef — at Lulo Records Warehouse Experience",
+      "source_id": "luma_culinary_miami",
+      "source_name": "Luma Miami · Food & Chef",
+      "source_url": "https://luma.com/miami",
+      "first_seen_at": "2026-11-24T22:53:48.790826+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
+      "lead_hours": 120,
+      "source_trail": [
+        {
+          "source_id": "luma_culinary_miami",
+          "source_name": "Luma Miami · Food & Chef",
+          "seen_at": "2026-11-24T22:53:48.790826+00:00",
+          "url": "https://luma.com/l2ybkqja"
         }
       ]
     },
@@ -896,7 +980,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do",
       "first_seen_at": "2026-11-27T21:48:14.023815+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 313,
       "source_trail": [
         {
@@ -904,48 +988,6 @@
           "source_name": "Faena Miami Beach",
           "seen_at": "2026-11-27T21:48:14.023815+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/chef-collective-paul-qui-x-brad-kilgore"
-        }
-      ]
-    },
-    {
-      "id": "dddf25870b27d311ae7d3cd1364283a1ac42e5c5",
-      "title": "303 Studio Special Reception Presented by One Love Art",
-      "summary": "",
-      "starts_at": "2026-12-04T18:00:00-05:00",
-      "ends_at": "2026-12-04T21:00:00-05:00",
-      "all_day": false,
-      "venue": "Celia's kitchen and Social Bar",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://luma.com/ekyem6hh",
-      "rsvp_url": "https://luma.com/ekyem6hh",
-      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/6o/f6226261-5478-40f1-b32a-95742212ffdc.png",
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality",
-        "networking"
-      ],
-      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
-      "contact_url": null,
-      "contact_email": null,
-      "ask_for": "One Love Art, Yuseph Zapata, Juan Salazar, N3XTCULTURE",
-      "score": 90,
-      "confidence": 0.9,
-      "why_it_matters": "From Luma Miami · Food & Chef — luxury / hospitality keywords — at Celia's kitchen and Social Bar",
-      "source_id": "luma_culinary_miami",
-      "source_name": "Luma Miami · Food & Chef",
-      "source_url": "https://luma.com/miami",
-      "first_seen_at": "2026-11-20T20:54:14.386257+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
-      "lead_hours": 338,
-      "source_trail": [
-        {
-          "source_id": "luma_culinary_miami",
-          "source_name": "Luma Miami · Food & Chef",
-          "seen_at": "2026-11-20T20:54:14.386257+00:00",
-          "url": "https://luma.com/ekyem6hh"
         }
       ]
     },
@@ -980,7 +1022,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -988,90 +1030,6 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-30T18:23:37.970494+00:00",
           "url": "https://miami.eater.com/maps/best-miami-cocktail-bars-guide-map"
-        }
-      ]
-    },
-    {
-      "id": "4df1a32e167532a0ca4de1783b09313f08573e73",
-      "title": "Mahjong & Mingle at Wan’s Mandarin House February 28, 2027 12:00 PM",
-      "summary": "Favorite Event Mahjong & Mingle at Wan’s Mandarin House February 28, 2027 12:00 PM",
-      "starts_at": "2027-02-28T00:00:00+00:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://sobewff.org/events/mahjong2/",
-      "rsvp_url": "https://sobewff.org/events/mahjong2/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "luxury",
-        "networking"
-      ],
-      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
-      "contact_url": "https://sobewff.org/events/",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 89,
-      "confidence": 0.8,
-      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
-      "source_id": "sobewff",
-      "source_name": "SOBEWFF",
-      "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-11-27T21:47:58.791959+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
-      "lead_hours": 2210,
-      "source_trail": [
-        {
-          "source_id": "sobewff",
-          "source_name": "SOBEWFF",
-          "seen_at": "2026-11-27T21:47:58.791959+00:00",
-          "url": "https://sobewff.org/events/mahjong2/"
-        }
-      ]
-    },
-    {
-      "id": "216804d077f130fe5eaa2d1b6fa2ccc3d3ce16f2",
-      "title": "Frequent Seat Watch Party Episode Screening & Listening Session: Los Mirlos x Chef Anthony Verastegui @ Lulo Records",
-      "summary": "",
-      "starts_at": "2026-11-29T18:00:00-05:00",
-      "ends_at": "2026-11-29T22:00:00-05:00",
-      "all_day": false,
-      "venue": "Lulo Records Warehouse Experience",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://luma.com/l2ybkqja",
-      "rsvp_url": "https://luma.com/l2ybkqja",
-      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/u1/4405b4a6-e225-4ac9-94dd-8b583a3486c4.png",
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality",
-        "networking"
-      ],
-      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
-      "contact_url": null,
-      "contact_email": null,
-      "ask_for": "Karen Cardenas",
-      "score": 88,
-      "confidence": 0.8,
-      "why_it_matters": "From Luma Miami · Food & Chef — at Lulo Records Warehouse Experience",
-      "source_id": "luma_culinary_miami",
-      "source_name": "Luma Miami · Food & Chef",
-      "source_url": "https://luma.com/miami",
-      "first_seen_at": "2026-11-24T22:53:48.790826+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
-      "lead_hours": 120,
-      "source_trail": [
-        {
-          "source_id": "luma_culinary_miami",
-          "source_name": "Luma Miami · Food & Chef",
-          "seen_at": "2026-11-24T22:53:48.790826+00:00",
-          "url": "https://luma.com/l2ybkqja"
         }
       ]
     },
@@ -1106,7 +1064,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814673+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 1490,
       "source_trail": [
         {
@@ -1114,47 +1072,6 @@
           "source_name": "The Backgammon Society",
           "seen_at": "2026-11-19T21:09:27.814673+00:00",
           "url": "https://www.thebackgammonsociety.com/tournaments/miami/soho-beach-house-27"
-        }
-      ]
-    },
-    {
-      "id": "76ca026683628e7f7731fd0e58200e63a68d6314",
-      "title": "Wyclef Jean and Lauryn Hill Are Turning The Score Into an Art Show at Art Basel",
-      "summary": "Wyclef Jean and Lauryn Hill reunite to celebrate 30 years of The Score at Faena Forum on December 5 for The Fourth Space during Art Basel. The post Wyclef Jean and Lauryn Hill Are Turning The Score Into an Art Show at Art Basel appeared first on Haute Living .",
-      "starts_at": null,
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://hauteliving.com/2026/11/wyclef-jean-lauryn-hill-reunite-art-basel-miami-the-fourth-space/803335/",
-      "rsvp_url": "https://hauteliving.com/2026/11/wyclef-jean-lauryn-hill-reunite-art-basel-miami-the-fourth-space/803335/",
-      "image_url": null,
-      "access": "public",
-      "industry": "art_fashion",
-      "categories": [
-        "editorial",
-        "luxury"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://hauteliving.com/2026/11/wyclef-jean-lauryn-hill-reunite-art-basel-miami-the-fourth-space/803335/",
-      "contact_email": null,
-      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
-      "score": 84,
-      "confidence": 0.6,
-      "why_it_matters": "Early editorial signal from Haute Living — luxury + networking keywords",
-      "source_id": "haute_living",
-      "source_name": "Haute Living",
-      "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-11-20T20:54:10.479947+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
-      "lead_hours": null,
-      "source_trail": [
-        {
-          "source_id": "haute_living",
-          "source_name": "Haute Living",
-          "seen_at": "2026-11-20T20:54:10.479947+00:00",
-          "url": "https://hauteliving.com/2026/11/wyclef-jean-lauryn-hill-reunite-art-basel-miami-the-fourth-space/803335/"
         }
       ]
     },
@@ -1189,7 +1106,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1230,7 +1147,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-11-22T20:06:38.766948+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1271,7 +1188,7 @@
       "source_name": "The Bass",
       "source_url": "https://thebass.org/events/?ical=1",
       "first_seen_at": "2026-10-26T19:00:25.816750+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 896,
       "source_trail": [
         {
@@ -1312,7 +1229,7 @@
       "source_name": "World Red Eye",
       "source_url": "https://worldredeye.com/feed/",
       "first_seen_at": "2026-11-24T22:53:42.616511+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1353,7 +1270,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:00.507875+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 91,
       "source_trail": [
         {
@@ -1394,7 +1311,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:01.652317+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 139,
       "source_trail": [
         {
@@ -1402,6 +1319,47 @@
           "source_name": "The Standard Spa Miami Beach",
           "seen_at": "2026-11-27T21:48:01.652317+00:00",
           "url": "https://www.standardhotels.com/miami/happenings/kasiopya-pop-up"
+        }
+      ]
+    },
+    {
+      "id": "4b8c9b4e9fdbdd4f9eb1845614b7f2499edceeb7",
+      "title": "Pop-Up with Bather",
+      "summary": "Meet Bather, a menswear brand making swim trunks worth wearing beyond the pool. Designed for travel and everyday life, its signature swimwear pairs contemporary prints with an exceptionally soft liner and quick-drying fabric.",
+      "starts_at": "2026-12-05T12:00:00-05:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "The Standard Spa Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.standardhotels.com/miami/happenings/bather-pop-up",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/bather-pop-up",
+      "image_url": null,
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury"
+      ],
+      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
+      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+      "contact_email": "MiamiEvents@StandardMiami.com",
+      "ask_for": "The Standard Miami Events Team or Spa Concierge",
+      "score": 68,
+      "confidence": 0.9,
+      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
+      "source_id": "the_standard_miami",
+      "source_name": "The Standard Spa Miami Beach",
+      "source_url": "https://www.standardhotels.com/happenings",
+      "first_seen_at": "2026-11-27T21:48:02.943877+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
+      "lead_hours": 187,
+      "source_trail": [
+        {
+          "source_id": "the_standard_miami",
+          "source_name": "The Standard Spa Miami Beach",
+          "seen_at": "2026-11-27T21:48:02.943877+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/bather-pop-up"
         }
       ]
     },
@@ -1436,7 +1394,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-11-20T20:54:15.497986+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 266,
       "source_trail": [
         {
@@ -1444,47 +1402,6 @@
           "source_name": "Backgammon Social Miami",
           "seen_at": "2026-11-20T20:54:15.497986+00:00",
           "url": "https://posh.vip/e/the-art-of-play"
-        }
-      ]
-    },
-    {
-      "id": "4b8c9b4e9fdbdd4f9eb1845614b7f2499edceeb7",
-      "title": "Pop-Up with Bather",
-      "summary": "Meet Bather, a menswear brand making swim trunks worth wearing beyond the pool. Designed for travel and everyday life, its signature swimwear pairs contemporary prints with an exceptionally soft liner and quick-drying fabric.",
-      "starts_at": "2026-12-05T12:00:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "The Standard Spa Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/bather-pop-up",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/bather-pop-up",
-      "image_url": null,
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury"
-      ],
-      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
-      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
-      "contact_email": "MiamiEvents@StandardMiami.com",
-      "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 62,
-      "confidence": 0.9,
-      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
-      "source_id": "the_standard_miami",
-      "source_name": "The Standard Spa Miami Beach",
-      "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-11-27T21:48:02.943877+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
-      "lead_hours": 187,
-      "source_trail": [
-        {
-          "source_id": "the_standard_miami",
-          "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-11-27T21:48:02.943877+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/bather-pop-up"
         }
       ]
     },
@@ -1518,7 +1435,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:04.248127+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1559,7 +1476,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:05.414763+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 523,
       "source_trail": [
         {
@@ -1600,7 +1517,7 @@
       "source_name": "Beacon Council RSS",
       "source_url": "https://www.beaconcouncil.com/events/feed/",
       "first_seen_at": "2026-11-09T22:50:53.261145+00:00",
-      "last_seen_at": "2026-11-27T21:48:16.529306+00:00",
+      "last_seen_at": "2026-11-28T20:43:45.370465+00:00",
       "lead_hours": 754,
       "source_trail": [
         {
