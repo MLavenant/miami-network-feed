@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T03:31:21.810001+00:00",
+  "generated_at": "2026-12-02T11:33:01.381959+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 25,
+  "event_count": 26,
   "industries": [
     "hospitality",
     "sports",
@@ -106,6 +106,28 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "b2aceffff057e169",
+      "name": "David Martin",
+      "role": "Chief Executive Officer",
+      "organization": "Terra",
+      "industry": "real_estate",
+      "priority": 100,
+      "mentions": 14,
+      "event_count": 2,
+      "why_connect": "Chief Executive Officer at Terra; explicitly named in public coverage of 2 curated Miami event(s).",
+      "how_to_connect": "Use Terra's official business route or the host/sponsor of the sourced event for a warm introduction.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/11/miami-design-district-craig-robins-collection-opening-2026/"
+      ],
+      "event_titles": [
+        "Miami Design District: Craig Robins Collection Opening 2026",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "7ad2ac04fb8f4c31",
       "name": "Cristiano Buono",
       "role": "General Manager",
@@ -138,26 +160,6 @@
       "event_count": 1,
       "why_connect": "Founder at World Red Eye; explicitly named in public coverage of 1 curated Miami event(s).",
       "how_to_connect": "Use World Red Eye's official contact/editorial route or a WRE-hosted event; reference the specific coverage where he was host.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "b2aceffff057e169",
-      "name": "David Martin",
-      "role": "Chief Executive Officer",
-      "organization": "Terra",
-      "industry": "real_estate",
-      "priority": 95,
-      "mentions": 13,
-      "event_count": 1,
-      "why_connect": "Chief Executive Officer at Terra; explicitly named in public coverage of 1 curated Miami event(s).",
-      "how_to_connect": "Use Terra's official business route or the host/sponsor of the sourced event for a warm introduction.",
       "source_name": "World Red Eye",
       "source_urls": [
         "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
@@ -248,6 +250,30 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "0aafbb1c1075f1b9",
+      "name": "Craig Robins",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 79,
+      "mentions": 12,
+      "event_count": 3,
+      "why_connect": "Published in 12 World Red Eye caption(s) across 3 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/11/miami-design-district-craig-robins-collection-opening-2026/",
+        "https://worldredeye.com/2026/11/craig-robins-collection-2026-dinner-at-mother-wolf/",
+        "https://worldredeye.com/2026/11/miami-design-district-experience-club-at-the-moore/"
+      ],
+      "event_titles": [
+        "Craig Robins Collection 2026 Dinner at Mother Wolf Miami",
+        "Miami Design District: Craig Robins Collection Opening 2026",
+        "Miami Design District: Experience Club at The Moore"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "89ccb324ad259d27",
       "name": "Violet Camacho",
       "role": "Recurring name in curated event coverage",
@@ -268,6 +294,28 @@
         "Delano Miami Beach Ribbon Cutting",
         "Delano Residences Miami Launch",
         "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "c8c4a71bc87910cd",
+      "name": "Elias Crespin",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 78,
+      "mentions": 38,
+      "event_count": 2,
+      "why_connect": "Published in 38 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/11/elias-crespin-suspended-geometries-opening-reception-at-ascaso-gallery/",
+        "https://worldredeye.com/2026/11/breakfast-with-artist-elias-crespin-at-ascaso-gallery/"
+      ],
+      "event_titles": [
+        "Breakfast with Artist Elias Crespin at Ascaso Gallery",
+        "Elias Crespin: Suspended Geometries – Opening Reception at Ascaso Gallery"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
@@ -316,52 +364,52 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "8b2cf2d1d0ffef54",
-      "name": "Bill Spector",
+      "id": "a02d25644cd5f586",
+      "name": "Jeffrey Deitch",
       "role": "Recurring name in curated event coverage",
       "organization": "Miami luxury and industry network",
       "industry": "hospitality",
-      "priority": 73,
-      "mentions": 7,
+      "priority": 78,
+      "mentions": 12,
       "event_count": 2,
-      "why_connect": "Published in 7 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "why_connect": "Published in 12 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
       "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
       "source_name": "World Red Eye",
       "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/11/gold-standard-sushi-friends-family-opening/"
+        "https://worldredeye.com/2026/11/craig-robins-collection-2026-dinner-at-mother-wolf/",
+        "https://worldredeye.com/2026/11/miami-design-district-jeffrey-deitch-x-urs-fischer-opening-reception/"
       ],
       "event_titles": [
-        "Gold Standard Sushi Friends & Family Opening",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+        "Craig Robins Collection 2026 Dinner at Mother Wolf Miami",
+        "Miami Design District: Jeffrey Deitch x Urs Fischer Opening Reception"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "1b324fd35bdb1450",
-      "name": "Andre Sakhai",
+      "id": "efd378809d7a61e2",
+      "name": "Solita Cohen",
       "role": "Recurring name in curated event coverage",
       "organization": "Miami luxury and industry network",
       "industry": "hospitality",
-      "priority": 72,
-      "mentions": 6,
+      "priority": 74,
+      "mentions": 8,
       "event_count": 2,
-      "why_connect": "Published in 6 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "why_connect": "Published in 8 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
       "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
       "source_name": "World Red Eye",
       "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/11/dorsia-presents-art-basel-miami-beach-welcome-dinner-at-the-joyce/"
+        "https://worldredeye.com/2026/11/elias-crespin-suspended-geometries-opening-reception-at-ascaso-gallery/",
+        "https://worldredeye.com/2026/11/breakfast-with-artist-elias-crespin-at-ascaso-gallery/"
       ],
       "event_titles": [
-        "Dorsia Presents Art Basel Miami Beach Welcome Dinner at The Joyce",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+        "Breakfast with Artist Elias Crespin at Ascaso Gallery",
+        "Elias Crespin: Suspended Geometries – Opening Reception at Ascaso Gallery"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "ef9b9ed7a632070a",
-      "name": "Tal Sakhai",
+      "id": "1289aa133ba8fa88",
+      "name": "Antonio J. Ascaso",
       "role": "Recurring name in curated event coverage",
       "organization": "Miami luxury and industry network",
       "industry": "hospitality",
@@ -372,12 +420,34 @@
       "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
       "source_name": "World Red Eye",
       "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/11/dorsia-presents-art-basel-miami-beach-welcome-dinner-at-the-joyce/"
+        "https://worldredeye.com/2026/11/elias-crespin-suspended-geometries-opening-reception-at-ascaso-gallery/",
+        "https://worldredeye.com/2026/11/breakfast-with-artist-elias-crespin-at-ascaso-gallery/"
       ],
       "event_titles": [
-        "Dorsia Presents Art Basel Miami Beach Welcome Dinner at The Joyce",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+        "Breakfast with Artist Elias Crespin at Ascaso Gallery",
+        "Elias Crespin: Suspended Geometries – Opening Reception at Ascaso Gallery"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "2083d712a3a28f7a",
+      "name": "Jeff Zalaznick",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 69,
+      "mentions": 3,
+      "event_count": 2,
+      "why_connect": "Published in 3 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/11/miami-design-district-craig-robins-collection-opening-2026/",
+        "https://worldredeye.com/2026/11/craig-robins-collection-2026-dinner-at-mother-wolf/"
+      ],
+      "event_titles": [
+        "Craig Robins Collection 2026 Dinner at Mother Wolf Miami",
+        "Miami Design District: Craig Robins Collection Opening 2026"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
@@ -422,6 +492,26 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "be4573ba7fda4507",
+      "name": "Alex Gartenfeld",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 69,
+      "mentions": 12,
+      "event_count": 1,
+      "why_connect": "Published in 12 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/11/breakfast-with-artist-elias-crespin-at-ascaso-gallery/"
+      ],
+      "event_titles": [
+        "Breakfast with Artist Elias Crespin at Ascaso Gallery"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "930a03f4a73a1c18",
       "name": "Jay Parker",
       "role": "Recurring name in curated event coverage",
@@ -462,209 +552,51 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "bbb1369e336dfd3f",
-      "name": "Alejandra Castillo",
+      "id": "eacbd04b29e69871",
+      "name": "John Butler",
       "role": "Recurring name in curated event coverage",
       "organization": "Miami luxury and industry network",
       "industry": "hospitality",
       "priority": 68,
-      "mentions": 11,
-      "event_count": 1,
-      "why_connect": "Published in 11 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "mentions": 2,
+      "event_count": 2,
+      "why_connect": "Published in 2 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
       "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
       "source_name": "World Red Eye",
       "source_urls": [
-        "https://worldredeye.com/2026/04/delano-residences-miami-launch/"
+        "https://worldredeye.com/2026/11/miami-design-district-craig-robins-collection-opening-2026/",
+        "https://worldredeye.com/2026/11/craig-robins-collection-2026-dinner-at-mother-wolf/"
       ],
       "event_titles": [
-        "Delano Residences Miami Launch"
+        "Craig Robins Collection 2026 Dinner at Mother Wolf Miami",
+        "Miami Design District: Craig Robins Collection Opening 2026"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "45a12898bc683ec2",
-      "name": "Jon Paul Pérez",
+      "id": "1f7cf39280ad1e91",
+      "name": "Lucas Boccheciampe",
       "role": "Recurring name in curated event coverage",
       "organization": "Miami luxury and industry network",
       "industry": "hospitality",
-      "priority": 67,
-      "mentions": 10,
-      "event_count": 1,
-      "why_connect": "Published in 10 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "priority": 68,
+      "mentions": 2,
+      "event_count": 2,
+      "why_connect": "Published in 2 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
       "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
       "source_name": "World Red Eye",
       "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+        "https://worldredeye.com/2026/04/delano-residences-miami-launch/",
+        "https://worldredeye.com/2026/11/elias-crespin-suspended-geometries-opening-reception-at-ascaso-gallery/"
       ],
       "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "28e2cd833e686a11",
-      "name": "Kobi Karp",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 67,
-      "mentions": 10,
-      "event_count": 1,
-      "why_connect": "Published in 10 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "ac8585c20fee65bb",
-      "name": "Verónica Gorson",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 67,
-      "mentions": 10,
-      "event_count": 1,
-      "why_connect": "Published in 10 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/04/delano-residences-miami-launch/"
-      ],
-      "event_titles": [
-        "Delano Residences Miami Launch"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "4442c07fbb3b2533",
-      "name": "Robert Rivani",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 66,
-      "mentions": 9,
-      "event_count": 1,
-      "why_connect": "Published in 9 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "4ef0d988fe48ffde",
-      "name": "Daniel De La Vega",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 65,
-      "mentions": 8,
-      "event_count": 1,
-      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+        "Delano Residences Miami Launch",
+        "Elias Crespin: Suspended Geometries – Opening Reception at Ascaso Gallery"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     }
   ],
   "events": [
-    {
-      "id": "254268b6b394f90fed60f5b9a9d0011b9ef0145c",
-      "title": "The Art of the Season: Miami Art Week Tasting Menu at Le Jardinier",
-      "summary": "**Tuesday, December 1st**\n**6PM - 9:30PM**\n**$190 per person plus Tax & Gratuity**\n\nCelebrate Miami Art Week at Michelin-starred Le Jardinier Miami from Monday, November 30th through Sunday, December 6th, with a 5-course tasting menu from Executive Chef James Friedberg and Chef de Cuisine Mario da Silva. Through color and flavor contrast, each art-inspired dish unfolds as part of a sequence of fall and winter creations.\n\nThe evening closes with the “Chef’s Kiss” from Executive Pastry Chef Salvat",
-      "starts_at": "2026-12-01T18:00:00-05:00",
-      "ends_at": "2026-12-01T20:00:00-05:00",
-      "all_day": false,
-      "venue": "Le Jardinier Miami",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/the-art-of-the-season-miami-art-week-tasting-menu-at-le-jardinier-2026-12-01-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/the-art-of-the-season-miami-art-week-tasting-menu-at-le-jardinier-2026-12-01-6",
-      "image_url": "https://image.resy.com/3/003/2/35005/123f2a5f37f0ab93290aacc9f9900fe18f44254c/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Le Jardinier Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-01T03:30:48.030907+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": 19,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-01T03:30:48.030907+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/the-art-of-the-season-miami-art-week-tasting-menu-at-le-jardinier-2026-12-01-6"
-        }
-      ]
-    },
-    {
-      "id": "24c7475245cccd4dc8098062b7dd2527ebfb8cce",
-      "title": "The Art Of Wine Making- An Evening With the Wines of Gaja",
-      "summary": "Join us at La Sponda for an extraordinary evening celebrating the legacy and craftsmanship of Gaja, one of Italy’s most prestigious wine estates. Experience an elegant multi-course culinary journey inspired by the flavors of Italy, thoughtfully paired with an exceptional selection of Gaja wines. From the vibrant expressions of Tuscany to the celebrated vineyards of Piedmont, each pairing reveals the character, heritage, and artistry behind these remarkable wines. An intimate evening where Italia",
-      "starts_at": "2026-12-01T19:00:00-05:00",
-      "ends_at": "2026-12-01T20:30:00-05:00",
-      "all_day": false,
-      "venue": "La Sponda Ristorante & Grill",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/the-art-of-wine-making-an-evening-with-the-wines-of-gaja-2026-12-01-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/the-art-of-wine-making-an-evening-with-the-wines-of-gaja-2026-12-01-6",
-      "image_url": "https://image.resy.com/3/003/2/99006/28d96e4b1895e6dacbf5d7db18255005c264a921/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at La Sponda Ristorante & Grill",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-01T03:30:48.030953+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": 20,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-01T03:30:48.030953+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/the-art-of-wine-making-an-evening-with-the-wines-of-gaja-2026-12-01-6"
-        }
-      ]
-    },
     {
       "id": "a8287ad9a784582aef919943dd5259d6a7c8ff3d",
       "title": "Casa Malka x Gabe Curry Art Basel at Bay Club",
@@ -695,7 +627,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-01T03:30:48.030983+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 42,
       "source_trail": [
         {
@@ -707,18 +639,18 @@
       ]
     },
     {
-      "id": "c2ae3a65359547a1ddf950c404222f90c9522694",
-      "title": "Pasta Omakase",
-      "summary": "Pasta Omakase continues! A collection of specialty crudos and pastas. Brought to you by chefs Mike Pirolo & Trevor Zwaan.\n\nBar seating only. Begins promptly at 6:30 PM. We are unfortunately not able to modify this menu.",
-      "starts_at": "2026-12-02T18:30:00-05:00",
-      "ends_at": "2026-12-02T21:00:00-05:00",
+      "id": "ed35c0ff60839a8d36bada6ddd168f175e8d0ae5",
+      "title": "The Art of the Season: Miami Art Week Tasting Menu at Le Jardinier",
+      "summary": "**Wednesday, December 2nd**\n**6PM - 9:30PM**\n**$190 per person plus Tax & Gratuity**\n\nCelebrate Miami Art Week at Michelin-starred Le Jardinier Miami from Monday, November 30th through Sunday, December 6th, with a 5-course tasting menu from Executive Chef James Friedberg and Chef de Cuisine Mario da Silva. Through color and flavor contrast, each art-inspired dish unfolds as part of a sequence of fall and winter creations.\n\nThe evening closes with the “Chef’s Kiss” from Executive Pastry Chef Salv",
+      "starts_at": "2026-12-02T18:00:00-05:00",
+      "ends_at": "2026-12-02T20:00:00-05:00",
       "all_day": false,
-      "venue": "Macchialina Taverna Rustica",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-02-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-02-6",
-      "image_url": "https://image.resy.com/3/003/2/8803/91bd5e3f2a032ba4699878d704328000b38e03c9/jpg/640x360",
+      "venue": "Le Jardinier Miami",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/the-art-of-the-season-miami-art-week-tasting-menu-at-le-jardinier-2026-12-02-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/the-art-of-the-season-miami-art-week-tasting-menu-at-le-jardinier-2026-12-02-6",
+      "image_url": "https://image.resy.com/3/003/2/35005/123f2a5f37f0ab93290aacc9f9900fe18f44254c/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
       "categories": [
@@ -731,19 +663,19 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Macchialina Taverna Rustica",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Le Jardinier Miami",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-11-27T21:48:00.414392+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": 121,
+      "first_seen_at": "2026-12-02T11:32:28.343007+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 11,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-11-27T21:48:00.414392+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-02-6"
+          "seen_at": "2026-12-02T11:32:28.343007+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/the-art-of-the-season-miami-art-week-tasting-menu-at-le-jardinier-2026-12-02-6"
         }
       ]
     },
@@ -777,7 +709,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-11-29T21:07:44.100677+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 74,
       "source_trail": [
         {
@@ -818,7 +750,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-11-29T21:07:44.100696+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 75,
       "source_trail": [
         {
@@ -826,6 +758,88 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-11-29T21:07:44.100696+00:00",
           "url": "https://resy.com/cities/miami-fl/events/the-art-of-napa-cabernet-a-schrader-cellars-wine-dinner-2026-12-02-6"
+        }
+      ]
+    },
+    {
+      "id": "c2ae3a65359547a1ddf950c404222f90c9522694",
+      "title": "Pasta Omakase",
+      "summary": "Pasta Omakase continues! A collection of specialty crudos and pastas. Brought to you by chefs Mike Pirolo & Trevor Zwaan.\n\nBar seating only. Begins promptly at 6:30 PM. We are unfortunately not able to modify this menu.",
+      "starts_at": "2026-12-02T21:00:00-05:00",
+      "ends_at": "2026-12-02T22:30:00-05:00",
+      "all_day": false,
+      "venue": "Macchialina Taverna Rustica",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-02-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-02-6",
+      "image_url": "https://image.resy.com/3/003/2/8803/91bd5e3f2a032ba4699878d704328000b38e03c9/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Macchialina Taverna Rustica",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-11-27T21:48:00.414392+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 124,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-11-27T21:48:00.414392+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-02-6"
+        }
+      ]
+    },
+    {
+      "id": "d4f8546f21df58ec414be030fcc9baabf8d19a8f",
+      "title": "Sexy Fish X Sara Shakeel presents The Crystal Zen Garden",
+      "summary": "Join Sexy Fish Miami on Thursday, December 3rd, from 6PM–8PM for an exclusive unveiling event with internationally renowned artist Sara Shakeel, marking her Miami Art Week debut. Be among the first to experience The Crystal Zen Garden, Beneath the Sea, a breathtaking crystal-inspired installation featuring a dazzling crystallized bonsai tree. Enjoy an exclusive meet-and-greet with the artist and discover a specialty Sara Shakeel-inspired cocktail created for the collaboration. Each ticket includ",
+      "starts_at": "2026-12-03T18:00:00-05:00",
+      "ends_at": "2026-12-03T20:00:00-05:00",
+      "all_day": false,
+      "venue": "Sexy Fish - Miami",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/sexy-fish-x-sara-shakeel-presents-the-crystal-zen-garden-2026-12-03-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/sexy-fish-x-sara-shakeel-presents-the-crystal-zen-garden-2026-12-03-6",
+      "image_url": "https://image.resy.com/3/003/2/69602/5a440530a7d4d94a6e145bf4d016d52cf3f15172/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Sexy Fish - Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-02T11:32:28.343093+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 35,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-02T11:32:28.343093+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/sexy-fish-x-sara-shakeel-presents-the-crystal-zen-garden-2026-12-03-6"
         }
       ]
     },
@@ -860,7 +874,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -872,43 +886,44 @@
       ]
     },
     {
-      "id": "f214ce379eedf059f95ec2af1729aefa33150424",
-      "title": "Dorsia Presents Art Basel Miami Beach Welcome Dinner at The Joyce",
-      "summary": "Miami Beach, FL - November 29, 2026 - Art Basel CEO Noah Horowitz, Dorsia founder and CEO Marc Lotenberg, and Spicy Hospitality Group’s Andre Sakhai hosted artists, collectors and friends at The Joyce ahead of the fair’s opening. Artists, collectors and friends of the fair gathered at The Joyce, Spicy Hospitality Group’s steakhouse on Española Way, for the first of Dorsia’s events during Art Basel week in Miami Beach",
-      "starts_at": null,
-      "ends_at": null,
+      "id": "b50e7ba11cc3ea9b1d5db314e4f3c022b475eadc",
+      "title": "New Year's Eve Omakase at El Secreto Omakase",
+      "summary": "An exclusive 15-course omakase dining experience at El Secreto Omakase, Faena Miami Beach, with a curated selection of fine beverage pairings and the midnight fireworks display.",
+      "starts_at": "2026-12-31T00:00:00+00:00",
+      "ends_at": "2027-01-01T00:00:00+00:00",
       "all_day": false,
-      "venue": "",
+      "venue": "El Secreto Omakase at Faena Miami Beach",
       "neighborhood": "Miami Beach",
-      "city": "Miami",
-      "url": "https://worldredeye.com/2026/11/dorsia-presents-art-basel-miami-beach-welcome-dinner-at-the-joyce/",
-      "rsvp_url": "https://worldredeye.com/2026/11/dorsia-presents-art-basel-miami-beach-welcome-dinner-at-the-joyce/",
-      "image_url": null,
+      "city": "Miami Beach",
+      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
       "access": "public",
-      "industry": "culinary",
+      "industry": "hospitality",
       "categories": [
-        "editorial",
+        "hospitality",
+        "luxury",
         "nightlife"
       ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://worldredeye.com/2026/11/dorsia-presents-art-basel-miami-beach-welcome-dinner-at-the-joyce/",
+      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
+      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
       "contact_email": null,
-      "ask_for": "The host or sponsor named in the World Red Eye article",
+      "ask_for": "Faena Miami Beach",
       "score": 100,
-      "confidence": 0.6,
-      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — luxury + networking keywords",
-      "source_id": "world_red_eye",
-      "source_name": "World Red Eye",
-      "source_url": "https://worldredeye.com/feed/",
-      "first_seen_at": "2026-12-01T03:30:40.745042+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": null,
+      "confidence": 0.98,
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at El Secreto Omakase at Faena Miami Beach",
+      "source_id": "faena",
+      "source_name": "Faena Miami Beach",
+      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 684,
       "source_trail": [
         {
-          "source_id": "world_red_eye",
-          "source_name": "World Red Eye",
-          "seen_at": "2026-12-01T03:30:40.745042+00:00",
-          "url": "https://worldredeye.com/2026/11/dorsia-presents-art-basel-miami-beach-welcome-dinner-at-the-joyce/"
+          "source_id": "faena",
+          "source_name": "Faena Miami Beach",
+          "seen_at": "2026-12-02T11:32:23.704518+00:00",
+          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
         }
       ]
     },
@@ -943,7 +958,7 @@
       "source_name": "Luma Miami · Food & Chef",
       "source_url": "https://luma.com/miami",
       "first_seen_at": "2026-11-20T20:54:14.386257+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 338,
       "source_trail": [
         {
@@ -955,43 +970,44 @@
       ]
     },
     {
-      "id": "38c75ed037491843ca72231627c246b7704bd711",
-      "title": "Gold Standard Sushi Friends & Family Opening",
-      "summary": "Miami Beach, FL - November 27, 2026 - Gold Standard’s newest residency had a friends and family opening night at 2201 Collins Ave. The restaurant will be opening to the public Wednesday Dec 2nd, from Wednesday-Sunday with omakase seatings at 5pm, 7pm and 9pm. The post Gold Standard Sushi Friends & Family Opening appeared first on World Red Eye .",
-      "starts_at": null,
-      "ends_at": null,
+      "id": "254bf74f7aca362f30bf2150732814d3badc2d5e",
+      "title": "Creator Dinner Party - Miami",
+      "summary": "",
+      "starts_at": "2026-12-02T19:00:00-05:00",
+      "ends_at": "2026-12-02T21:00:00-05:00",
       "all_day": false,
-      "venue": "",
+      "venue": "Miami Beach, FL",
       "neighborhood": "Miami Beach",
-      "city": "Miami",
-      "url": "https://worldredeye.com/2026/11/gold-standard-sushi-friends-family-opening/",
-      "rsvp_url": "https://worldredeye.com/2026/11/gold-standard-sushi-friends-family-opening/",
-      "image_url": null,
+      "city": "Miami Beach",
+      "url": "https://luma.com/yrx7x029",
+      "rsvp_url": "https://luma.com/yrx7x029",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xj/ba539b61-96fa-4d58-ae80-a622e176cae7.png",
       "access": "public",
       "industry": "culinary",
       "categories": [
-        "editorial",
-        "nightlife"
+        "culinary",
+        "hospitality",
+        "networking"
       ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://worldredeye.com/2026/11/gold-standard-sushi-friends-family-opening/",
+      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
+      "contact_url": null,
       "contact_email": null,
-      "ask_for": "The host or sponsor named in the World Red Eye article",
-      "score": 96,
-      "confidence": 0.6,
-      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — luxury + networking keywords",
-      "source_id": "world_red_eye",
-      "source_name": "World Red Eye",
-      "source_url": "https://worldredeye.com/feed/",
-      "first_seen_at": "2026-12-01T03:30:40.753921+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": null,
+      "ask_for": "unofficials, unofficials.club, Melina Bozic",
+      "score": 94,
+      "confidence": 0.8,
+      "why_it_matters": "From Luma Miami · Food & Chef — at Miami Beach, FL",
+      "source_id": "luma_culinary_miami",
+      "source_name": "Luma Miami · Food & Chef",
+      "source_url": "https://luma.com/miami",
+      "first_seen_at": "2026-12-01T03:30:47.547528+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 44,
       "source_trail": [
         {
-          "source_id": "world_red_eye",
-          "source_name": "World Red Eye",
-          "seen_at": "2026-12-01T03:30:40.753921+00:00",
-          "url": "https://worldredeye.com/2026/11/gold-standard-sushi-friends-family-opening/"
+          "source_id": "luma_culinary_miami",
+          "source_name": "Luma Miami · Food & Chef",
+          "seen_at": "2026-12-01T03:30:47.547528+00:00",
+          "url": "https://luma.com/yrx7x029"
         }
       ]
     },
@@ -1026,7 +1042,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do",
       "first_seen_at": "2026-11-27T21:48:14.023815+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 313,
       "source_trail": [
         {
@@ -1034,6 +1050,48 @@
           "source_name": "Faena Miami Beach",
           "seen_at": "2026-11-27T21:48:14.023815+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/chef-collective-paul-qui-x-brad-kilgore"
+        }
+      ]
+    },
+    {
+      "id": "b507841f59d77c04c0a930944ec2cdfcbbf528c0",
+      "title": "Christmas Eve at Los Fuegos by Francis Mallmann",
+      "summary": "Christmas Eve dinner at Los Fuegos by Francis Mallmann, Faena Miami Beach, with wood-fired holiday specialties including Moulard Duck Breast, Branzino à la Plancha and Wood-Fired Lamb Saddle, finished with the Sweet Winter Wonderland Sampler of holiday desserts.",
+      "starts_at": "2026-12-24T00:00:00+00:00",
+      "ends_at": "2026-12-24T00:00:00+00:00",
+      "all_day": false,
+      "venue": "Los Fuegos by Francis Mallmann at Faena Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/DSC_1571.jpg?h=58c8a5e7&amp;itok=MBCC1xoZ",
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury",
+        "nightlife"
+      ],
+      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
+      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "contact_email": null,
+      "ask_for": "Faena Miami Beach",
+      "score": 91,
+      "confidence": 0.98,
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Los Fuegos by Francis Mallmann at Faena Miami Beach",
+      "source_id": "faena",
+      "source_name": "Faena Miami Beach",
+      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 516,
+      "source_trail": [
+        {
+          "source_id": "faena",
+          "source_name": "Faena Miami Beach",
+          "seen_at": "2026-12-02T11:32:23.001234+00:00",
+          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
         }
       ]
     },
@@ -1068,7 +1126,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1076,48 +1134,6 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-30T18:23:37.970494+00:00",
           "url": "https://miami.eater.com/maps/best-miami-cocktail-bars-guide-map"
-        }
-      ]
-    },
-    {
-      "id": "254bf74f7aca362f30bf2150732814d3badc2d5e",
-      "title": "Creator Dinner Party - Miami",
-      "summary": "",
-      "starts_at": "2026-12-02T19:00:00-05:00",
-      "ends_at": "2026-12-02T21:00:00-05:00",
-      "all_day": false,
-      "venue": "Miami Beach, FL",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://luma.com/yrx7x029",
-      "rsvp_url": "https://luma.com/yrx7x029",
-      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xj/ba539b61-96fa-4d58-ae80-a622e176cae7.png",
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality",
-        "networking"
-      ],
-      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
-      "contact_url": null,
-      "contact_email": null,
-      "ask_for": "unofficials, unofficials.club, Melina Bozic",
-      "score": 88,
-      "confidence": 0.8,
-      "why_it_matters": "From Luma Miami · Food & Chef — at Miami Beach, FL",
-      "source_id": "luma_culinary_miami",
-      "source_name": "Luma Miami · Food & Chef",
-      "source_url": "https://luma.com/miami",
-      "first_seen_at": "2026-12-01T03:30:47.547528+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": 44,
-      "source_trail": [
-        {
-          "source_id": "luma_culinary_miami",
-          "source_name": "Luma Miami · Food & Chef",
-          "seen_at": "2026-12-01T03:30:47.547528+00:00",
-          "url": "https://luma.com/yrx7x029"
         }
       ]
     },
@@ -1152,7 +1168,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-01T03:30:53.113903+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 380,
       "source_trail": [
         {
@@ -1194,7 +1210,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1202,6 +1218,47 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-12T21:28:12.732047+00:00",
           "url": "https://miami.eater.com/maps/miami-best-restaurants-38"
+        }
+      ]
+    },
+    {
+      "id": "67a0c9f409acf0f28068b99af2c1cdfdcf605f7c",
+      "title": "Annual YoungArts Miami Art Week Dinner in Partnership with Crystal Bridges",
+      "summary": "Miami, FL - November 30, 2026 - YoungArts kicked off Miami Art Week last night with its annual private dinner on the YoungArts Plaza, co-hosted by YoungArts Board Chair Sarah Arison and Chairperson of Crystal Bridges Museum of American Art Olivia Walton, in partnership with Crystal Bridges. Celebrating YoungArts’ 45th anniversary season, the evening highlighted both institutions’ shared commitment to supporting artis",
+      "starts_at": null,
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://worldredeye.com/2026/11/69th-annual-vizcaya-ball-a-living-work-of-art-step-inside-the-masterpiece/",
+      "rsvp_url": "https://worldredeye.com/2026/11/69th-annual-vizcaya-ball-a-living-work-of-art-step-inside-the-masterpiece/",
+      "image_url": null,
+      "access": "invitation-only",
+      "industry": "culinary",
+      "categories": [
+        "editorial",
+        "nightlife"
+      ],
+      "access_tip": "No public RSVP is listed. Follow the official organizer and venue, join their newsletter, then request a host, member, concierge or PR introduction. Never use unofficial ticket links.",
+      "contact_url": "https://worldredeye.com/2026/11/69th-annual-vizcaya-ball-a-living-work-of-art-step-inside-the-masterpiece/",
+      "contact_email": null,
+      "ask_for": "The host or sponsor named in the World Red Eye article",
+      "score": 80,
+      "confidence": 0.6,
+      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — invitation-only access — luxury / hospitality keywords",
+      "source_id": "world_red_eye",
+      "source_name": "World Red Eye",
+      "source_url": "https://worldredeye.com/feed/",
+      "first_seen_at": "2026-12-02T11:32:20.134926+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": null,
+      "source_trail": [
+        {
+          "source_id": "world_red_eye",
+          "source_name": "World Red Eye",
+          "seen_at": "2026-12-02T11:32:20.134926+00:00",
+          "url": "https://worldredeye.com/2026/11/69th-annual-vizcaya-ball-a-living-work-of-art-step-inside-the-masterpiece/"
         }
       ]
     },
@@ -1235,7 +1292,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-01T03:30:43.580342+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1247,85 +1304,43 @@
       ]
     },
     {
-      "id": "835ea2715ade06a6fa35f41de30aa0db78f22d3d",
-      "title": "Pop-Up with Donde Esteban",
-      "summary": "Donde Esteban is a Colombian resortwear brand inspired by the spirit of an endless summer. Blending Caribbean and Mediterranean influences, the collection features vibrant printed silks, colorful knitwear and relaxed unisex silhouettes.Shop a selection of their pieces on property for a limited time.",
-      "starts_at": "2026-12-01T12:00:00-05:00",
+      "id": "219af58154f064d3f515c60d9b7c44016b6d978a",
+      "title": "SIMKHAI Arrives in Miami for Art Basel Week With a New Bal Harbour Boutique",
+      "summary": "A 1,200-square-foot Stamuli-designed shop, with an exclusive Kuznetsov dress and scarf for Art Basel week, and a Houston store close behind. The post SIMKHAI Arrives in Miami for Art Basel Week With a New Bal Harbour Boutique appeared first on Haute Living .",
+      "starts_at": null,
       "ends_at": null,
       "all_day": false,
-      "venue": "The Standard Spa Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/donde-esteban-pop-up-december-2026",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/donde-esteban-pop-up-december-2026",
+      "venue": "",
+      "neighborhood": "Bal Harbour",
+      "city": "Miami",
+      "url": "https://hauteliving.com/2026/12/simkhai-miami-bal-harbour/804337/",
+      "rsvp_url": "https://hauteliving.com/2026/12/simkhai-miami-bal-harbour/804337/",
       "image_url": null,
       "access": "public",
-      "industry": "hospitality",
+      "industry": "art_fashion",
       "categories": [
-        "hospitality",
+        "editorial",
         "luxury"
       ],
-      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
-      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
-      "contact_email": "MiamiEvents@StandardMiami.com",
-      "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 74,
-      "confidence": 0.9,
-      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
-      "source_id": "the_standard_miami",
-      "source_name": "The Standard Spa Miami Beach",
-      "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-11-27T21:48:00.507875+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": 91,
-      "source_trail": [
-        {
-          "source_id": "the_standard_miami",
-          "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-11-27T21:48:00.507875+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/donde-esteban-pop-up-december-2026"
-        }
-      ]
-    },
-    {
-      "id": "4e7a02f8cd1988a8235d3088c0a8301ae94adb14",
-      "title": "The Art of Play",
-      "summary": "",
-      "starts_at": "2026-12-01T18:00:00-05:00",
-      "ends_at": "2026-12-01T21:00:00-05:00",
-      "all_day": false,
-      "venue": "400 Vinyl Room",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://posh.vip/e/the-art-of-play",
-      "rsvp_url": "https://posh.vip/e/the-art-of-play",
-      "image_url": null,
-      "access": "public",
-      "industry": "sports",
-      "categories": [
-        "hospitality",
-        "networking",
-        "sports"
-      ],
-      "access_tip": "Register through the official Backgammon Social Miami Luma calendar. The event co-host shown on the event page is the correct person to request.",
-      "contact_url": "https://luma.com/backgammonsocialmiami",
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://hauteliving.com/2026/12/simkhai-miami-bal-harbour/804337/",
       "contact_email": null,
-      "ask_for": "Posh x Backgammon Social",
-      "score": 70,
-      "confidence": 0.8,
-      "why_it_matters": "From Backgammon Social Miami — at 400 Vinyl Room",
-      "source_id": "backgammon_social_miami",
-      "source_name": "Backgammon Social Miami",
-      "source_url": "https://luma.com/backgammonsocialmiami",
-      "first_seen_at": "2026-11-20T20:54:15.497986+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": 266,
+      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
+      "score": 78,
+      "confidence": 0.6,
+      "why_it_matters": "Early editorial signal from Haute Living — luxury / hospitality keywords",
+      "source_id": "haute_living",
+      "source_name": "Haute Living",
+      "source_url": "https://hauteliving.com/feed/",
+      "first_seen_at": "2026-12-02T11:32:23.982402+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": null,
       "source_trail": [
         {
-          "source_id": "backgammon_social_miami",
-          "source_name": "Backgammon Social Miami",
-          "seen_at": "2026-11-20T20:54:15.497986+00:00",
-          "url": "https://posh.vip/e/the-art-of-play"
+          "source_id": "haute_living",
+          "source_name": "Haute Living",
+          "seen_at": "2026-12-02T11:32:23.982402+00:00",
+          "url": "https://hauteliving.com/2026/12/simkhai-miami-bal-harbour/804337/"
         }
       ]
     },
@@ -1352,14 +1367,14 @@
       "contact_url": "https://thebass.org/event/miami-art-week-exhibition-opening-reception/",
       "contact_email": null,
       "ask_for": "The Bass Membership or Development Team for private dinners and patron previews",
-      "score": 70,
+      "score": 76,
       "confidence": 0.9,
       "why_it_matters": "From The Bass — luxury + networking keywords",
       "source_id": "the_bass",
       "source_name": "The Bass",
       "source_url": "https://thebass.org/events/?ical=1",
       "first_seen_at": "2026-10-26T19:00:25.816750+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 896,
       "source_trail": [
         {
@@ -1393,14 +1408,14 @@
       "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
       "contact_email": "MiamiEvents@StandardMiami.com",
       "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 68,
+      "score": 74,
       "confidence": 0.9,
       "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
       "source_id": "the_standard_miami",
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:01.652317+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 139,
       "source_trail": [
         {
@@ -1408,6 +1423,47 @@
           "source_name": "The Standard Spa Miami Beach",
           "seen_at": "2026-11-27T21:48:01.652317+00:00",
           "url": "https://www.standardhotels.com/miami/happenings/kasiopya-pop-up"
+        }
+      ]
+    },
+    {
+      "id": "82b192669a9079cb4a727a3a65d1f9452272c0c6",
+      "title": "WRE News: Major Food Group to Open Ristorante Caruso at Seminole Hard Rock Hollywood",
+      "summary": "Miami, FL - December 1, 2026 - Major Food Group is bringing its signature approach to luxury dining to Seminole Hard Rock Hollywood with the debut of Ristorante Caruso. Opening December 17, the new Italian restaurant marks the first chapter of a partnership between Major Food Group, the hospitality group behind CARBONE and Torrisi, and Hard Rock International. Inspired by the grandeur of Italy’s historic palazzos and",
+      "starts_at": null,
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://worldredeye.com/2026/12/wre-news-major-food-group-to-open-ristorante-caruso-at-seminole-hard-rock-hollywood/",
+      "rsvp_url": "https://worldredeye.com/2026/12/wre-news-major-food-group-to-open-ristorante-caruso-at-seminole-hard-rock-hollywood/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "editorial",
+        "nightlife"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://worldredeye.com/2026/12/wre-news-major-food-group-to-open-ristorante-caruso-at-seminole-hard-rock-hollywood/",
+      "contact_email": null,
+      "ask_for": "The host or sponsor named in the World Red Eye article",
+      "score": 74,
+      "confidence": 0.5,
+      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — networking keywords",
+      "source_id": "world_red_eye",
+      "source_name": "World Red Eye",
+      "source_url": "https://worldredeye.com/feed/",
+      "first_seen_at": "2026-12-02T11:32:20.131371+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": null,
+      "source_trail": [
+        {
+          "source_id": "world_red_eye",
+          "source_name": "World Red Eye",
+          "seen_at": "2026-12-02T11:32:20.131371+00:00",
+          "url": "https://worldredeye.com/2026/12/wre-news-major-food-group-to-open-ristorante-caruso-at-seminole-hard-rock-hollywood/"
         }
       ]
     },
@@ -1441,7 +1497,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:02.943877+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 187,
       "source_trail": [
         {
@@ -1453,17 +1509,17 @@
       ]
     },
     {
-      "id": "c711a29294cd73e57a0bb5361732023c673f2952",
-      "title": "Lobby & Bayview Suite Takeover with Office of Tangible Space",
-      "summary": "Come see how Office of Tangible Space, our lobby design studio, reimagines the space through an installation connecting the stories behind everyday objects with Miami’s cultural roots. Blending Miami character with New York irreverence, the takeover celebrates local creatives and makes room for",
-      "starts_at": "2026-12-01T12:00:00-05:00",
+      "id": "d5e098c1f4fd10e51b9024479dae771020af5198",
+      "title": "Second Exposure: Revealing Lana",
+      "summary": "Photographer Cameron Postforoosh turns his lens on Lana Rhoades in a series of carefully staged, beautifully peculiar scenes captured on Polaroid film that expired more than twenty years ago.Viewing 10am-7pm 18+",
+      "starts_at": "2026-12-03T12:00:00-05:00",
       "ends_at": null,
       "all_day": false,
       "venue": "The Standard Spa Miami Beach",
       "neighborhood": "Miami Beach",
       "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/tangible-space-lobby-bayview-suite-takeover",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/tangible-space-lobby-bayview-suite-takeover",
+      "url": "https://www.standardhotels.com/miami/happenings/second-exposure",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/second-exposure",
       "image_url": null,
       "access": "public",
       "industry": "hospitality",
@@ -1481,15 +1537,56 @@
       "source_id": "the_standard_miami",
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-12-01T03:30:46.884332+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": 13,
+      "first_seen_at": "2026-12-02T11:32:28.834150+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 29,
       "source_trail": [
         {
           "source_id": "the_standard_miami",
           "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-12-01T03:30:46.884332+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/tangible-space-lobby-bayview-suite-takeover"
+          "seen_at": "2026-12-02T11:32:28.834150+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/second-exposure"
+        }
+      ]
+    },
+    {
+      "id": "ee3021b9aa95567ce1671eeb281b4f2a57227425",
+      "title": "Area Development Fall Consultants Forum",
+      "summary": "Join economic development leaders and top site consultants for the Area Development Fall Consultants Forum to explore corporate location trends and strategic networking. The post Area Development Fall Consultants Forum appeared first on Miami-Dade Beacon Council .",
+      "starts_at": "2026-12-07T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://www.beaconcouncil.com/event/area-development-fall-consultants-forum/",
+      "rsvp_url": "https://www.beaconcouncil.com/event/area-development-fall-consultants-forum/",
+      "image_url": null,
+      "access": "public",
+      "industry": "real_estate",
+      "categories": [
+        "networking",
+        "real_estate"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://www.beaconcouncil.com/event/area-development-fall-consultants-forum/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 66,
+      "confidence": 0.7,
+      "why_it_matters": "From Beacon Council RSS — networking keywords",
+      "source_id": "beacon_council_rss",
+      "source_name": "Beacon Council RSS",
+      "source_url": "https://www.beaconcouncil.com/events/feed/",
+      "first_seen_at": "2026-12-02T11:32:21.129484+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
+      "lead_hours": 108,
+      "source_trail": [
+        {
+          "source_id": "beacon_council_rss",
+          "source_name": "Beacon Council RSS",
+          "seen_at": "2026-12-02T11:32:21.129484+00:00",
+          "url": "https://www.beaconcouncil.com/event/area-development-fall-consultants-forum/"
         }
       ]
     },
@@ -1523,7 +1620,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:04.248127+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1535,49 +1632,9 @@
       ]
     },
     {
-      "id": "69f76c25301aa1fbc5999150a9e6246a3d0ce999",
-      "title": "View our Event Calendar",
-      "summary": "Home » Resort Home » View our Event Calendar » December 2026",
-      "starts_at": "2026-12-01T00:00:00+00:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://www.loewshotels.com/miami-beach/event-calendar",
-      "rsvp_url": "https://www.loewshotels.com/miami-beach/event-calendar",
-      "image_url": null,
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://www.loewshotels.com/miami-beach/event-calendar",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 60,
-      "confidence": 0.7,
-      "why_it_matters": "From Loews Miami Beach",
-      "source_id": "loews_miami",
-      "source_name": "Loews Miami Beach",
-      "source_url": "https://www.loewshotels.com/miami-beach/event-calendar",
-      "first_seen_at": "2026-12-01T03:30:42.245109+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
-      "lead_hours": -4,
-      "source_trail": [
-        {
-          "source_id": "loews_miami",
-          "source_name": "Loews Miami Beach",
-          "seen_at": "2026-12-01T03:30:42.245109+00:00",
-          "url": "https://www.loewshotels.com/miami-beach/event-calendar"
-        }
-      ]
-    },
-    {
       "id": "e0e7ed28470e6117b63e85f6a3fe4e11324949a4",
       "title": "Quarterly Business Development Meeting",
-      "summary": "The post Quarterly Business Development Meeting appeared first on Miami-Dade Beacon Council .",
+      "summary": "Join us for The Quarterly Business Development breakfast: networking, breakfast, and the projects and people shaping our county’s economy. The post Quarterly Business Development Meeting appeared first on Miami-Dade Beacon Council .",
       "starts_at": "2026-12-11T09:00:00+00:00",
       "ends_at": null,
       "all_day": false,
@@ -1597,14 +1654,14 @@
       "contact_url": "https://www.beaconcouncil.com/event/quarterly-business-development-meeting/",
       "contact_email": null,
       "ask_for": "",
-      "score": 42,
+      "score": 48,
       "confidence": 0.7,
-      "why_it_matters": "From Beacon Council RSS",
+      "why_it_matters": "From Beacon Council RSS — networking keywords",
       "source_id": "beacon_council_rss",
       "source_name": "Beacon Council RSS",
       "source_url": "https://www.beaconcouncil.com/events/feed/",
       "first_seen_at": "2026-11-09T22:50:53.261145+00:00",
-      "last_seen_at": "2026-12-01T03:31:04.156774+00:00",
+      "last_seen_at": "2026-12-02T11:32:43.651018+00:00",
       "lead_hours": 754,
       "source_trail": [
         {
