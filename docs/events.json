@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T02:45:55.463740+00:00",
+  "generated_at": "2026-12-08T23:54:07.513811+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 25,
+  "event_count": 26,
   "industries": [
     "hospitality",
     "sports",
@@ -382,26 +382,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "7aba3b2394f3f6d3",
-      "name": "Oprah Winfrey",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 69,
-      "mentions": 13,
-      "event_count": 1,
-      "why_connect": "Published in 13 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/12/inscope-art-festival-oprah-winfrey-at-the-wellness-oasis/"
-      ],
-      "event_titles": [
-        "InScope Art Festival: Oprah Winfrey at The Wellness Oasis"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "930a03f4a73a1c18",
       "name": "Jay Parker",
       "role": "Recurring name in curated event coverage",
@@ -458,6 +438,26 @@
       ],
       "event_titles": [
         "Delano Residences Miami Launch"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "55eca5f672867a3d",
+      "name": "Joel Mesler",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 67,
+      "mentions": 10,
+      "event_count": 1,
+      "why_connect": "Published in 10 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/12/art-meets-neon-with-joel-mesler/"
+      ],
+      "event_titles": [
+        "Q&A: Art Meets Neon with Joel Mesler"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
@@ -522,26 +522,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "619a7391063cc709",
-      "name": "Benny Benassi",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 66,
-      "mentions": 9,
-      "event_count": 1,
-      "why_connect": "Published in 9 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/12/benny-benassi-celebrating-torno-subitos-first-anniversary-at-the-roof-at-the-moore/"
-      ],
-      "event_titles": [
-        "Benny Benassi Celebrating Torno Subito’s First Anniversary at The Roof at The Moore"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "1a6b635af12022ff",
       "name": "Rick Ross",
       "role": "Recurring name in curated event coverage",
@@ -580,6 +560,26 @@
         "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "4ece0e5ee0bcd93c",
+      "name": "Alec Monopoly",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 65,
+      "mentions": 8,
+      "event_count": 1,
+      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/12/mansory-grand-opening/"
+      ],
+      "event_titles": [
+        "Mansory Grand Opening"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
     }
   ],
   "events": [
@@ -613,7 +613,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-06T21:03:54.562629+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 74,
       "source_trail": [
         {
@@ -654,7 +654,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-06T21:03:54.562612+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 76,
       "source_trail": [
         {
@@ -695,7 +695,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-06T21:03:54.562643+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 98,
       "source_trail": [
         {
@@ -736,7 +736,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-08T02:45:22.234808+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 69,
       "source_trail": [
         {
@@ -777,7 +777,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-08T02:45:22.234824+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 70,
       "source_trail": [
         {
@@ -818,7 +818,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-06T21:03:54.562729+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 139,
       "source_trail": [
         {
@@ -860,7 +860,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -902,7 +902,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -943,7 +943,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-06T21:03:49.883330+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -985,7 +985,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do",
       "first_seen_at": "2026-11-27T21:48:14.023815+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 313,
       "source_trail": [
         {
@@ -1027,7 +1027,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 516,
       "source_trail": [
         {
@@ -1069,7 +1069,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1111,7 +1111,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-01T03:30:53.113903+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 380,
       "source_trail": [
         {
@@ -1119,6 +1119,48 @@
           "source_name": "The Backgammon Society",
           "seen_at": "2026-12-01T03:30:53.113903+00:00",
           "url": "https://www.thebackgammonsociety.com/tournaments/miami/marta-faena-residences-miami"
+        }
+      ]
+    },
+    {
+      "id": "5ce7fd468127657dfa7ab24b4aa3b7ea0a6c81f3",
+      "title": "Seafood Soiree hosted by Marc Murphy February 27, 2027 4:00 PM",
+      "summary": "Favorite Event Seafood Soiree hosted by Marc Murphy February 27, 2027 4:00 PM",
+      "starts_at": "2027-02-27T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/joia/",
+      "rsvp_url": "https://sobewff.org/events/joia/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "luxury",
+        "networking"
+      ],
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 85,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury + networking keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-08T23:53:32.600245+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
+      "lead_hours": 1920,
+      "source_trail": [
+        {
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-08T23:53:32.600245+00:00",
+          "url": "https://sobewff.org/events/joia/"
         }
       ]
     },
@@ -1152,7 +1194,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-08T02:45:17.304105+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1194,7 +1236,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1236,7 +1278,7 @@
       "source_name": "Luma Miami · Food & Chef",
       "source_url": "https://luma.com/miami",
       "first_seen_at": "2026-12-05T21:05:54.467275+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 290,
       "source_trail": [
         {
@@ -1244,47 +1286,6 @@
           "source_name": "Luma Miami · Food & Chef",
           "seen_at": "2026-12-05T21:05:54.467275+00:00",
           "url": "https://luma.com/nmgholiday"
-        }
-      ]
-    },
-    {
-      "id": "accc21fe78e8af9352f4f1efccf56bf6ef78741a",
-      "title": "Ami Paris x Maman: A Taste of Paris Arrives in Miami for Art Basel",
-      "summary": "Ami Paris and maman dress a Miami Design District café in Ami d’Hiver stripes through Dec. 28, with two new recipes and a Fiat 600 café. The post Ami Paris x Maman: A Taste of Paris Arrives in Miami for Art Basel appeared first on Haute Living .",
-      "starts_at": null,
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Design District",
-      "city": "Miami",
-      "url": "https://hauteliving.com/2026/12/ami-paris-maman-miami/804970/",
-      "rsvp_url": "https://hauteliving.com/2026/12/ami-paris-maman-miami/804970/",
-      "image_url": null,
-      "access": "public",
-      "industry": "art_fashion",
-      "categories": [
-        "editorial",
-        "luxury"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://hauteliving.com/2026/12/ami-paris-maman-miami/804970/",
-      "contact_email": null,
-      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
-      "score": 78,
-      "confidence": 0.6,
-      "why_it_matters": "Early editorial signal from Haute Living — luxury / hospitality keywords",
-      "source_id": "haute_living",
-      "source_name": "Haute Living",
-      "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-12-04T21:20:34.005840+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
-      "lead_hours": null,
-      "source_trail": [
-        {
-          "source_id": "haute_living",
-          "source_name": "Haute Living",
-          "seen_at": "2026-12-04T21:20:34.005840+00:00",
-          "url": "https://hauteliving.com/2026/12/ami-paris-maman-miami/804970/"
         }
       ]
     },
@@ -1318,7 +1319,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-08T02:45:17.303915+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1359,7 +1360,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-04T21:20:34.003611+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1367,6 +1368,47 @@
           "source_name": "Haute Living",
           "seen_at": "2026-12-04T21:20:34.003611+00:00",
           "url": "https://hauteliving.com/2026/12/four-seasons-yachts-bar-tender/805119/"
+        }
+      ]
+    },
+    {
+      "id": "c5cfd89591498086e60b401ede34367dd6daaa74",
+      "title": "Les, Chanel, and Javon Coney Honor Theaster Gates at Their 6th Annual Art Basel Reception at The Setai",
+      "summary": "Les, Chanel, and Javon Coney hosted their 6th annual Art Basel Miami Beach reception at The Setai honoring Theaster Gates and the Rebuild Foundation. The post Les, Chanel, and Javon Coney Honor Theaster Gates at Their 6th Annual Art Basel Reception at The Setai appeared first on Haute Living .",
+      "starts_at": null,
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami Beach",
+      "city": "Miami",
+      "url": "https://hauteliving.com/2026/12/coney-family-honors-theaster-gates-6th-annual-art-basel-reception-the-setai-miami-beach/805502/",
+      "rsvp_url": "https://hauteliving.com/2026/12/coney-family-honors-theaster-gates-6th-annual-art-basel-reception-the-setai-miami-beach/805502/",
+      "image_url": null,
+      "access": "public",
+      "industry": "art_fashion",
+      "categories": [
+        "editorial",
+        "luxury"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://hauteliving.com/2026/12/coney-family-honors-theaster-gates-6th-annual-art-basel-reception-the-setai-miami-beach/805502/",
+      "contact_email": null,
+      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
+      "score": 78,
+      "confidence": 0.6,
+      "why_it_matters": "Early editorial signal from Haute Living — luxury / hospitality keywords",
+      "source_id": "haute_living",
+      "source_name": "Haute Living",
+      "source_url": "https://hauteliving.com/feed/",
+      "first_seen_at": "2026-12-08T23:53:28.985352+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
+      "lead_hours": null,
+      "source_trail": [
+        {
+          "source_id": "haute_living",
+          "source_name": "Haute Living",
+          "seen_at": "2026-12-08T23:53:28.985352+00:00",
+          "url": "https://hauteliving.com/2026/12/coney-family-honors-theaster-gates-6th-annual-art-basel-reception-the-setai-miami-beach/805502/"
         }
       ]
     },
@@ -1400,7 +1442,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-08T02:45:20.465583+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 62,
       "source_trail": [
         {
@@ -1441,7 +1483,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:04.248127+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1482,7 +1524,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-04T21:20:44.753865+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1523,7 +1565,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-04T21:20:46.009003+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 379,
       "source_trail": [
         {
@@ -1565,7 +1607,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
@@ -1606,7 +1648,7 @@
       "source_name": "Beacon Council RSS",
       "source_url": "https://www.beaconcouncil.com/events/feed/",
       "first_seen_at": "2026-11-09T22:50:53.261145+00:00",
-      "last_seen_at": "2026-12-08T02:45:37.814868+00:00",
+      "last_seen_at": "2026-12-08T23:53:49.864141+00:00",
       "lead_hours": 754,
       "source_trail": [
         {
