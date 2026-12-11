@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T03:55:04.466948+00:00",
+  "generated_at": "2026-12-11T06:22:49.673743+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 25,
+  "event_count": 24,
   "industries": [
     "hospitality",
     "sports",
@@ -590,101 +590,18 @@
   ],
   "events": [
     {
-      "id": "e86d792498ec87e657e0eca51ddb8f66c2bed02c",
-      "title": "Casanova di Neri Wine Dinner",
-      "summary": "Carbone VINO Coconut Grove is pleased to partner with Casanova di Neri’s very own winemaker, Gianlorenzo Neri, to present a tasting of Brunello di Montalcino wines going back the 2010 vintage. The dinner will feature Carbone VINO's signature dishes along with a the full full range of the estate's quality tiers - contrasting current vintages and library examples. The ticket price includes food and wine. Tax and gratuity are additional.\n\nAll guests will be seated in the VINO Wine Room at a single ",
-      "starts_at": "2026-12-10T18:30:00-05:00",
-      "ends_at": "2026-12-10T20:00:00-05:00",
+      "id": "6cd760d76baae4d4b44ba7f8a57bb7d94bbbdc57",
+      "title": "Sunny's Friday Lunch",
+      "summary": "**LUNCH MENU:**\n\n***Raw Bar***\nEast / West Coast Oysters\nHiramasa Crudo\nTuna Tartare\nGrouper Crudo\nRazor Clams\nJumbo Shrimp Cocktail\n\n***Appetizers***\nParker House Rolls\nCaeser Salad\nShrimp Louie\nRoasted Oysters Rockefeller\nWagyu Beef Tartare\nLump Crab Cake\nGrilled Chorizo Sausage\n\n***Mains***\nAgnolotti\nRed Snapper Royale\nSeared Hokkaido Scallops\nRoast Chicken\nAustralian Lamb Chops\n\n***Steaks***\n10 oz Prime Hanger\n8 oz Prime Filet Mignon\n26 oz Dry Aged Ribeye\n16 oz Wagyu Delmonico\n16 oz Wagyu NY",
+      "starts_at": "2026-12-11T12:00:00-05:00",
+      "ends_at": "2026-12-11T14:30:00-05:00",
       "all_day": false,
-      "venue": "CARBONE VINO Coconut Grove",
-      "neighborhood": "Coconut Grove",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/casanova-di-neri-wine-dinner-2026-12-10-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/casanova-di-neri-wine-dinner-2026-12-10-6",
-      "image_url": "https://image.resy.com/3/003/2/86433/c48fab79d59e67d3a51a494e20c8ba18ad5fecb5/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at CARBONE VINO Coconut Grove",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-06T21:03:54.562643+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
-      "lead_hours": 98,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-06T21:03:54.562643+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/casanova-di-neri-wine-dinner-2026-12-10-6"
-        }
-      ]
-    },
-    {
-      "id": "daaf37630e96c16827e6db15178fa2167c262960",
-      "title": "Chef Collective: Paul Qui x Brad Kilgore",
-      "summary": "For one night only, celebrated culinary talents come together at Pao by Paul Qui for an exclusive dining experience.James Beard Award-winning Chef Paul Qui welcomes acclaimed Chef Brad Kilgore alongside Pao’s Chef Mauricio for an evening of culinary discovery. Together, the chefs bring their distinctive styles, innovative techniques and creative perspectives to a specially curated menu celebrating their collective artistry.",
-      "starts_at": "2026-12-10T18:30:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "Faena Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/chef-collective-paul-qui-x-brad-kilgore",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/chef-collective-paul-qui-x-brad-kilgore",
-      "image_url": null,
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury",
-        "nightlife"
-      ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
-      "contact_email": null,
-      "ask_for": "Faena Theater box office for public tickets; Faena Rose Membership Team for Rose programming",
-      "score": 100,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do",
-      "first_seen_at": "2026-11-27T21:48:14.023815+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
-      "lead_hours": 313,
-      "source_trail": [
-        {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-11-27T21:48:14.023815+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/chef-collective-paul-qui-x-brad-kilgore"
-        }
-      ]
-    },
-    {
-      "id": "aaf44675153d8a3e9c5df90985d6c225ea116b46",
-      "title": "Napa Valley Wine Tasting with St. Supery & Rudd",
-      "summary": "Join us for an exclusive wine tasting experience at Chèvre Coral Way featuring five exceptional Napa Valley wines from St. Supery and Rudd Estates. Guided by Elizabeth from St. Supery & Rudd, guests will explore a curated selection of acclaimed red and white wines while learning about the vineyards, winemaking philosophy, and unique characteristics behind each pour. The experience includes an individual cheese board showcasing five award-winning cheeses, thoughtfully selected to complement the w",
-      "starts_at": "2026-12-10T19:30:00-05:00",
-      "ends_at": "2026-12-10T21:30:00-05:00",
-      "all_day": false,
-      "venue": "La Bibliothèque By Chèvre Miami",
+      "venue": "Sunny's Steakhouse",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/napa-valley-wine-tasting-with-st-supery-rudd-2026-12-10-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/napa-valley-wine-tasting-with-st-supery-rudd-2026-12-10-6",
-      "image_url": "https://image.resy.com/3/003/2/71293/d0026b1c88e95aa4e61a7698a183eba5b5d6e7aa/jpg/640x360",
+      "url": "https://resy.com/cities/miami-fl/events/sunny-s-friday-lunch-2026-12-11-7",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/sunny-s-friday-lunch-2026-12-11-7",
+      "image_url": "https://image.resy.com/3/003/2/84543/c36f324800a02a9fd3db366e0f8c3e3a00987009/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
       "categories": [
@@ -697,35 +614,35 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at La Bibliothèque By Chèvre Miami",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Sunny's Steakhouse",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-08T02:45:22.234808+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
-      "lead_hours": 69,
+      "first_seen_at": "2026-12-11T06:22:20.227947+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
+      "lead_hours": 10,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-08T02:45:22.234808+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/napa-valley-wine-tasting-with-st-supery-rudd-2026-12-10-6"
+          "seen_at": "2026-12-11T06:22:20.227947+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/sunny-s-friday-lunch-2026-12-11-7"
         }
       ]
     },
     {
-      "id": "fea13f6b2206ae062c477220ff2906eb15a6caaa",
-      "title": "Collaboration Dinner: Paul Qui x Brad Kilgore | $175",
-      "summary": "For one extraordinary evening, two of the culinary world’s most innovative minds unite at Pao by Paul Qui for an unforgettable four-hands dining experience. **James Beard Award-winning Chef Paul Qui** welcomes acclaimed Miami culinary visionary **Chef Brad Kilgore** into the kitchen to compose a bold, boundary-pushing celebration of flavor, technique, and artistry.\n\nKnown for their fearless approach to modern gastronomy—blending Asian influences, global ingredients, classical precision, and Miam",
-      "starts_at": "2026-12-10T20:00:00-05:00",
-      "ends_at": "2026-12-10T22:15:00-05:00",
+      "id": "43b5fd641fce1425825d2251cd8237c3810ec3cd",
+      "title": "Exclusive Wine Tasting Experience",
+      "summary": "*A multi-sensory journey of flavor, aroma, and texture.*",
+      "starts_at": "2026-12-11T15:00:00-05:00",
+      "ends_at": "2026-12-11T17:30:00-05:00",
       "all_day": false,
-      "venue": "PAO by Paul Qui",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/collaboration-dinner-paul-qui-x-brad-kilgore-2026-12-10-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/collaboration-dinner-paul-qui-x-brad-kilgore-2026-12-10-6",
-      "image_url": "https://image.resy.com/3/003/2/90196/cd11b8af9a59a9dbd566b724b5b8a3a4e33c5f72/jpg/640x360",
+      "venue": "Hakkasan Miami",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-12-11-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-12-11-6",
+      "image_url": "https://image.resy.com/3/003/2/93714/3a62529ac81adbb946f1fecabe4cddca1a912523/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
       "categories": [
@@ -738,19 +655,19 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at PAO by Paul Qui",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Hakkasan Miami",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-08T02:45:22.234824+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
-      "lead_hours": 70,
+      "first_seen_at": "2026-12-11T06:22:20.227977+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
+      "lead_hours": 13,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-08T02:45:22.234824+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/collaboration-dinner-paul-qui-x-brad-kilgore-2026-12-10-6"
+          "seen_at": "2026-12-11T06:22:20.227977+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-12-11-6"
         }
       ]
     },
@@ -784,7 +701,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-06T21:03:54.562729+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 139,
       "source_trail": [
         {
@@ -825,7 +742,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-10T03:54:32.971903+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 61,
       "source_trail": [
         {
@@ -866,7 +783,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-10T03:54:32.972208+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 163,
       "source_trail": [
         {
@@ -874,6 +791,47 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-10T03:54:32.972208+00:00",
           "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-16-6"
+        }
+      ]
+    },
+    {
+      "id": "984f0434024c9f2f4585095e07d519d3b87ed955",
+      "title": "Noche de Posada: A Macallan Dinner",
+      "summary": "**Join us for a significant tradition in Mexican culture, celebrated during the Christmas season, Noche de Posada. We invite you into our home to provide you with a one night only three-course menu created by Chef Pancho Ibanez of Bistro Ocho. With each course we will pair limited expressions from the Macallan line... Macallan 15yr, Macallan 110 proof and Macallan Harmony Fresh Coconut. Expect a beautiful curated dinner with music, good company and a few surprises brought to you by The Bakery.**",
+      "starts_at": "2026-12-17T17:30:00-05:00",
+      "ends_at": "2026-12-17T19:30:00-05:00",
+      "all_day": false,
+      "venue": "Bistro Ocho",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6",
+      "image_url": "https://image.resy.com/3/003/2/86402/9dd77808e2b1727834131cc931af0bab7fbdfa09/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Bistro Ocho",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-11T06:22:20.228199+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
+      "lead_hours": 160,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-11T06:22:20.228199+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6"
         }
       ]
     },
@@ -908,7 +866,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -950,7 +908,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -958,47 +916,6 @@
           "source_name": "Faena Miami Beach",
           "seen_at": "2026-12-02T11:32:23.704518+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
-        }
-      ]
-    },
-    {
-      "id": "042b4632960730ce44f1b10c23a21f63e245b4ff",
-      "title": "Haute Living and Jaguar Celebrate HUGEL’s Cover During Miami Art Week at Kiki on the River",
-      "summary": "At Kiki on the River, Haute Living and Jaguar toasted HUGEL’s Haute Living cover launch dinner and belated birthday celebration alongside GemBreak, Gran Lujo Tequila, and Miami’s most electric riverfront crowd of Art Week. The post Haute Living and Jaguar Celebrate HUGEL’s Cover During Miami Art Week at Kiki on the River appeared first on Haute Living .",
-      "starts_at": null,
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://hauteliving.com/2026/12/haute-living-jaguar-celebrate-hugel-cover-miami-art-week-kiki-on-the-river/805259/",
-      "rsvp_url": "https://hauteliving.com/2026/12/haute-living-jaguar-celebrate-hugel-cover-miami-art-week-kiki-on-the-river/805259/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "editorial",
-        "luxury"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://hauteliving.com/2026/12/haute-living-jaguar-celebrate-hugel-cover-miami-art-week-kiki-on-the-river/805259/",
-      "contact_email": null,
-      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
-      "score": 100,
-      "confidence": 0.6,
-      "why_it_matters": "Early editorial signal from Haute Living — luxury + networking keywords",
-      "source_id": "haute_living",
-      "source_name": "Haute Living",
-      "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-12-06T21:03:49.883330+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
-      "lead_hours": null,
-      "source_trail": [
-        {
-          "source_id": "haute_living",
-          "source_name": "Haute Living",
-          "seen_at": "2026-12-06T21:03:49.883330+00:00",
-          "url": "https://hauteliving.com/2026/12/haute-living-jaguar-celebrate-hugel-cover-miami-art-week-kiki-on-the-river/805259/"
         }
       ]
     },
@@ -1033,7 +950,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-01T03:30:53.113903+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 380,
       "source_trail": [
         {
@@ -1075,13 +992,55 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 516,
       "source_trail": [
         {
           "source_id": "faena",
           "source_name": "Faena Miami Beach",
           "seen_at": "2026-12-02T11:32:23.001234+00:00",
+          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
+        }
+      ]
+    },
+    {
+      "id": "ad308c55bd43c84b73bf4859d5b8a12dc3c6c009",
+      "title": "Christmas Eve at Pao by Paul Qui",
+      "summary": "Christmas Eve dinner at Pao by Paul Qui, Faena Miami Beach, with Asian-inspired holiday dishes including Seared Scallops with smoked trout roe and toasted hazelnuts, Duck Tobanyaki with foie gras, and Short Rib Pares with black winter truffle.",
+      "starts_at": "2026-12-24T00:00:00+00:00",
+      "ends_at": "2026-12-24T00:00:00+00:00",
+      "all_day": false,
+      "venue": "Pao by Paul Qui at Faena Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/DSC_1571.jpg?h=58c8a5e7&amp;itok=MBCC1xoZ",
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury",
+        "nightlife"
+      ],
+      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
+      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "contact_email": null,
+      "ask_for": "Faena Miami Beach",
+      "score": 91,
+      "confidence": 0.98,
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Pao by Paul Qui at Faena Miami Beach",
+      "source_id": "faena",
+      "source_name": "Faena Miami Beach",
+      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
+      "lead_hours": 305,
+      "source_trail": [
+        {
+          "source_id": "faena",
+          "source_name": "Faena Miami Beach",
+          "seen_at": "2026-12-11T06:22:14.884233+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
         }
       ]
@@ -1117,7 +1076,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1129,43 +1088,86 @@
       ]
     },
     {
-      "id": "28da494ca2acc7fca03193efff63cddb57a7095c",
-      "title": "Miami Art Week Through the Eyes of Sotheby’s-Trained Collector Amina Vassa: Four Days, $5 Million, and One Ver...",
-      "summary": "From Art Basel’s VIP preview to FENDI’s $14,000 Baguette and Bottura’s tortellini, Amina Vassa takes us through Miami Art Week 2026. The post Miami Art Week Through the Eyes of Sotheby’s-Trained Collector Amina Vassa: Four Days, $5 Million, and One Ver... appeared first on Haute Living .",
+      "id": "6d3c797bb17ddc22e41b52cf704392afdfe2d409",
+      "title": "NMG Holiday Dinner",
+      "summary": "",
+      "starts_at": "2026-12-17T19:00:00-05:00",
+      "ends_at": "2026-12-17T21:00:00-05:00",
+      "all_day": false,
+      "venue": "Miami, FL",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://luma.com/nmgholiday",
+      "rsvp_url": "https://luma.com/nmgholiday",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/eq/3e3a704e-151f-4800-9f0a-1af3d01dcc90.jpg",
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality",
+        "networking"
+      ],
+      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
+      "contact_url": null,
+      "contact_email": null,
+      "ask_for": "New Miami Girls - Events, New Miami Girls",
+      "score": 88,
+      "confidence": 0.8,
+      "why_it_matters": "From Luma Miami · Food & Chef — at Miami, FL",
+      "source_id": "luma_culinary_miami",
+      "source_name": "Luma Miami · Food & Chef",
+      "source_url": "https://luma.com/miami",
+      "first_seen_at": "2026-12-05T21:05:54.467275+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
+      "lead_hours": 290,
+      "source_trail": [
+        {
+          "source_id": "luma_culinary_miami",
+          "source_name": "Luma Miami · Food & Chef",
+          "seen_at": "2026-12-05T21:05:54.467275+00:00",
+          "url": "https://luma.com/nmgholiday"
+        }
+      ]
+    },
+    {
+      "id": "9ba8c0ce783989f4392eccef6d8f21137bdfce77",
+      "title": "The first woman to win ‘Top Chef’ is opening a Miami restaurant",
+      "summary": "The first woman to win 'Top Chef,' whose renowned for Chicago's Girl & the Goat, is opening a Miami restaurant in early 2027.",
       "starts_at": null,
       "ends_at": null,
       "all_day": false,
       "venue": "",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://hauteliving.com/2026/12/miami-art-week-2026-art-basel-collector-amina-vassa-diary/805286/",
-      "rsvp_url": "https://hauteliving.com/2026/12/miami-art-week-2026-art-basel-collector-amina-vassa-diary/805286/",
+      "url": "https://www.miaminewtimes.com/food-drink/the-first-woman-to-win-top-chef-is-opening-a-miami-restaurant-40603297/",
+      "rsvp_url": "https://www.miaminewtimes.com/food-drink/the-first-woman-to-win-top-chef-is-opening-a-miami-restaurant-40603297/",
       "image_url": null,
       "access": "public",
-      "industry": "art_fashion",
+      "industry": "culinary",
       "categories": [
-        "editorial",
-        "luxury"
+        "culinary",
+        "culture",
+        "editorial"
       ],
       "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://hauteliving.com/2026/12/miami-art-week-2026-art-basel-collector-amina-vassa-diary/805286/",
+      "contact_url": "https://www.miaminewtimes.com/food-drink/the-first-woman-to-win-top-chef-is-opening-a-miami-restaurant-40603297/",
       "contact_email": null,
-      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
-      "score": 84,
-      "confidence": 0.6,
-      "why_it_matters": "Early editorial signal from Haute Living — luxury + networking keywords",
-      "source_id": "haute_living",
-      "source_name": "Haute Living",
-      "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-12-08T02:45:17.304105+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "ask_for": "",
+      "score": 86,
+      "confidence": 0.5,
+      "why_it_matters": "From Miami New Times · Food — networking keywords",
+      "source_id": "miami_new_times_food",
+      "source_name": "Miami New Times · Food",
+      "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
+      "first_seen_at": "2026-12-11T06:22:19.283063+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": null,
       "source_trail": [
         {
-          "source_id": "haute_living",
-          "source_name": "Haute Living",
-          "seen_at": "2026-12-08T02:45:17.304105+00:00",
-          "url": "https://hauteliving.com/2026/12/miami-art-week-2026-art-basel-collector-amina-vassa-diary/805286/"
+          "source_id": "miami_new_times_food",
+          "source_name": "Miami New Times · Food",
+          "seen_at": "2026-12-11T06:22:19.283063+00:00",
+          "url": "https://www.miaminewtimes.com/food-drink/the-first-woman-to-win-top-chef-is-opening-a-miami-restaurant-40603297/"
         }
       ]
     },
@@ -1200,7 +1202,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1212,68 +1214,68 @@
       ]
     },
     {
-      "id": "6d3c797bb17ddc22e41b52cf704392afdfe2d409",
-      "title": "NMG Holiday Dinner",
-      "summary": "",
-      "starts_at": "2026-12-17T19:00:00-05:00",
-      "ends_at": "2026-12-17T21:00:00-05:00",
-      "all_day": false,
-      "venue": "Miami, FL",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://luma.com/nmgholiday",
-      "rsvp_url": "https://luma.com/nmgholiday",
-      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/eq/3e3a704e-151f-4800-9f0a-1af3d01dcc90.jpg",
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality",
-        "networking"
-      ],
-      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
-      "contact_url": null,
-      "contact_email": null,
-      "ask_for": "New Miami Girls - Events, New Miami Girls, Elen Boesing",
-      "score": 82,
-      "confidence": 0.8,
-      "why_it_matters": "From Luma Miami · Food & Chef — at Miami, FL",
-      "source_id": "luma_culinary_miami",
-      "source_name": "Luma Miami · Food & Chef",
-      "source_url": "https://luma.com/miami",
-      "first_seen_at": "2026-12-05T21:05:54.467275+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
-      "lead_hours": 290,
-      "source_trail": [
-        {
-          "source_id": "luma_culinary_miami",
-          "source_name": "Luma Miami · Food & Chef",
-          "seen_at": "2026-12-05T21:05:54.467275+00:00",
-          "url": "https://luma.com/nmgholiday"
-        }
-      ]
-    },
-    {
-      "id": "40d9baa2921a8f67f588d39b0811eac275d2c9c1",
-      "title": "Art Basel Miami Beach Is a Wrap. Here Are the 2027 Art Fairs Worth Booking a Flight For",
-      "summary": "From Art Basel Qatar to Art Basel Paris, the 2027 art fairs worth traveling for, with dates for Frieze, TEFAF, ARCOmadrid and more. The post Art Basel Miami Beach Is a Wrap. Here Are the 2027 Art Fairs Worth Booking a Flight For appeared first on Haute Living .",
+      "id": "e36b415e8b403219e0622732c24a9fae985dc96c",
+      "title": "Exclusive: New Miami restaurant serves up nostalgia and ice-cold martinis",
+      "summary": "A stunning new restaurant in Sunny Isles Beach is opening on Dec. 11 with a nostalgic American menu, ribeye, and cold martinis.",
       "starts_at": null,
       "ends_at": null,
       "all_day": false,
       "venue": "",
-      "neighborhood": "Miami Beach",
+      "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://hauteliving.com/2026/12/art-fairs-2027/805024/",
-      "rsvp_url": "https://hauteliving.com/2026/12/art-fairs-2027/805024/",
+      "url": "https://www.miaminewtimes.com/food-drink/new-miami-restaurant-serves-up-nostalgia-and-ice-cold-martinis-40603477/",
+      "rsvp_url": "https://www.miaminewtimes.com/food-drink/new-miami-restaurant-serves-up-nostalgia-and-ice-cold-martinis-40603477/",
       "image_url": null,
       "access": "public",
-      "industry": "art_fashion",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "culture",
+        "editorial"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://www.miaminewtimes.com/food-drink/new-miami-restaurant-serves-up-nostalgia-and-ice-cold-martinis-40603477/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 78,
+      "confidence": 0.5,
+      "why_it_matters": "From Miami New Times · Food — networking keywords",
+      "source_id": "miami_new_times_food",
+      "source_name": "Miami New Times · Food",
+      "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
+      "first_seen_at": "2026-12-11T06:22:19.282100+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
+      "lead_hours": null,
+      "source_trail": [
+        {
+          "source_id": "miami_new_times_food",
+          "source_name": "Miami New Times · Food",
+          "seen_at": "2026-12-11T06:22:19.282100+00:00",
+          "url": "https://www.miaminewtimes.com/food-drink/new-miami-restaurant-serves-up-nostalgia-and-ice-cold-martinis-40603477/"
+        }
+      ]
+    },
+    {
+      "id": "e06a2f7ed3095a58981e26ea5d56f9b2b522ffa8",
+      "title": "Haute Exclusive: Karlie Kloss Goes Into the Wild With Cartier",
+      "summary": "At Cartier’s Miami Design District boutique, Karlie Kloss talks with Haute Living about the necklace she wore for the maison’s Into the Wild cocktail, the lore of María Félix and more. The post Haute Exclusive: Karlie Kloss Goes Into the Wild With Cartier appeared first on Haute Living .",
+      "starts_at": null,
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Design District",
+      "city": "Miami",
+      "url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/",
+      "rsvp_url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/",
+      "image_url": null,
+      "access": "public",
+      "industry": "hospitality",
       "categories": [
         "editorial",
         "luxury"
       ],
       "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://hauteliving.com/2026/12/art-fairs-2027/805024/",
+      "contact_url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/",
       "contact_email": null,
       "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
       "score": 78,
@@ -1282,15 +1284,15 @@
       "source_id": "haute_living",
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-12-08T02:45:17.303915+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "first_seen_at": "2026-12-11T06:22:15.358926+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": null,
       "source_trail": [
         {
           "source_id": "haute_living",
           "source_name": "Haute Living",
-          "seen_at": "2026-12-08T02:45:17.303915+00:00",
-          "url": "https://hauteliving.com/2026/12/art-fairs-2027/805024/"
+          "seen_at": "2026-12-11T06:22:15.358926+00:00",
+          "url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/"
         }
       ]
     },
@@ -1324,7 +1326,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-08T23:53:28.985352+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1365,7 +1367,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-10T03:54:28.656428+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1406,7 +1408,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1414,47 +1416,6 @@
           "source_name": "The Standard Spa Miami Beach",
           "seen_at": "2026-12-10T03:54:37.308656+00:00",
           "url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026"
-        }
-      ]
-    },
-    {
-      "id": "74abca800b6f8aeda1dd576e55253c648932880b",
-      "title": "Pop-Up with Donde Esteban",
-      "summary": "Donde Esteban is a Colombian resortwear brand inspired by the spirit of an endless summer. Blending Caribbean and Mediterranean influences, the collection features vibrant printed silks, colorful knitwear and relaxed unisex silhouettes.Shop a selection of their pieces on property for a limited time.",
-      "starts_at": "2026-12-10T12:00:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "The Standard Spa Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/donde-esteban-pop-up-december-2026",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/donde-esteban-pop-up-december-2026",
-      "image_url": null,
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury"
-      ],
-      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
-      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
-      "contact_email": "MiamiEvents@StandardMiami.com",
-      "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 74,
-      "confidence": 0.9,
-      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
-      "source_id": "the_standard_miami",
-      "source_name": "The Standard Spa Miami Beach",
-      "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-12-08T02:45:20.465583+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
-      "lead_hours": 62,
-      "source_trail": [
-        {
-          "source_id": "the_standard_miami",
-          "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-12-08T02:45:20.465583+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/donde-esteban-pop-up-december-2026"
         }
       ]
     },
@@ -1481,14 +1442,14 @@
       "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
       "contact_email": "MiamiEvents@StandardMiami.com",
       "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 68,
+      "score": 74,
       "confidence": 0.9,
       "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
       "source_id": "the_standard_miami",
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-11-27T21:48:04.248127+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1529,7 +1490,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-04T21:20:44.753865+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1570,7 +1531,7 @@
       "source_name": "Beacon Council RSS",
       "source_url": "https://www.beaconcouncil.com/events/feed/",
       "first_seen_at": "2026-11-09T22:50:53.261145+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 754,
       "source_trail": [
         {
@@ -1618,7 +1579,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-10T03:54:49.329982+00:00",
+      "last_seen_at": "2026-12-11T06:22:35.721881+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
