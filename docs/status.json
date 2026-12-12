@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T06:22:49.675342+00:00",
+  "generated_at": "2026-12-12T06:20:34.024487+00:00",
   "ok": true,
-  "event_count": 24,
+  "event_count": 22,
   "preserved_previous": false,
-  "raw_fetched": 381,
+  "raw_fetched": 378,
   "sources": [
     {
       "id": "haute_living",
       "name": "Haute Living",
       "ok": true,
-      "fetched": 11,
+      "fetched": 8,
       "error": null,
-      "duration_ms": 4719
+      "duration_ms": 5177
     },
     {
       "id": "world_red_eye",
       "name": "World Red Eye",
       "ok": true,
-      "fetched": 11,
+      "fetched": 9,
       "error": null,
-      "duration_ms": 1530
+      "duration_ms": 1569
     },
     {
       "id": "miami_beach_events",
@@ -35,7 +35,7 @@
       "ok": true,
       "fetched": 30,
       "error": null,
-      "duration_ms": 1441
+      "duration_ms": 1842
     },
     {
       "id": "the_bass_rss",
@@ -51,15 +51,15 @@
       "ok": true,
       "fetched": 10,
       "error": null,
-      "duration_ms": 1730
+      "duration_ms": 1721
     },
     {
       "id": "beacon_council",
       "name": "Beacon Council",
       "ok": true,
-      "fetched": 2,
+      "fetched": 1,
       "error": null,
-      "duration_ms": 1577
+      "duration_ms": 1568
     },
     {
       "id": "beacon_council_rss",
@@ -67,23 +67,23 @@
       "ok": true,
       "fetched": 2,
       "error": null,
-      "duration_ms": 1025
+      "duration_ms": 1036
     },
     {
       "id": "faena",
       "name": "Faena Miami Beach",
       "ok": true,
-      "fetched": 25,
+      "fetched": 26,
       "error": null,
-      "duration_ms": 24272
+      "duration_ms": 24122
     },
     {
       "id": "faena_links",
       "name": "Faena Miami Beach Links",
       "ok": true,
-      "fetched": 3,
+      "fetched": 2,
       "error": null,
-      "duration_ms": 795
+      "duration_ms": 944
     },
     {
       "id": "wr_chess",
@@ -91,7 +91,7 @@
       "ok": true,
       "fetched": 4,
       "error": null,
-      "duration_ms": 2421
+      "duration_ms": 2206
     },
     {
       "id": "wr_chess_links",
@@ -107,7 +107,7 @@
       "ok": true,
       "fetched": 1,
       "error": null,
-      "duration_ms": 1779
+      "duration_ms": 1331
     },
     {
       "id": "fontainebleau",
@@ -115,7 +115,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1265
+      "duration_ms": 1263
     },
     {
       "id": "loews_miami",
@@ -123,7 +123,7 @@
       "ok": true,
       "fetched": 20,
       "error": null,
-      "duration_ms": 1723
+      "duration_ms": 1700
     },
     {
       "id": "st_regis_bal_harbour",
@@ -131,7 +131,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1664
+      "duration_ms": 1714
     },
     {
       "id": "delano_miami",
@@ -139,7 +139,7 @@
       "ok": true,
       "fetched": 2,
       "error": null,
-      "duration_ms": 1286
+      "duration_ms": 1283
     },
     {
       "id": "w_south_beach",
@@ -147,7 +147,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1313
+      "duration_ms": 1003
     },
     {
       "id": "one_hotel_south_beach",
@@ -155,7 +155,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 1712
+      "duration_ms": 1725
     },
     {
       "id": "the_standard_miami",
@@ -163,7 +163,7 @@
       "ok": true,
       "fetched": 7,
       "error": null,
-      "duration_ms": 10255
+      "duration_ms": 10325
     },
     {
       "id": "setai_miami",
@@ -171,7 +171,7 @@
       "ok": true,
       "fetched": 5,
       "error": null,
-      "duration_ms": 1635
+      "duration_ms": 1640
     },
     {
       "id": "surf_club",
@@ -179,7 +179,7 @@
       "ok": true,
       "fetched": 5,
       "error": null,
-      "duration_ms": 1937
+      "duration_ms": 1375
     },
     {
       "id": "edition_miami",
@@ -187,7 +187,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1505
+      "duration_ms": 1430
     },
     {
       "id": "moore_miami",
@@ -195,7 +195,7 @@
       "ok": true,
       "fetched": 2,
       "error": null,
-      "duration_ms": 1296
+      "duration_ms": 1285
     },
     {
       "id": "soho_beach_house",
@@ -203,7 +203,7 @@
       "ok": true,
       "fetched": 7,
       "error": null,
-      "duration_ms": 2930
+      "duration_ms": 2734
     },
     {
       "id": "casa_tua_club",
@@ -211,7 +211,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 1332
+      "duration_ms": 1359
     },
     {
       "id": "zzs_club",
@@ -219,7 +219,7 @@
       "ok": true,
       "fetched": 2,
       "error": null,
-      "duration_ms": 2074
+      "duration_ms": 2110
     },
     {
       "id": "bath_club",
@@ -227,7 +227,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 1317
+      "duration_ms": 1348
     },
     {
       "id": "casa_neos",
@@ -235,7 +235,7 @@
       "ok": true,
       "fetched": 2,
       "error": null,
-      "duration_ms": 1421
+      "duration_ms": 1458
     },
     {
       "id": "art_basel",
@@ -243,7 +243,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 2144
+      "duration_ms": 1954
     },
     {
       "id": "design_miami",
@@ -251,7 +251,7 @@
       "ok": true,
       "fetched": 6,
       "error": null,
-      "duration_ms": 1602
+      "duration_ms": 1581
     },
     {
       "id": "miami_fashion_week",
@@ -275,7 +275,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1277
+      "duration_ms": 1279
     },
     {
       "id": "sobewff_ics",
@@ -283,7 +283,7 @@
       "ok": true,
       "fetched": 1,
       "error": null,
-      "duration_ms": 1560
+      "duration_ms": 1578
     },
     {
       "id": "luma_culinary_miami",
@@ -291,7 +291,7 @@
       "ok": true,
       "fetched": 1,
       "error": null,
-      "duration_ms": 1503
+      "duration_ms": 1999
     },
     {
       "id": "eater_miami",
@@ -299,15 +299,15 @@
       "ok": true,
       "fetched": 5,
       "error": null,
-      "duration_ms": 1295
+      "duration_ms": 1341
     },
     {
       "id": "miami_new_times_food",
       "name": "Miami New Times · Food",
       "ok": true,
-      "fetched": 3,
+      "fetched": 5,
       "error": null,
-      "duration_ms": 1278
+      "duration_ms": 1276
     },
     {
       "id": "infatuation_miami",
@@ -315,7 +315,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 404",
-      "duration_ms": 1597
+      "duration_ms": 1970
     },
     {
       "id": "timeout_miami_food",
@@ -323,7 +323,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 404",
-      "duration_ms": 1933
+      "duration_ms": 1547
     },
     {
       "id": "eventbrite_miami_food",
@@ -331,7 +331,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 3350
+      "duration_ms": 3509
     },
     {
       "id": "localwineevents_miami",
@@ -339,15 +339,15 @@
       "ok": true,
       "fetched": 5,
       "error": null,
-      "duration_ms": 1611
+      "duration_ms": 1626
     },
     {
       "id": "resy_experiences",
       "name": "Resy Experiences · Miami",
       "ok": true,
-      "fetched": 150,
+      "fetched": 151,
       "error": null,
-      "duration_ms": 948
+      "duration_ms": 757
     },
     {
       "id": "resy_miami_watch",
@@ -355,7 +355,7 @@
       "ok": true,
       "fetched": 2,
       "error": null,
-      "duration_ms": 1511
+      "duration_ms": 1506
     },
     {
       "id": "mandolin_aegean",
@@ -363,7 +363,7 @@
       "ok": true,
       "fetched": 1,
       "error": null,
-      "duration_ms": 1341
+      "duration_ms": 1275
     },
     {
       "id": "cote_miami",
@@ -371,7 +371,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 404",
-      "duration_ms": 1628
+      "duration_ms": 1603
     },
     {
       "id": "boat_show",
@@ -379,7 +379,7 @@
       "ok": true,
       "fetched": 1,
       "error": null,
-      "duration_ms": 1618
+      "duration_ms": 1296
     },
     {
       "id": "uli_seflorida",
@@ -387,7 +387,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1282
+      "duration_ms": 1286
     },
     {
       "id": "bisnow_sf",
@@ -395,7 +395,7 @@
       "ok": true,
       "fetched": 2,
       "error": null,
-      "duration_ms": 1289
+      "duration_ms": 1288
     },
     {
       "id": "naiop_sfl",
@@ -403,7 +403,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1264
+      "duration_ms": 1266
     },
     {
       "id": "miami_realtors",
@@ -411,7 +411,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1270
+      "duration_ms": 1269
     },
     {
       "id": "gmbha",
@@ -419,7 +419,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1263
+      "duration_ms": 16109
     },
     {
       "id": "ahla",
@@ -427,7 +427,7 @@
       "ok": true,
       "fetched": 3,
       "error": null,
-      "duration_ms": 1383
+      "duration_ms": 1433
     },
     {
       "id": "f1_miami",
@@ -435,7 +435,7 @@
       "ok": true,
       "fetched": 4,
       "error": null,
-      "duration_ms": 2402
+      "duration_ms": 2290
     },
     {
       "id": "miami_open",
@@ -443,7 +443,7 @@
       "ok": true,
       "fetched": 11,
       "error": null,
-      "duration_ms": 1481
+      "duration_ms": 4087
     },
     {
       "id": "inter_miami",
@@ -451,7 +451,7 @@
       "ok": true,
       "fetched": 4,
       "error": null,
-      "duration_ms": 1366
+      "duration_ms": 1411
     },
     {
       "id": "miami_heat",
@@ -459,7 +459,7 @@
       "ok": false,
       "fetched": 0,
       "error": "HTTP 403",
-      "duration_ms": 1303
+      "duration_ms": 1336
     },
     {
       "id": "fifa_miami",
@@ -467,7 +467,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 1403
+      "duration_ms": 1365
     },
     {
       "id": "backgammon_society",
@@ -475,7 +475,7 @@
       "ok": true,
       "fetched": 10,
       "error": null,
-      "duration_ms": 2188
+      "duration_ms": 2159
     },
     {
       "id": "backgammon_social_miami",
@@ -483,7 +483,7 @@
       "ok": true,
       "fetched": 1,
       "error": null,
-      "duration_ms": 1235
+      "duration_ms": 630
     },
     {
       "id": "luma_miami",
@@ -507,7 +507,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 1541
+      "duration_ms": 1532
     },
     {
       "id": "gmcvb",
@@ -515,7 +515,7 @@
       "ok": true,
       "fetched": 20,
       "error": null,
-      "duration_ms": 1673
+      "duration_ms": 1613
     },
     {
       "id": "pr_newswire_miami",
@@ -523,7 +523,7 @@
       "ok": true,
       "fetched": 0,
       "error": null,
-      "duration_ms": 1507
+      "duration_ms": 1524
     }
   ]
 }
