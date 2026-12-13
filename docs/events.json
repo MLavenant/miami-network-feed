@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:20:34.022862+00:00",
+  "generated_at": "2026-12-13T05:00:40.792090+00:00",
   "timezone": "America/New_York",
   "version": 1,
   "event_count": 22,
@@ -580,17 +580,17 @@
   ],
   "events": [
     {
-      "id": "962e3c8d773831d50602f2d1b03109bec20beb1d",
+      "id": "0923b15dcfcd8cf20c7b527255011046d54bed74",
       "title": "Cin Cin Brunch | Bottomless Cocktails $35",
       "summary": "Say cin cin to the weekend at LITO, a Southern European restaurant in Wynwood. Every Saturday and Sunday, from 11am to 3pm, add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. Pair them with our weekend brunch menu, ordered separately, and stay for a long, sunny lunch with good company. The Cin Cin Brunch is paid at the restaurant. This booking rese",
-      "starts_at": "2026-12-12T12:00:00-05:00",
-      "ends_at": "2026-12-12T15:00:00-05:00",
+      "starts_at": "2026-12-13T12:00:00-05:00",
+      "ends_at": "2026-12-13T15:00:00-05:00",
       "all_day": false,
       "venue": "Lito Miami",
       "neighborhood": "Wynwood",
       "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-12-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-12-6",
+      "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-13-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-13-6",
       "image_url": "https://image.resy.com/3/003/2/99726/506fe5e5cbd65cf2040ee6ad868ab14422b090be/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
@@ -608,138 +608,15 @@
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-06T21:03:54.562729+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
-      "lead_hours": 139,
+      "first_seen_at": "2026-12-13T05:00:13.283915+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "lead_hours": 11,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-06T21:03:54.562729+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-12-6"
-        }
-      ]
-    },
-    {
-      "id": "fc98ef8b4457bac580ea26d7008eb82a32abd401",
-      "title": "The Art of Dessert at Le Jardinier",
-      "summary": "**Saturday, December 12th**\n\n**12:00PM - 3:30PM**\n\n**$95 per Person + Tax & Gratuity**\n\nDiscover the sweet side of Le Jardinier with a four-course tasting devoted entirely to dessert. On December 12, join Michelin-starred Le Jardinier for a 4-course tasting from Executive Chef James Friedberg and Pastry Chef Nazareth Lizardi that turns dessert into the main event.\n\n\n\nIndulge this holiday season with an experience worth sharing, especially with the friend who never passes up dessert. Join us on S",
-      "starts_at": "2026-12-12T12:00:00-05:00",
-      "ends_at": "2026-12-12T14:00:00-05:00",
-      "all_day": false,
-      "venue": "Le Jardinier Miami",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/the-art-of-dessert-at-le-jardinier-2026-12-12-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/the-art-of-dessert-at-le-jardinier-2026-12-12-6",
-      "image_url": "https://image.resy.com/3/003/2/35005/53055230f811c53cbb20964b4a2b092825497055/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Le Jardinier Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-10T03:54:32.971903+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
-      "lead_hours": 61,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-10T03:54:32.971903+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/the-art-of-dessert-at-le-jardinier-2026-12-12-6"
-        }
-      ]
-    },
-    {
-      "id": "9e5740ae3573afbf81065298f1b408e6817513e8",
-      "title": "Exclusive Wine Tasting Experience",
-      "summary": "*A multi-sensory journey of flavor, aroma, and texture.*",
-      "starts_at": "2026-12-12T15:00:00-05:00",
-      "ends_at": "2026-12-12T17:30:00-05:00",
-      "all_day": false,
-      "venue": "Hakkasan Miami",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-12-12-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-12-12-6",
-      "image_url": "https://image.resy.com/3/003/2/93714/3a62529ac81adbb946f1fecabe4cddca1a912523/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Hakkasan Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-12T06:20:03.547869+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
-      "lead_hours": 13,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-12T06:20:03.547869+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-12-12-6"
-        }
-      ]
-    },
-    {
-      "id": "12e2f11a96dcaab7d6a12dd36bfd319c96647249",
-      "title": "Embers Over South Beach – A Woodfire Grill Dinner Experience",
-      "summary": "Fire. Flavor. Miami nights.\n\nExperience the spirit of the Argentine asado reimagined for South Beach at Loews Miami Beach Hotel. Set beneath the palms on our poolside, oceanfront terrace, this open-flame dining experience features an expansive wood fire grill menu of prime steaks, fresh seafood and house-made sausages alongside vibrant crudos, seasonal salads and more.\n\nWith smoky flavors, handcrafted cocktails and ocean breezes setting the tone, it’s an al fresco evening designed for nights to ",
-      "starts_at": "2026-12-12T18:00:00-05:00",
-      "ends_at": "2026-12-12T20:00:00-05:00",
-      "all_day": false,
-      "venue": "Preston's Market at Loews Miami Beach Hotel",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/embers-over-south-beach-a-woodfire-grill-dinner-experience-2026-12-12-7",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/embers-over-south-beach-a-woodfire-grill-dinner-experience-2026-12-12-7",
-      "image_url": "https://image.resy.com/3/003/2/32639/5d10a20264148e1569dbf48d85dfc01bdc77cf10/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Preston's Market at Loews Miami Beach Hotel",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-12T06:20:03.547904+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
-      "lead_hours": 16,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-12T06:20:03.547904+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/embers-over-south-beach-a-woodfire-grill-dinner-experience-2026-12-12-7"
+          "seen_at": "2026-12-13T05:00:13.283915+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-13-6"
         }
       ]
     },
@@ -773,7 +650,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-10T03:54:32.972208+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 163,
       "source_trail": [
         {
@@ -814,7 +691,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-11T06:22:20.228199+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 160,
       "source_trail": [
         {
@@ -822,6 +699,129 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-11T06:22:20.228199+00:00",
           "url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6"
+        }
+      ]
+    },
+    {
+      "id": "8c1b622b867fb9e2ed062690a4192e29cbe6854b",
+      "title": "Italy vs. Spain Blind Tasting",
+      "summary": "Join us at La Bibliothèque for an evening of discovery, comparison, and friendly competition as Italy and Spain go head-to-head in a guided blind wine tasting.\n\nThroughout four tasting rounds, guests will sample eight wines served side by side, featuring selections from both countries. The lineup includes sparkling wines, whites, and reds, each thoughtfully paired with cheese to enhance the tasting experience. Before each reveal, guests will be invited to guess the origin of each wine and vote f",
+      "starts_at": "2026-12-19T19:00:00-05:00",
+      "ends_at": "2026-12-19T21:00:00-05:00",
+      "all_day": false,
+      "venue": "La Bibliothèque By Chèvre Miami",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/italy-vs-spain-blind-tasting-2026-12-19-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/italy-vs-spain-blind-tasting-2026-12-19-6",
+      "image_url": "https://image.resy.com/3/003/2/71293/36e01963b5b9857292173c01a87cf24978434be6/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at La Bibliothèque By Chèvre Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-13T05:00:13.284318+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "lead_hours": 162,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-13T05:00:13.284318+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/italy-vs-spain-blind-tasting-2026-12-19-6"
+        }
+      ]
+    },
+    {
+      "id": "04ea53c821de2d9dc84ea1b81c97756d5f34bc8e",
+      "title": "Christmas Cookie Tins",
+      "summary": "Give the gift of something homemade this season. Our holiday cookie tins are scratch-baked in our kitchen and filled with an assortment of our favorite holiday cookies. They're ready for gifting, bringing to a party or keeping all to yourself.\n\nOrders can be placed through Resy or in person at Pastis, now until December 18th.\n\n\n\nPlease plan to pick up your cookie tin on the 23rd between 3–5 PM. ⁠If you need to pick up on Christmas Eve 12/24, please email us at pastismiami.info@starr-restaurant.c",
+      "starts_at": "2026-12-23T15:00:00-05:00",
+      "ends_at": "2026-12-23T17:00:00-05:00",
+      "all_day": false,
+      "venue": "Pastis - Wynwood",
+      "neighborhood": "Wynwood",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/christmas-cookie-tins-2026-12-23-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/christmas-cookie-tins-2026-12-23-6",
+      "image_url": "https://image.resy.com/3/003/2/66878/49087c2d4ff8218206784a9c98481e3a75e0fe36/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Pastis - Wynwood",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-13T05:00:13.284428+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "lead_hours": 254,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-13T05:00:13.284428+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/christmas-cookie-tins-2026-12-23-6"
+        }
+      ]
+    },
+    {
+      "id": "3562714c20d8229cf86fb35da56863e66bd51323",
+      "title": "Flavors of Winter: Christmas Eve at Le Jardinier Miami",
+      "summary": "**Thursday, December 24th**\n\n**5pm to 9:30pm**\n\n**$185 per person plus Tax and 20% Gratuity**\n\nSavor the holiday season at Michelin-starred Le Jardinier Miami this Christmas Eve, Thursday, December 24th, in the heart of the Design District.\n\nExecutive Chef James Friedberg and Chef de Cuisine Mario da Silva present a 4-course holiday tasting menu that brings the richness of winter to every course. Enhance the evening with an optional wine pairing, and enjoy a festive Christmas Eve dinner with fam",
+      "starts_at": "2026-12-24T17:00:00-05:00",
+      "ends_at": "2026-12-24T19:00:00-05:00",
+      "all_day": false,
+      "venue": "Le Jardinier Miami",
+      "neighborhood": "Design District",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6",
+      "image_url": "https://image.resy.com/3/003/2/35005/93aa36777148518dfdf19c13e038a2d32b6f9250/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Le Jardinier Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-13T05:00:13.284563+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "lead_hours": 280,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-13T05:00:13.284563+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6"
         }
       ]
     },
@@ -856,7 +856,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -898,7 +898,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -940,7 +940,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-01T03:30:53.113903+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 380,
       "source_trail": [
         {
@@ -982,7 +982,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 516,
       "source_trail": [
         {
@@ -1024,7 +1024,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 305,
       "source_trail": [
         {
@@ -1066,7 +1066,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1108,7 +1108,7 @@
       "source_name": "Luma Miami · Food & Chef",
       "source_url": "https://luma.com/miami",
       "first_seen_at": "2026-12-05T21:05:54.467275+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 290,
       "source_trail": [
         {
@@ -1150,7 +1150,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1192,7 +1192,7 @@
       "source_name": "Miami New Times · Food",
       "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
       "first_seen_at": "2026-12-11T06:22:19.282100+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1233,7 +1233,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-11T06:22:15.358926+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1274,7 +1274,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-10T03:54:28.656428+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1315,7 +1315,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1327,17 +1327,17 @@
       ]
     },
     {
-      "id": "571336cce053a196a8db384fb4a72d839aad91a2",
-      "title": "Pop-Up with rag & bone",
-      "summary": "Rag & bone, the renowned New York label blends classic British tailoring with American workwear and an understated downtown aesthetic. Shop its signature denim alongside contemporary womenswear and menswear.",
-      "starts_at": "2026-12-12T12:00:00-05:00",
+      "id": "9d34698282695c8b697e4581907e2c7fd90a6fe3",
+      "title": "Pop-Up with Phantasmagoria",
+      "summary": "Phantasmagoria is a luxury resortwear label known for statement caftans and dresses in pure silk crepe, Italian silk blends, intricate brocade and soft cotton terry. Bold colors, distinctive prints and flowing silhouettes define its made-to-order pieces, crafted in the US, with select designs",
+      "starts_at": "2026-12-19T12:00:00-05:00",
       "ends_at": null,
       "all_day": false,
       "venue": "The Standard Spa Miami Beach",
       "neighborhood": "Miami Beach",
       "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/rag-bone-pop-up",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/rag-bone-pop-up",
+      "url": "https://www.standardhotels.com/miami/happenings/phantasmagoria-pop-up",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/phantasmagoria-pop-up",
       "image_url": null,
       "access": "public",
       "industry": "hospitality",
@@ -1349,21 +1349,21 @@
       "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
       "contact_email": "MiamiEvents@StandardMiami.com",
       "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 74,
+      "score": 68,
       "confidence": 0.9,
       "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
       "source_id": "the_standard_miami",
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-11-27T21:48:04.248127+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "first_seen_at": "2026-12-04T21:20:44.753865+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
           "source_id": "the_standard_miami",
           "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-11-27T21:48:04.248127+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/rag-bone-pop-up"
+          "seen_at": "2026-12-04T21:20:44.753865+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/phantasmagoria-pop-up"
         }
       ]
     },
@@ -1398,7 +1398,7 @@
       "source_name": "Miami New Times · Food",
       "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
       "first_seen_at": "2026-12-12T06:20:02.793236+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1410,17 +1410,17 @@
       ]
     },
     {
-      "id": "9d34698282695c8b697e4581907e2c7fd90a6fe3",
-      "title": "Pop-Up with Phantasmagoria",
-      "summary": "Phantasmagoria is a luxury resortwear label known for statement caftans and dresses in pure silk crepe, Italian silk blends, intricate brocade and soft cotton terry. Bold colors, distinctive prints and flowing silhouettes define its made-to-order pieces, crafted in the US, with select designs",
-      "starts_at": "2026-12-19T12:00:00-05:00",
+      "id": "691d5af796fdcbf49fb71d44248b1d86e5df4e70",
+      "title": "Pop-Up with Yew Yew",
+      "summary": "Shop smoking accessories reimagined through contemporary design, from sculptural glass pipes and bongs to colorful ashtrays, grinders and hemp gummies. Inspired by art and interior design, Yew Yew gives everyday objects playful shapes and unexpected color.",
+      "starts_at": "2026-12-20T12:00:00-05:00",
       "ends_at": null,
       "all_day": false,
       "venue": "The Standard Spa Miami Beach",
       "neighborhood": "Miami Beach",
       "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/phantasmagoria-pop-up",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/phantasmagoria-pop-up",
+      "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
       "image_url": null,
       "access": "public",
       "industry": "hospitality",
@@ -1438,15 +1438,15 @@
       "source_id": "the_standard_miami",
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-12-04T21:20:44.753865+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
-      "lead_hours": 355,
+      "first_seen_at": "2026-12-13T05:00:12.058565+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "lead_hours": 179,
       "source_trail": [
         {
           "source_id": "the_standard_miami",
           "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-12-04T21:20:44.753865+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/phantasmagoria-pop-up"
+          "seen_at": "2026-12-13T05:00:12.058565+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up"
         }
       ]
     },
@@ -1481,7 +1481,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-12T06:20:21.321204+00:00",
+      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
