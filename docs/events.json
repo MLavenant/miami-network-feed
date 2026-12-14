@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T05:00:40.792090+00:00",
+  "generated_at": "2026-12-14T04:06:51.936504+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 22,
+  "event_count": 23,
   "industries": [
     "hospitality",
     "sports",
@@ -580,18 +580,18 @@
   ],
   "events": [
     {
-      "id": "0923b15dcfcd8cf20c7b527255011046d54bed74",
-      "title": "Cin Cin Brunch | Bottomless Cocktails $35",
-      "summary": "Say cin cin to the weekend at LITO, a Southern European restaurant in Wynwood. Every Saturday and Sunday, from 11am to 3pm, add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. Pair them with our weekend brunch menu, ordered separately, and stay for a long, sunny lunch with good company. The Cin Cin Brunch is paid at the restaurant. This booking rese",
-      "starts_at": "2026-12-13T12:00:00-05:00",
-      "ends_at": "2026-12-13T15:00:00-05:00",
+      "id": "a2990aa78cebed14420a5af374c1c108af217437",
+      "title": "Bay Club Comedy Night",
+      "summary": "Welcome Back to Bay Club Comedy Night! We’ve been bringing the laughs longer than most Miami flings last — and we’re just getting started.\n\nCome laugh, sip, snack, and vibe with us. 21+ Only.   Strictly 21+. Guests must arrive by 8:30 PM to guarantee entry.\nTickets will not be accepted after 8:45 PM — no exceptions.\n\nWe want everyone to enjoy the full comedy experience without interruptions, so please plan ahead and arrive on time. Trust us — you don’t want to miss the opening laughs or lose you",
+      "starts_at": "2026-12-14T20:30:00-05:00",
+      "ends_at": "2026-12-14T22:30:00-05:00",
       "all_day": false,
-      "venue": "Lito Miami",
-      "neighborhood": "Wynwood",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-13-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-13-6",
-      "image_url": "https://image.resy.com/3/003/2/99726/506fe5e5cbd65cf2040ee6ad868ab14422b090be/jpg/640x360",
+      "venue": "Lucali Miami",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/bay-club-comedy-night-2026-12-14-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/bay-club-comedy-night-2026-12-14-6",
+      "image_url": "https://image.resy.com/3/003/2/89393/6a6ecb2507e8512c6365344d37c884099af4d70c/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
       "categories": [
@@ -604,19 +604,19 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Lito Miami",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury + networking keywords — at Lucali Miami",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-13T05:00:13.283915+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
-      "lead_hours": 11,
+      "first_seen_at": "2026-12-14T04:06:23.465760+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
+      "lead_hours": 21,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-13T05:00:13.283915+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-13-6"
+          "seen_at": "2026-12-14T04:06:23.465760+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/bay-club-comedy-night-2026-12-14-6"
         }
       ]
     },
@@ -650,7 +650,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-10T03:54:32.972208+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 163,
       "source_trail": [
         {
@@ -691,7 +691,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-11T06:22:20.228199+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 160,
       "source_trail": [
         {
@@ -699,6 +699,47 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-11T06:22:20.228199+00:00",
           "url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6"
+        }
+      ]
+    },
+    {
+      "id": "d7c49d6966965727a207cae60b469b36316d5468",
+      "title": "Cin Cin Brunch | Bottomless Cocktails $35",
+      "summary": "Say cin cin to the weekend at LITO, a Southern European restaurant in Wynwood. Every Saturday and Sunday, from 11am to 3pm, add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. Pair them with our weekend brunch menu, ordered separately, and stay for a long, sunny lunch with good company. The Cin Cin Brunch is paid at the restaurant. This booking rese",
+      "starts_at": "2026-12-19T12:00:00-05:00",
+      "ends_at": "2026-12-19T15:00:00-05:00",
+      "all_day": false,
+      "venue": "Lito Miami",
+      "neighborhood": "Wynwood",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-19-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-19-6",
+      "image_url": "https://image.resy.com/3/003/2/99726/506fe5e5cbd65cf2040ee6ad868ab14422b090be/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Lito Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-14T04:06:23.465953+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
+      "lead_hours": 132,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-14T04:06:23.465953+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-19-6"
         }
       ]
     },
@@ -732,7 +773,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-13T05:00:13.284318+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 162,
       "source_trail": [
         {
@@ -773,7 +814,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-13T05:00:13.284428+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 254,
       "source_trail": [
         {
@@ -781,47 +822,6 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-13T05:00:13.284428+00:00",
           "url": "https://resy.com/cities/miami-fl/events/christmas-cookie-tins-2026-12-23-6"
-        }
-      ]
-    },
-    {
-      "id": "3562714c20d8229cf86fb35da56863e66bd51323",
-      "title": "Flavors of Winter: Christmas Eve at Le Jardinier Miami",
-      "summary": "**Thursday, December 24th**\n\n**5pm to 9:30pm**\n\n**$185 per person plus Tax and 20% Gratuity**\n\nSavor the holiday season at Michelin-starred Le Jardinier Miami this Christmas Eve, Thursday, December 24th, in the heart of the Design District.\n\nExecutive Chef James Friedberg and Chef de Cuisine Mario da Silva present a 4-course holiday tasting menu that brings the richness of winter to every course. Enhance the evening with an optional wine pairing, and enjoy a festive Christmas Eve dinner with fam",
-      "starts_at": "2026-12-24T17:00:00-05:00",
-      "ends_at": "2026-12-24T19:00:00-05:00",
-      "all_day": false,
-      "venue": "Le Jardinier Miami",
-      "neighborhood": "Design District",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6",
-      "image_url": "https://image.resy.com/3/003/2/35005/93aa36777148518dfdf19c13e038a2d32b6f9250/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Le Jardinier Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-13T05:00:13.284563+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
-      "lead_hours": 280,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-13T05:00:13.284563+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6"
         }
       ]
     },
@@ -856,7 +856,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -898,7 +898,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -940,7 +940,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-01T03:30:53.113903+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 380,
       "source_trail": [
         {
@@ -982,7 +982,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 516,
       "source_trail": [
         {
@@ -1024,7 +1024,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 305,
       "source_trail": [
         {
@@ -1066,7 +1066,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1078,8 +1078,8 @@
       ]
     },
     {
-      "id": "6d3c797bb17ddc22e41b52cf704392afdfe2d409",
-      "title": "NMG Holiday Dinner",
+      "id": "ed087ccbe5a5e8bfcd588b48ab46a6a08ee862d6",
+      "title": "New Miami Girls - Holiday Dinner",
       "summary": "",
       "starts_at": "2026-12-17T19:00:00-05:00",
       "ends_at": "2026-12-17T21:00:00-05:00",
@@ -1107,14 +1107,14 @@
       "source_id": "luma_culinary_miami",
       "source_name": "Luma Miami · Food & Chef",
       "source_url": "https://luma.com/miami",
-      "first_seen_at": "2026-12-05T21:05:54.467275+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
-      "lead_hours": 290,
+      "first_seen_at": "2026-12-14T04:06:22.509565+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
+      "lead_hours": 91,
       "source_trail": [
         {
           "source_id": "luma_culinary_miami",
           "source_name": "Luma Miami · Food & Chef",
-          "seen_at": "2026-12-05T21:05:54.467275+00:00",
+          "seen_at": "2026-12-14T04:06:22.509565+00:00",
           "url": "https://luma.com/nmgholiday"
         }
       ]
@@ -1150,7 +1150,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1192,7 +1192,7 @@
       "source_name": "Miami New Times · Food",
       "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
       "first_seen_at": "2026-12-11T06:22:19.282100+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1233,7 +1233,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-11T06:22:15.358926+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1274,7 +1274,7 @@
       "source_name": "Haute Living",
       "source_url": "https://hauteliving.com/feed/",
       "first_seen_at": "2026-12-10T03:54:28.656428+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1315,7 +1315,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1356,7 +1356,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-04T21:20:44.753865+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1364,6 +1364,47 @@
           "source_name": "The Standard Spa Miami Beach",
           "seen_at": "2026-12-04T21:20:44.753865+00:00",
           "url": "https://www.standardhotels.com/miami/happenings/phantasmagoria-pop-up"
+        }
+      ]
+    },
+    {
+      "id": "691d5af796fdcbf49fb71d44248b1d86e5df4e70",
+      "title": "Pop-Up with Yew Yew",
+      "summary": "Shop smoking accessories reimagined through contemporary design, from sculptural glass pipes and bongs to colorful ashtrays, grinders and hemp gummies. Inspired by art and interior design, Yew Yew gives everyday objects playful shapes and unexpected color.",
+      "starts_at": "2026-12-20T12:00:00-05:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "The Standard Spa Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
+      "image_url": null,
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury"
+      ],
+      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
+      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+      "contact_email": "MiamiEvents@StandardMiami.com",
+      "ask_for": "The Standard Miami Events Team or Spa Concierge",
+      "score": 68,
+      "confidence": 0.9,
+      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
+      "source_id": "the_standard_miami",
+      "source_name": "The Standard Spa Miami Beach",
+      "source_url": "https://www.standardhotels.com/happenings",
+      "first_seen_at": "2026-12-13T05:00:12.058565+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
+      "lead_hours": 179,
+      "source_trail": [
+        {
+          "source_id": "the_standard_miami",
+          "source_name": "The Standard Spa Miami Beach",
+          "seen_at": "2026-12-13T05:00:12.058565+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up"
         }
       ]
     },
@@ -1398,7 +1439,7 @@
       "source_name": "Miami New Times · Food",
       "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
       "first_seen_at": "2026-12-12T06:20:02.793236+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1406,47 +1447,6 @@
           "source_name": "Miami New Times · Food",
           "seen_at": "2026-12-12T06:20:02.793236+00:00",
           "url": "https://www.miaminewtimes.com/food-drink/palm-beachs-biggest-food-and-wine-festival-returns-this-weekend-40603602/"
-        }
-      ]
-    },
-    {
-      "id": "691d5af796fdcbf49fb71d44248b1d86e5df4e70",
-      "title": "Pop-Up with Yew Yew",
-      "summary": "Shop smoking accessories reimagined through contemporary design, from sculptural glass pipes and bongs to colorful ashtrays, grinders and hemp gummies. Inspired by art and interior design, Yew Yew gives everyday objects playful shapes and unexpected color.",
-      "starts_at": "2026-12-20T12:00:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "The Standard Spa Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
-      "image_url": null,
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury"
-      ],
-      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
-      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
-      "contact_email": "MiamiEvents@StandardMiami.com",
-      "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 62,
-      "confidence": 0.9,
-      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
-      "source_id": "the_standard_miami",
-      "source_name": "The Standard Spa Miami Beach",
-      "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-12-13T05:00:12.058565+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
-      "lead_hours": 179,
-      "source_trail": [
-        {
-          "source_id": "the_standard_miami",
-          "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-12-13T05:00:12.058565+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up"
         }
       ]
     },
@@ -1481,7 +1481,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-13T05:00:28.086557+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
@@ -1489,6 +1489,47 @@
           "source_name": "Backgammon Social Miami",
           "seen_at": "2026-12-04T21:20:39.049374+00:00",
           "url": "https://luma.com/backga-1moo"
+        }
+      ]
+    },
+    {
+      "id": "5fed84261fa927669489c88efcc3e5f300b808db",
+      "title": "Hard Rock Bet Takes Over South Florida With a $1 Million Slots Winner, DJ Khaled and Fat Joe",
+      "summary": "Hard Rock Bet staged a star-studded takeover of South Florida on Saturday, December 12, 2026, spanning the Seminole Hard Rock Hotel & Casino Hollywood and Downtown Miami’s Kaseya Center. The day paired the culmination of Hard Rock Bet’s $5 million Slots Tournament, hosted by Bethenny Frankel with performances by *NSYNC’s Joey Fatone and 98 Degrees’ […] The post Hard Rock Bet Takes Over South Florida With a $1 Million",
+      "starts_at": null,
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/",
+      "rsvp_url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/",
+      "image_url": null,
+      "access": "public",
+      "industry": "sports",
+      "categories": [
+        "editorial",
+        "luxury"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/",
+      "contact_email": null,
+      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
+      "score": 56,
+      "confidence": 0.6,
+      "why_it_matters": "Early editorial signal from Haute Living — luxury / hospitality keywords",
+      "source_id": "haute_living",
+      "source_name": "Haute Living",
+      "source_url": "https://hauteliving.com/feed/",
+      "first_seen_at": "2026-12-14T04:06:18.669562+00:00",
+      "last_seen_at": "2026-12-14T04:06:39.280311+00:00",
+      "lead_hours": null,
+      "source_trail": [
+        {
+          "source_id": "haute_living",
+          "source_name": "Haute Living",
+          "seen_at": "2026-12-14T04:06:18.669562+00:00",
+          "url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/"
         }
       ]
     }
