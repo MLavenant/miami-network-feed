@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:31:41.802551+00:00",
+  "generated_at": "2026-12-16T06:19:30.245698+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 21,
+  "event_count": 20,
   "industries": [
     "hospitality",
     "sports",
@@ -607,7 +607,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-10T03:54:32.972208+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 163,
       "source_trail": [
         {
@@ -648,7 +648,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-11T06:22:20.228199+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 160,
       "source_trail": [
         {
@@ -689,7 +689,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-14T04:06:23.465953+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 132,
       "source_trail": [
         {
@@ -730,7 +730,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-13T05:00:13.284318+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 162,
       "source_trail": [
         {
@@ -771,7 +771,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-15T10:31:14.770168+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 126,
       "source_trail": [
         {
@@ -812,7 +812,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-15T10:31:14.770186+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 182,
       "source_trail": [
         {
@@ -854,7 +854,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -896,7 +896,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -904,48 +904,6 @@
           "source_name": "Faena Miami Beach",
           "seen_at": "2026-12-02T11:32:23.704518+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
-        }
-      ]
-    },
-    {
-      "id": "75dbf395a579c6e07a8f786a6abb184b00d5c392",
-      "title": "Backgammon Society — MARTA Â· Faena Residences Miami",
-      "summary": "Official Backgammon Society Miami tournament at MARTA Â· Faena Residences Miami.",
-      "starts_at": "2026-12-16T19:00:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "MARTA Â· Faena Residences Miami",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://www.thebackgammonsociety.com/tournaments/miami/marta-faena-residences-miami",
-      "rsvp_url": "https://www.thebackgammonsociety.com/tournaments/miami/marta-faena-residences-miami",
-      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/92928a94-281c-49b4-9643-e3aee28913ee/08da9c793e8c9b76242d76ea0e456d7597b3ccbf5870ca91f4d2e25955c982e0.png",
-      "access": "registration",
-      "industry": "sports",
-      "categories": [
-        "hospitality",
-        "networking",
-        "sports"
-      ],
-      "access_tip": "Register on the official Backgammon Society tournament page. For members-club venues, ask the tournament host and the venue membership or concierge team.",
-      "contact_url": "https://www.thebackgammonsociety.com/",
-      "contact_email": null,
-      "ask_for": "The Backgammon Society",
-      "score": 92,
-      "confidence": 0.9,
-      "why_it_matters": "From The Backgammon Society — luxury / hospitality keywords — at MARTA Â· Faena Residences Miami",
-      "source_id": "backgammon_society",
-      "source_name": "The Backgammon Society",
-      "source_url": "https://www.thebackgammonsociety.com/",
-      "first_seen_at": "2026-12-01T03:30:53.113903+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
-      "lead_hours": 380,
-      "source_trail": [
-        {
-          "source_id": "backgammon_society",
-          "source_name": "The Backgammon Society",
-          "seen_at": "2026-12-01T03:30:53.113903+00:00",
-          "url": "https://www.thebackgammonsociety.com/tournaments/miami/marta-faena-residences-miami"
         }
       ]
     },
@@ -980,7 +938,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 516,
       "source_trail": [
         {
@@ -1022,7 +980,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 305,
       "source_trail": [
         {
@@ -1064,7 +1022,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1106,7 +1064,7 @@
       "source_name": "Luma Miami · Food & Chef",
       "source_url": "https://luma.com/miami",
       "first_seen_at": "2026-12-14T04:06:22.509565+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 91,
       "source_trail": [
         {
@@ -1114,6 +1072,48 @@
           "source_name": "Luma Miami · Food & Chef",
           "seen_at": "2026-12-14T04:06:22.509565+00:00",
           "url": "https://luma.com/nmgholiday"
+        }
+      ]
+    },
+    {
+      "id": "92a67bf49cb802c69a1473ba4a8f5cbe62a4542f",
+      "title": "Backgammon Society — Edition Hotel Miami Beach",
+      "summary": "Official Backgammon Society Miami tournament at Edition Hotel Miami Beach.",
+      "starts_at": "2027-01-13T19:00:00-05:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "Edition Hotel Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami",
+      "url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach",
+      "rsvp_url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach",
+      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/c9b809b9-e32a-45e8-8cea-3dd8f0d93e28/0afeddfcba26e223c69d5fb3f5edaa99a0ea15fb6513f9e79a81503bc66702b8.png",
+      "access": "registration",
+      "industry": "sports",
+      "categories": [
+        "hospitality",
+        "networking",
+        "sports"
+      ],
+      "access_tip": "Register on the official Backgammon Society tournament page. For members-club venues, ask the tournament host and the venue membership or concierge team.",
+      "contact_url": "https://www.thebackgammonsociety.com/",
+      "contact_email": null,
+      "ask_for": "The Backgammon Society",
+      "score": 86,
+      "confidence": 0.9,
+      "why_it_matters": "From The Backgammon Society — luxury / hospitality keywords — at Edition Hotel Miami Beach",
+      "source_id": "backgammon_society",
+      "source_name": "The Backgammon Society",
+      "source_url": "https://www.thebackgammonsociety.com/",
+      "first_seen_at": "2026-12-16T06:19:09.156298+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "lead_hours": 689,
+      "source_trail": [
+        {
+          "source_id": "backgammon_society",
+          "source_name": "The Backgammon Society",
+          "seen_at": "2026-12-16T06:19:09.156298+00:00",
+          "url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach"
         }
       ]
     },
@@ -1148,7 +1148,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1156,47 +1156,6 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-12T21:28:12.732047+00:00",
           "url": "https://miami.eater.com/maps/miami-best-restaurants-38"
-        }
-      ]
-    },
-    {
-      "id": "e06a2f7ed3095a58981e26ea5d56f9b2b522ffa8",
-      "title": "Haute Exclusive: Karlie Kloss Goes Into the Wild With Cartier",
-      "summary": "At Cartier’s Miami Design District boutique, Karlie Kloss talks with Haute Living about the necklace she wore for the maison’s Into the Wild cocktail, the lore of María Félix and more. The post Haute Exclusive: Karlie Kloss Goes Into the Wild With Cartier appeared first on Haute Living .",
-      "starts_at": null,
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Design District",
-      "city": "Miami",
-      "url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/",
-      "rsvp_url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/",
-      "image_url": null,
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "editorial",
-        "luxury"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/",
-      "contact_email": null,
-      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
-      "score": 78,
-      "confidence": 0.6,
-      "why_it_matters": "Early editorial signal from Haute Living — luxury / hospitality keywords",
-      "source_id": "haute_living",
-      "source_name": "Haute Living",
-      "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-12-11T06:22:15.358926+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
-      "lead_hours": null,
-      "source_trail": [
-        {
-          "source_id": "haute_living",
-          "source_name": "Haute Living",
-          "seen_at": "2026-12-11T06:22:15.358926+00:00",
-          "url": "https://hauteliving.com/2026/12/karlie-kloss-cartier-into-the-wild/806047/"
         }
       ]
     },
@@ -1230,7 +1189,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1242,43 +1201,44 @@
       ]
     },
     {
-      "id": "06da922d3981811021bb13d44a5677dffa65741c",
-      "title": "DJ Khaled, Eif Rivera and 50 Cent Toast Killing Castro at FEEL Miami’s Star-Studded Premiere Party",
-      "summary": "DJ Khaled and filmmaker Eif Rivera hosted an exclusive celebration of Lionsgate’s new political thriller Killing Castro at FEEL Miami, the city’s invite-only rooftop private members club, on Friday, December 11, 2026. The private gathering brought together notable names across music, film and culture, including Killing Castro producer 50 Cent, hip-hop artist Quavo and NBA […] The post DJ Khaled, Eif Rivera and 50 Cen",
-      "starts_at": null,
+      "id": "3503fe915f3fafab9eeedf574c47602bd9d960c7",
+      "title": "Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
+      "summary": "Favorite Event Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
+      "starts_at": "2027-02-26T00:00:00+00:00",
       "ends_at": null,
       "all_day": false,
       "venue": "",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://hauteliving.com/2026/12/killing-castro-feel-miami-premiere-party/806795/",
-      "rsvp_url": "https://hauteliving.com/2026/12/killing-castro-feel-miami-premiere-party/806795/",
+      "url": "https://sobewff.org/events/toc/",
+      "rsvp_url": "https://sobewff.org/events/toc/",
       "image_url": null,
-      "access": "invitation-only",
-      "industry": "hospitality",
+      "access": "public",
+      "industry": "culinary",
       "categories": [
-        "editorial",
-        "luxury"
+        "culinary",
+        "luxury",
+        "networking"
       ],
-      "access_tip": "No public RSVP is listed. Follow the official organizer and venue, join their newsletter, then request a host, member, concierge or PR introduction. Never use unofficial ticket links.",
-      "contact_url": "https://hauteliving.com/2026/12/killing-castro-feel-miami-premiere-party/806795/",
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
       "contact_email": null,
-      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
-      "score": 74,
-      "confidence": 0.6,
-      "why_it_matters": "Early editorial signal from Haute Living — invitation-only access — luxury / hospitality keywords",
-      "source_id": "haute_living",
-      "source_name": "Haute Living",
-      "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-12-15T10:31:10.260001+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
-      "lead_hours": null,
+      "ask_for": "",
+      "score": 73,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-16T06:19:02.342169+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "lead_hours": 1721,
       "source_trail": [
         {
-          "source_id": "haute_living",
-          "source_name": "Haute Living",
-          "seen_at": "2026-12-15T10:31:10.260001+00:00",
-          "url": "https://hauteliving.com/2026/12/killing-castro-feel-miami-premiere-party/806795/"
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-16T06:19:02.342169+00:00",
+          "url": "https://sobewff.org/events/toc/"
         }
       ]
     },
@@ -1312,7 +1272,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-04T21:20:44.753865+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1324,44 +1284,43 @@
       ]
     },
     {
-      "id": "22755c2c10ee9eceac44685348668ecab2eb09a9",
-      "title": "Palm Beach’s biggest food and wine festival returns this weekend",
-      "summary": "The Palm Beach Food & Wine Festival returns this weekend with celebrity chefs, waterfront tastings, and brunches through Dec. 13.",
-      "starts_at": null,
+      "id": "691d5af796fdcbf49fb71d44248b1d86e5df4e70",
+      "title": "Pop-Up with Yew Yew",
+      "summary": "Shop smoking accessories reimagined through contemporary design, from sculptural glass pipes and bongs to colorful ashtrays, grinders and hemp gummies. Inspired by art and interior design, Yew Yew gives everyday objects playful shapes and unexpected color.",
+      "starts_at": "2026-12-20T12:00:00-05:00",
       "ends_at": null,
       "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://www.miaminewtimes.com/food-drink/palm-beachs-biggest-food-and-wine-festival-returns-this-weekend-40603602/",
-      "rsvp_url": "https://www.miaminewtimes.com/food-drink/palm-beachs-biggest-food-and-wine-festival-returns-this-weekend-40603602/",
+      "venue": "The Standard Spa Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
       "image_url": null,
       "access": "public",
-      "industry": "culinary",
+      "industry": "hospitality",
       "categories": [
-        "culinary",
-        "culture",
-        "editorial"
+        "hospitality",
+        "luxury"
       ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://www.miaminewtimes.com/food-drink/palm-beachs-biggest-food-and-wine-festival-returns-this-weekend-40603602/",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 65,
-      "confidence": 0.5,
-      "why_it_matters": "From Miami New Times · Food",
-      "source_id": "miami_new_times_food",
-      "source_name": "Miami New Times · Food",
-      "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
-      "first_seen_at": "2026-12-12T06:20:02.793236+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
-      "lead_hours": null,
+      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
+      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+      "contact_email": "MiamiEvents@StandardMiami.com",
+      "ask_for": "The Standard Miami Events Team or Spa Concierge",
+      "score": 68,
+      "confidence": 0.9,
+      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
+      "source_id": "the_standard_miami",
+      "source_name": "The Standard Spa Miami Beach",
+      "source_url": "https://www.standardhotels.com/happenings",
+      "first_seen_at": "2026-12-16T06:19:03.550411+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "lead_hours": 106,
       "source_trail": [
         {
-          "source_id": "miami_new_times_food",
-          "source_name": "Miami New Times · Food",
-          "seen_at": "2026-12-12T06:20:02.793236+00:00",
-          "url": "https://www.miaminewtimes.com/food-drink/palm-beachs-biggest-food-and-wine-festival-returns-this-weekend-40603602/"
+          "source_id": "the_standard_miami",
+          "source_name": "The Standard Spa Miami Beach",
+          "seen_at": "2026-12-16T06:19:03.550411+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up"
         }
       ]
     },
@@ -1389,14 +1348,14 @@
       "contact_url": "https://luma.com/backgammonsocialmiami",
       "contact_email": null,
       "ask_for": "Backgammon Social, Jeremias Barillas",
-      "score": 58,
+      "score": 64,
       "confidence": 0.8,
       "why_it_matters": "From Backgammon Social Miami — at 1801 Collins Ave, Miami Beach, FL 33139, USA",
       "source_id": "backgammon_social_miami",
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
@@ -1408,43 +1367,43 @@
       ]
     },
     {
-      "id": "5fed84261fa927669489c88efcc3e5f300b808db",
-      "title": "Hard Rock Bet Takes Over South Florida With a $1 Million Slots Winner, DJ Khaled and Fat Joe",
-      "summary": "Hard Rock Bet staged a star-studded takeover of South Florida on Saturday, December 12, 2026, spanning the Seminole Hard Rock Hotel & Casino Hollywood and Downtown Miami’s Kaseya Center. The day paired the culmination of Hard Rock Bet’s $5 million Slots Tournament, hosted by Bethenny Frankel with performances by *NSYNC’s Joey Fatone and 98 Degrees’ […] The post Hard Rock Bet Takes Over South Florida With a $1 Million",
-      "starts_at": null,
+      "id": "d7df2da3c38f04c0d0c10872aabcef7d93adf149",
+      "title": "Eve's | A New Year's Eve Affair",
+      "summary": "There's a new hostess in town.She's brought a jazz trio, invited a few interesting people, and made certain the champagne is cold. The kitchen has a few indulgences of its own.At midnight, we make a scene.On the final night of our 20th year, a little old-world glamour returns to Belle Isle.The",
+      "starts_at": "2026-12-31T12:00:00-05:00",
       "ends_at": null,
       "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/",
-      "rsvp_url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/",
+      "venue": "The Standard Spa Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.standardhotels.com/miami/happenings/eves-at-belle",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/eves-at-belle",
       "image_url": null,
       "access": "public",
-      "industry": "sports",
+      "industry": "hospitality",
       "categories": [
-        "editorial",
+        "hospitality",
         "luxury"
       ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/",
-      "contact_email": null,
-      "ask_for": "The named event host, brand publicist, or venue communications team in the source article",
-      "score": 56,
-      "confidence": 0.6,
-      "why_it_matters": "Early editorial signal from Haute Living — luxury / hospitality keywords",
-      "source_id": "haute_living",
-      "source_name": "Haute Living",
-      "source_url": "https://hauteliving.com/feed/",
-      "first_seen_at": "2026-12-14T04:06:18.669562+00:00",
-      "last_seen_at": "2026-12-15T10:31:30.339537+00:00",
-      "lead_hours": null,
+      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
+      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+      "contact_email": "MiamiEvents@StandardMiami.com",
+      "ask_for": "The Standard Miami Events Team or Spa Concierge",
+      "score": 61,
+      "confidence": 0.8,
+      "why_it_matters": "From The Standard Spa Miami Beach — at The Standard Spa Miami Beach",
+      "source_id": "the_standard_miami",
+      "source_name": "The Standard Spa Miami Beach",
+      "source_url": "https://www.standardhotels.com/happenings",
+      "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
+      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "lead_hours": 370,
       "source_trail": [
         {
-          "source_id": "haute_living",
-          "source_name": "Haute Living",
-          "seen_at": "2026-12-14T04:06:18.669562+00:00",
-          "url": "https://hauteliving.com/2026/12/hard-rock-bet-south-florida-takeover/806510/"
+          "source_id": "the_standard_miami",
+          "source_name": "The Standard Spa Miami Beach",
+          "seen_at": "2026-12-16T06:19:07.280097+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/eves-at-belle"
         }
       ]
     }
