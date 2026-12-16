@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T06:19:30.245698+00:00",
+  "generated_at": "2026-12-16T21:30:18.845998+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 20,
+  "event_count": 16,
   "industries": [
     "hospitality",
     "sports",
@@ -476,6 +476,26 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "967b171b5fa27f8c",
+      "name": "Christiano Marchesini",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 66,
+      "mentions": 9,
+      "event_count": 1,
+      "why_connect": "Published in 9 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/12/tidelli-and-woma-residences-unite-art-and-architecture-during-miami-art-week/"
+      ],
+      "event_titles": [
+        "Tidelli & WOMA Residences Unite Art & Architecture During Miami Art Week"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "4442c07fbb3b2533",
       "name": "Robert Rivani",
       "role": "Recurring name in curated event coverage",
@@ -554,275 +574,9 @@
         "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "42dd1bc65e3f9c5c",
-      "name": "Nathan Lieberman",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 64,
-      "mentions": 7,
-      "event_count": 1,
-      "why_connect": "Published in 7 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
     }
   ],
   "events": [
-    {
-      "id": "eec063aa30aeae684b622c328c5be2c0b156e062",
-      "title": "Pasta Omakase",
-      "summary": "Pasta Omakase continues! A collection of specialty crudos and pastas. Brought to you by chefs Mike Pirolo & Trevor Zwaan.\n\nBar seating only. Begins promptly at 6:30 PM. We are unfortunately not able to modify this menu.",
-      "starts_at": "2026-12-16T18:30:00-05:00",
-      "ends_at": "2026-12-16T20:00:00-05:00",
-      "all_day": false,
-      "venue": "Macchialina Taverna Rustica",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-16-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-16-6",
-      "image_url": "https://image.resy.com/3/003/2/8803/91bd5e3f2a032ba4699878d704328000b38e03c9/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Macchialina Taverna Rustica",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-10T03:54:32.972208+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
-      "lead_hours": 163,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-10T03:54:32.972208+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-16-6"
-        }
-      ]
-    },
-    {
-      "id": "984f0434024c9f2f4585095e07d519d3b87ed955",
-      "title": "Noche de Posada: A Macallan Dinner",
-      "summary": "**Join us for a significant tradition in Mexican culture, celebrated during the Christmas season, Noche de Posada. We invite you into our home to provide you with a one night only three-course menu created by Chef Pancho Ibanez of Bistro Ocho. With each course we will pair limited expressions from the Macallan line... Macallan 15yr, Macallan 110 proof and Macallan Harmony Fresh Coconut. Expect a beautiful curated dinner with music, good company and a few surprises brought to you by The Bakery.**",
-      "starts_at": "2026-12-17T17:30:00-05:00",
-      "ends_at": "2026-12-17T19:30:00-05:00",
-      "all_day": false,
-      "venue": "Bistro Ocho",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6",
-      "image_url": "https://image.resy.com/3/003/2/86402/9dd77808e2b1727834131cc931af0bab7fbdfa09/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Bistro Ocho",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-11T06:22:20.228199+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
-      "lead_hours": 160,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-11T06:22:20.228199+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/noche-de-posada-a-macallan-dinner-2026-12-17-6"
-        }
-      ]
-    },
-    {
-      "id": "d7c49d6966965727a207cae60b469b36316d5468",
-      "title": "Cin Cin Brunch | Bottomless Cocktails $35",
-      "summary": "Say cin cin to the weekend at LITO, a Southern European restaurant in Wynwood. Every Saturday and Sunday, from 11am to 3pm, add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. Pair them with our weekend brunch menu, ordered separately, and stay for a long, sunny lunch with good company. The Cin Cin Brunch is paid at the restaurant. This booking rese",
-      "starts_at": "2026-12-19T12:00:00-05:00",
-      "ends_at": "2026-12-19T15:00:00-05:00",
-      "all_day": false,
-      "venue": "Lito Miami",
-      "neighborhood": "Wynwood",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-19-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-19-6",
-      "image_url": "https://image.resy.com/3/003/2/99726/506fe5e5cbd65cf2040ee6ad868ab14422b090be/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Lito Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-14T04:06:23.465953+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
-      "lead_hours": 132,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-14T04:06:23.465953+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-19-6"
-        }
-      ]
-    },
-    {
-      "id": "8c1b622b867fb9e2ed062690a4192e29cbe6854b",
-      "title": "Italy vs. Spain Blind Tasting",
-      "summary": "Join us at La Bibliothèque for an evening of discovery, comparison, and friendly competition as Italy and Spain go head-to-head in a guided blind wine tasting.\n\nThroughout four tasting rounds, guests will sample eight wines served side by side, featuring selections from both countries. The lineup includes sparkling wines, whites, and reds, each thoughtfully paired with cheese to enhance the tasting experience. Before each reveal, guests will be invited to guess the origin of each wine and vote f",
-      "starts_at": "2026-12-19T19:00:00-05:00",
-      "ends_at": "2026-12-19T21:00:00-05:00",
-      "all_day": false,
-      "venue": "La Bibliothèque By Chèvre Miami",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/italy-vs-spain-blind-tasting-2026-12-19-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/italy-vs-spain-blind-tasting-2026-12-19-6",
-      "image_url": "https://image.resy.com/3/003/2/71293/36e01963b5b9857292173c01a87cf24978434be6/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at La Bibliothèque By Chèvre Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-13T05:00:13.284318+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
-      "lead_hours": 162,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-13T05:00:13.284318+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/italy-vs-spain-blind-tasting-2026-12-19-6"
-        }
-      ]
-    },
-    {
-      "id": "b06c21de685891f59ec5620bc6c4111d163c3ab5",
-      "title": "Holiday Brunch",
-      "summary": "**Sunday, December 20th**\n\n**12pm - 3pm**\n\n**$85 per Adult plus Tax & Gratuity**\n\n**$55 per Child plus Tax & Gratuity**\n\nCelebrate the season at the heart of AVIV with a festive brunch inspired by the vibrant flavors of the Eastern Mediterranean, joined by Chef Mike Solomonov and set to sounds by DJ Cardi.\n\nMake your way through the kitchen, discovering signature dishes and AVIV favorites, from coffee-braised brisket and chicken shawarma to house-made hummus, smoked fish and caviar, made-to-orde",
-      "starts_at": "2026-12-20T12:00:00-05:00",
-      "ends_at": "2026-12-20T14:00:00-05:00",
-      "all_day": false,
-      "venue": "AVIV",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-20-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-20-6",
-      "image_url": "https://image.resy.com/3/003/2/87357/dde4dfea278e96ae568033bb75eb734f8bd5ef61/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at AVIV",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-15T10:31:14.770168+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
-      "lead_hours": 126,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-15T10:31:14.770168+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-20-6"
-        }
-      ]
-    },
-    {
-      "id": "09f41faed5a48101fc77e92f73ebb822e27e6b35",
-      "title": "Il Salotto di San Lorenzo with Maximo Mander",
-      "summary": "For one evening, San Lorenzo becomes a salotto: a candlelit standing dinner where guests move freely, meet new faces, raise a glass and return to the table at their own pace.\n\nAt the heart of the night, **Chef Maximo Mander** prepares his signature truffle tagliolino live, with truffle by Appennino, alongside the San Lorenzo dinner buffet: our famous lasagna, arancini, meatballs, bruschetta and tiramisù. Wines by **Cala Bennati** and bubbles **by Valdo,** from **Metodo Classico Numero 10** to Pr",
-      "starts_at": "2026-12-22T20:00:00-05:00",
-      "ends_at": "2026-12-22T22:30:00-05:00",
-      "all_day": false,
-      "venue": "San Lorenzo",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/il-salotto-di-san-lorenzo-with-maximo-mander-monday-december-22-55-per-person-2026-12-22-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/il-salotto-di-san-lorenzo-with-maximo-mander-monday-december-22-55-per-person-2026-12-22-6",
-      "image_url": "https://image.resy.com/3/003/2/94058/c8f182134f33a670d725d4f05350bdce581b9a45/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at San Lorenzo",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-15T10:31:14.770186+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
-      "lead_hours": 182,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-15T10:31:14.770186+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/il-salotto-di-san-lorenzo-with-maximo-mander-monday-december-22-55-per-person-2026-12-22-6"
-        }
-      ]
-    },
     {
       "id": "3a675850a877bb14f80f5087a2e67d6cafdeb131",
       "title": "Backgammon Society — Rare Collects x Yellowpop Collab",
@@ -854,7 +608,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -896,7 +650,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -904,6 +658,48 @@
           "source_name": "Faena Miami Beach",
           "seen_at": "2026-12-02T11:32:23.704518+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
+        }
+      ]
+    },
+    {
+      "id": "ed087ccbe5a5e8bfcd588b48ab46a6a08ee862d6",
+      "title": "New Miami Girls - Holiday Dinner",
+      "summary": "",
+      "starts_at": "2026-12-17T19:00:00-05:00",
+      "ends_at": "2026-12-17T21:00:00-05:00",
+      "all_day": false,
+      "venue": "Miami, FL",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://luma.com/nmgholiday",
+      "rsvp_url": "https://luma.com/nmgholiday",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/eq/3e3a704e-151f-4800-9f0a-1af3d01dcc90.jpg",
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality",
+        "networking"
+      ],
+      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
+      "contact_url": null,
+      "contact_email": null,
+      "ask_for": "New Miami Girls - Events, New Miami Girls",
+      "score": 94,
+      "confidence": 0.8,
+      "why_it_matters": "From Luma Miami · Food & Chef — at Miami, FL",
+      "source_id": "luma_culinary_miami",
+      "source_name": "Luma Miami · Food & Chef",
+      "source_url": "https://luma.com/miami",
+      "first_seen_at": "2026-12-14T04:06:22.509565+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
+      "lead_hours": 91,
+      "source_trail": [
+        {
+          "source_id": "luma_culinary_miami",
+          "source_name": "Luma Miami · Food & Chef",
+          "seen_at": "2026-12-14T04:06:22.509565+00:00",
+          "url": "https://luma.com/nmgholiday"
         }
       ]
     },
@@ -938,7 +734,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 516,
       "source_trail": [
         {
@@ -980,7 +776,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 305,
       "source_trail": [
         {
@@ -1022,7 +818,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1030,48 +826,6 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-30T18:23:37.970494+00:00",
           "url": "https://miami.eater.com/maps/best-miami-cocktail-bars-guide-map"
-        }
-      ]
-    },
-    {
-      "id": "ed087ccbe5a5e8bfcd588b48ab46a6a08ee862d6",
-      "title": "New Miami Girls - Holiday Dinner",
-      "summary": "",
-      "starts_at": "2026-12-17T19:00:00-05:00",
-      "ends_at": "2026-12-17T21:00:00-05:00",
-      "all_day": false,
-      "venue": "Miami, FL",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://luma.com/nmgholiday",
-      "rsvp_url": "https://luma.com/nmgholiday",
-      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/eq/3e3a704e-151f-4800-9f0a-1af3d01dcc90.jpg",
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality",
-        "networking"
-      ],
-      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
-      "contact_url": null,
-      "contact_email": null,
-      "ask_for": "New Miami Girls - Events, New Miami Girls",
-      "score": 88,
-      "confidence": 0.8,
-      "why_it_matters": "From Luma Miami · Food & Chef — at Miami, FL",
-      "source_id": "luma_culinary_miami",
-      "source_name": "Luma Miami · Food & Chef",
-      "source_url": "https://luma.com/miami",
-      "first_seen_at": "2026-12-14T04:06:22.509565+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
-      "lead_hours": 91,
-      "source_trail": [
-        {
-          "source_id": "luma_culinary_miami",
-          "source_name": "Luma Miami · Food & Chef",
-          "seen_at": "2026-12-14T04:06:22.509565+00:00",
-          "url": "https://luma.com/nmgholiday"
         }
       ]
     },
@@ -1106,7 +860,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-16T06:19:09.156298+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 689,
       "source_trail": [
         {
@@ -1148,7 +902,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1156,6 +910,48 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-12T21:28:12.732047+00:00",
           "url": "https://miami.eater.com/maps/miami-best-restaurants-38"
+        }
+      ]
+    },
+    {
+      "id": "544a0044abf92a239ffbc3d71ac42244cc265447",
+      "title": "Dinner hosted by Brian Nasajon, Hiroshi Shintaku and Shota Nakajima February 25, 2027 7:00 PM",
+      "summary": "Favorite Event Dinner hosted by Brian Nasajon, Hiroshi Shintaku and Shota Nakajima February 25, 2027 7:00 PM",
+      "starts_at": "2027-02-25T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/mottai/",
+      "rsvp_url": "https://sobewff.org/events/mottai/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "luxury",
+        "networking"
+      ],
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 82,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-16T21:29:47.140854+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
+      "lead_hours": 1682,
+      "source_trail": [
+        {
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-16T21:29:47.140854+00:00",
+          "url": "https://sobewff.org/events/mottai/"
         }
       ]
     },
@@ -1189,7 +985,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1231,7 +1027,7 @@
       "source_name": "SOBEWFF",
       "source_url": "https://corporate.sobewff.org/",
       "first_seen_at": "2026-12-16T06:19:02.342169+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 1721,
       "source_trail": [
         {
@@ -1239,6 +1035,48 @@
           "source_name": "SOBEWFF",
           "seen_at": "2026-12-16T06:19:02.342169+00:00",
           "url": "https://sobewff.org/events/toc/"
+        }
+      ]
+    },
+    {
+      "id": "87acd9dcd5b9d8e20ba57a1c7e0d931e7680d860",
+      "title": "Tacos & Tequila hosted by Aarón Sánchez February 27, 2027 7:30 PM",
+      "summary": "Favorite Event Tacos & Tequila hosted by Aarón Sánchez February 27, 2027 7:30 PM",
+      "starts_at": "2027-02-27T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/tacos/",
+      "rsvp_url": "https://sobewff.org/events/tacos/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "luxury",
+        "networking"
+      ],
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 73,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-16T21:29:47.140614+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
+      "lead_hours": 1730,
+      "source_trail": [
+        {
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-16T21:29:47.140614+00:00",
+          "url": "https://sobewff.org/events/tacos/"
         }
       ]
     },
@@ -1272,7 +1110,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-04T21:20:44.753865+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 355,
       "source_trail": [
         {
@@ -1313,7 +1151,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:03.550411+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 106,
       "source_trail": [
         {
@@ -1355,7 +1193,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
@@ -1396,7 +1234,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-16T06:19:20.032694+00:00",
+      "last_seen_at": "2026-12-16T21:30:05.005742+00:00",
       "lead_hours": 370,
       "source_trail": [
         {
