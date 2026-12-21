@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T17:36:18.371065+00:00",
+  "generated_at": "2026-12-21T21:26:18.099750+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 20,
+  "event_count": 19,
   "industries": [
     "hospitality",
     "sports",
@@ -106,50 +106,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "b2aceffff057e169",
-      "name": "David Martin",
-      "role": "Chief Executive Officer",
-      "organization": "Terra",
-      "industry": "real_estate",
-      "priority": 100,
-      "mentions": 14,
-      "event_count": 2,
-      "why_connect": "Chief Executive Officer at Terra; explicitly named in public coverage of 2 curated Miami event(s).",
-      "how_to_connect": "Use Terra's official business route or the host/sponsor of the sourced event for a warm introduction.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/"
-      ],
-      "event_titles": [
-        "Ferrari of Miami Hosts Haute Living: Haute 100 Dinner Experience",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "c50a7700dca9c3d3",
-      "name": "Ugo Colombo",
-      "role": "Founder",
-      "organization": "CMC Group",
-      "industry": "real_estate",
-      "priority": 100,
-      "mentions": 14,
-      "event_count": 2,
-      "why_connect": "Founder at CMC Group; explicitly named in public coverage of 2 curated Miami event(s).",
-      "how_to_connect": "Use CMC Group's official business route or the host/sponsor of the sourced real-estate event.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/"
-      ],
-      "event_titles": [
-        "Ferrari of Miami Hosts Haute Living: Haute 100 Dinner Experience",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "7ad2ac04fb8f4c31",
       "name": "Cristiano Buono",
       "role": "General Manager",
@@ -192,6 +148,26 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "b2aceffff057e169",
+      "name": "David Martin",
+      "role": "Chief Executive Officer",
+      "organization": "Terra",
+      "industry": "real_estate",
+      "priority": 95,
+      "mentions": 13,
+      "event_count": 1,
+      "why_connect": "Chief Executive Officer at Terra; explicitly named in public coverage of 1 curated Miami event(s).",
+      "how_to_connect": "Use Terra's official business route or the host/sponsor of the sourced event for a warm introduction.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+      ],
+      "event_titles": [
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "d41b27f51968227a",
       "name": "Jorge M. Pérez",
       "role": "Founder, Chairman and CEO",
@@ -202,6 +178,26 @@
       "event_count": 1,
       "why_connect": "Founder, Chairman and CEO at Related Group; explicitly named in public coverage of 1 curated Miami event(s).",
       "how_to_connect": "Use Related Group's official business route or request a warm introduction from the event host named in the source.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+      ],
+      "event_titles": [
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "c50a7700dca9c3d3",
+      "name": "Ugo Colombo",
+      "role": "Founder",
+      "organization": "CMC Group",
+      "industry": "real_estate",
+      "priority": 95,
+      "mentions": 10,
+      "event_count": 1,
+      "why_connect": "Founder at CMC Group; explicitly named in public coverage of 1 curated Miami event(s).",
+      "how_to_connect": "Use CMC Group's official business route or the host/sponsor of the sourced real-estate event.",
       "source_name": "World Red Eye",
       "source_urls": [
         "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
@@ -320,72 +316,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "28e2cd833e686a11",
-      "name": "Kobi Karp",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 77,
-      "mentions": 11,
-      "event_count": 2,
-      "why_connect": "Published in 11 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/"
-      ],
-      "event_titles": [
-        "Ferrari of Miami Hosts Haute Living: Haute 100 Dinner Experience",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "105580e668911072",
-      "name": "Michael Simkins",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 72,
-      "mentions": 6,
-      "event_count": 2,
-      "why_connect": "Published in 6 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/"
-      ],
-      "event_titles": [
-        "Ferrari of Miami Hosts Haute Living: Haute 100 Dinner Experience",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "abeaf8d2d1220f6e",
-      "name": "Sean Wolfington",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 69,
-      "mentions": 3,
-      "event_count": 2,
-      "why_connect": "Published in 3 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/"
-      ],
-      "event_titles": [
-        "Ferrari of Miami Hosts Haute Living: Haute 100 Dinner Experience",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "9d78a6c3ea84dd8f",
       "name": "Rodney Barreto",
       "role": "Recurring name in curated event coverage",
@@ -486,28 +416,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "645f5c79cb4731b4",
-      "name": "Christy Martin",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 68,
-      "mentions": 2,
-      "event_count": 2,
-      "why_connect": "Published in 2 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
-        "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/"
-      ],
-      "event_titles": [
-        "Ferrari of Miami Hosts Haute Living: Haute 100 Dinner Experience",
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "bbb1369e336dfd3f",
       "name": "Alejandra Castillo",
       "role": "Recurring name in curated event coverage",
@@ -548,6 +456,26 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "28e2cd833e686a11",
+      "name": "Kobi Karp",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 67,
+      "mentions": 10,
+      "event_count": 1,
+      "why_connect": "Published in 10 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+      ],
+      "event_titles": [
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "ac8585c20fee65bb",
       "name": "Verónica Gorson",
       "role": "Recurring name in curated event coverage",
@@ -564,6 +492,26 @@
       ],
       "event_titles": [
         "Delano Residences Miami Launch"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "02c5c70820043804",
+      "name": "Anapaula Morales",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 66,
+      "mentions": 9,
+      "event_count": 1,
+      "why_connect": "Published in 9 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/12/fernanda-sosa-launches-drinks-mua-at-backyard-miami-beach/"
+      ],
+      "event_titles": [
+        "Fernanda Sosa Launches Drinks Mua at Backyard Miami Beach"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
@@ -586,91 +534,49 @@
         "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "4ef0d988fe48ffde",
+      "name": "Daniel De La Vega",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 65,
+      "mentions": 8,
+      "event_count": 1,
+      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+      ],
+      "event_titles": [
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "0865f3d968c4ce96",
+      "name": "Fernanda Sosa",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 65,
+      "mentions": 8,
+      "event_count": 1,
+      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/12/fernanda-sosa-launches-drinks-mua-at-backyard-miami-beach/"
+      ],
+      "event_titles": [
+        "Fernanda Sosa Launches Drinks Mua at Backyard Miami Beach"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
     }
   ],
   "events": [
-    {
-      "id": "c19680785788f13af97b35d072e67a75cf696a61",
-      "title": "Cin Cin Brunch | Bottomless Cocktails $35",
-      "summary": "Say cin cin to the weekend at LITO, a Southern European restaurant in Wynwood. Every Saturday and Sunday, from 11am to 3pm, add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. Pair them with our weekend brunch menu, ordered separately, and stay for a long, sunny lunch with good company. The Cin Cin Brunch is paid at the restaurant. This booking rese",
-      "starts_at": "2026-12-20T12:00:00-05:00",
-      "ends_at": "2026-12-20T15:00:00-05:00",
-      "all_day": false,
-      "venue": "Lito Miami",
-      "neighborhood": "Wynwood",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-20-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-20-6",
-      "image_url": "https://image.resy.com/3/003/2/99726/506fe5e5cbd65cf2040ee6ad868ab14422b090be/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Lito Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-20T17:35:46.829609+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
-      "lead_hours": -1,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-20T17:35:46.829609+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-20-6"
-        }
-      ]
-    },
-    {
-      "id": "b06c21de685891f59ec5620bc6c4111d163c3ab5",
-      "title": "Holiday Brunch",
-      "summary": "**Sunday, December 20th**\n\n**12pm - 3pm**\n\n**$85 per Adult plus Tax & Gratuity**\n\n**$55 per Child plus Tax & Gratuity**\n\nCelebrate the season at the heart of AVIV with a festive brunch inspired by the vibrant flavors of the Eastern Mediterranean, joined by Chef Mike Solomonov and set to sounds by DJ Cardi.\n\nMake your way through the kitchen, discovering signature dishes and AVIV favorites, from coffee-braised brisket and chicken shawarma to house-made hummus, smoked fish and caviar, made-to-orde",
-      "starts_at": "2026-12-20T13:00:00-05:00",
-      "ends_at": "2026-12-20T15:00:00-05:00",
-      "all_day": false,
-      "venue": "AVIV",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-20-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-20-6",
-      "image_url": "https://image.resy.com/3/003/2/87357/dde4dfea278e96ae568033bb75eb734f8bd5ef61/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at AVIV",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-17T18:12:08.283400+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
-      "lead_hours": 71,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-17T18:12:08.283400+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-20-6"
-        }
-      ]
-    },
     {
       "id": "09f41faed5a48101fc77e92f73ebb822e27e6b35",
       "title": "Il Salotto di San Lorenzo with Maximo Mander",
@@ -701,7 +607,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-19T17:26:50.941299+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 79,
       "source_trail": [
         {
@@ -742,7 +648,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-20T17:35:46.829659+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 74,
       "source_trail": [
         {
@@ -758,7 +664,7 @@
       "title": "Pasta Omakase",
       "summary": "Pasta Omakase continues! A collection of specialty crudos and pastas. Brought to you by chefs Mike Pirolo & Trevor Zwaan.\n\nBar seating only. Begins promptly at 6:30 PM. We are unfortunately not able to modify this menu.",
       "starts_at": "2026-12-23T18:30:00-05:00",
-      "ends_at": "2026-12-23T20:00:00-05:00",
+      "ends_at": "2026-12-23T21:00:00-05:00",
       "all_day": false,
       "venue": "Macchialina Taverna Rustica",
       "neighborhood": "Miami Beach",
@@ -783,7 +689,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-20T17:35:46.829674+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 77,
       "source_trail": [
         {
@@ -795,11 +701,93 @@
       ]
     },
     {
+      "id": "3562714c20d8229cf86fb35da56863e66bd51323",
+      "title": "Flavors of Winter: Christmas Eve at Le Jardinier Miami",
+      "summary": "**Thursday, December 24th**\n\n**5pm to 9:30pm**\n\n**$185 per person plus Tax and 20% Gratuity**\n\nSavor the holiday season at Michelin-starred Le Jardinier Miami this Christmas Eve, Thursday, December 24th, in the heart of the Design District.\n\nExecutive Chef James Friedberg and Chef de Cuisine Mario da Silva present a 4-course holiday tasting menu that brings the richness of winter to every course. Enhance the evening with an optional wine pairing, and enjoy a festive Christmas Eve dinner with fam",
+      "starts_at": "2026-12-24T17:00:00-05:00",
+      "ends_at": "2026-12-24T19:00:00-05:00",
+      "all_day": false,
+      "venue": "Le Jardinier Miami",
+      "neighborhood": "Design District",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6",
+      "image_url": "https://image.resy.com/3/003/2/35005/93aa36777148518dfdf19c13e038a2d32b6f9250/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Le Jardinier Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-21T21:25:47.078067+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "lead_hours": 72,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-21T21:25:47.078067+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/flavors-of-winter-christmas-eve-at-le-jardinier-miami-2026-12-24-6"
+        }
+      ]
+    },
+    {
+      "id": "edc9c556d047c1c8fda868cf3a9145a67bef88bd",
+      "title": "Le Réveillon: Christmas Eve at L'Atelier de Joël Robuchon",
+      "summary": "**Thursday, December 24**\n**5 PM – 9:30 PM**\n**$355 per person plus Tax & 20% Gratuity**\n\nCelebrate Christmas Eve at L'Atelier de Joël Robuchon with a festive 5-course French tasting menu by Executive Chef James Friedberg. Optional wine pairing: $350 per guest.\n\n**MENU**\n\n**POUR COMMENCER**\nFoie gras royale, parmesan foam, Maury \"Vieilles Vignes\"\n\n**LE CRABE ROYAL**\nNorwegian king crab, horseradish crème fraîche, Kaluga caviar, toasted sesame\n\n**LE SOUFFLÉ À LA TRUFFE NOIRE**\nGruyere cheese souf",
+      "starts_at": "2026-12-24T17:00:00-05:00",
+      "ends_at": "2026-12-24T19:00:00-05:00",
+      "all_day": false,
+      "venue": "L'Atelier de Joël Robuchon",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/le-reveillon-christmas-eve-at-l-atelier-de-joel-robuchon-2026-12-24-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/le-reveillon-christmas-eve-at-l-atelier-de-joel-robuchon-2026-12-24-6",
+      "image_url": "https://image.resy.com/3/003/2/35004/9a2b227d3a8dbac6ba777e9d3ae64227bd3397ab/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at L'Atelier de Joël Robuchon",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-21T21:25:47.078005+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "lead_hours": 72,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-21T21:25:47.078005+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/le-reveillon-christmas-eve-at-l-atelier-de-joel-robuchon-2026-12-24-6"
+        }
+      ]
+    },
+    {
       "id": "04a695d0ecc050830b8257eb355b0db46cbfec31",
       "title": "Christmas Eve Dinner",
       "summary": "Celebrate the magic of Christmas Eve with an elegant evening at LPM Restaurant & Bar. Join us from 5:00 PM to 9:00 PM and enjoy our seasonal à la carte menu, thoughtfully crafted to make your holiday celebration special.\n\nWe look forward to welcoming you for an unforgettable Christmas Eve dining experience.\n\n\n\n**Cancellations made less than 48 hours prior to the reservation and no-shows will incur a $50 per person fee.***",
-      "starts_at": "2026-12-24T17:00:00-05:00",
-      "ends_at": "2026-12-24T19:00:00-05:00",
+      "starts_at": "2026-12-24T22:00:00-05:00",
+      "ends_at": "2026-12-24T22:00:00-05:00",
       "all_day": false,
       "venue": "LPM Miami",
       "neighborhood": "Miami",
@@ -824,8 +812,8 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-20T17:35:46.829717+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
-      "lead_hours": 100,
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "lead_hours": 105,
       "source_trail": [
         {
           "source_id": "resy_experiences",
@@ -866,7 +854,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -908,7 +896,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -950,7 +938,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 516,
       "source_trail": [
         {
@@ -992,7 +980,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
       "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 305,
       "source_trail": [
         {
@@ -1000,88 +988,6 @@
           "source_name": "Faena Miami Beach",
           "seen_at": "2026-12-11T06:22:14.884233+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
-        }
-      ]
-    },
-    {
-      "id": "ce8ea07c20b6ca97579412942fc34e54f73d251e",
-      "title": "Ferrari of Miami Hosts Haute Living: Haute 100 Dinner Experience",
-      "summary": "Miami, FL - December 16, 2026 - Miami’s most powerful people of 2026 gathered at Ferrari of Miami for Haute Living’s annual Haute 100 Dinner. Set against a backdrop of iconic supercars, the evening opened with a champagne welcome and cocktail reception before guests entered a transformed Ferrari showroom for a star-studded night. Dinner was curated by Torno Subito, offering a one-of-a-kind culinary journey between It",
-      "starts_at": null,
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/",
-      "rsvp_url": "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "editorial",
-        "nightlife"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/",
-      "contact_email": null,
-      "ask_for": "The host or sponsor named in the World Red Eye article",
-      "score": 94,
-      "confidence": 0.6,
-      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — luxury / hospitality keywords",
-      "source_id": "world_red_eye",
-      "source_name": "World Red Eye",
-      "source_url": "https://worldredeye.com/feed/",
-      "first_seen_at": "2026-12-18T17:57:52.176054+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
-      "lead_hours": null,
-      "source_trail": [
-        {
-          "source_id": "world_red_eye",
-          "source_name": "World Red Eye",
-          "seen_at": "2026-12-18T17:57:52.176054+00:00",
-          "url": "https://worldredeye.com/2026/12/ferrari-of-miami-hosts-haute-living-haute-100-dinner-experience/"
-        }
-      ]
-    },
-    {
-      "id": "1a7648bb78d38247475b793ba0b7e2fa43c439ce",
-      "title": "Festive Cocktail Reception to Celebrate the Holiday Season at Alma Wynwood",
-      "summary": "Miami, FL - December 16, 2026 - In celebration of the holiday season, Alma Wynwood, a modern American restaurant concept centered on globally inspired cuisine, hosted an intimate holiday cocktail reception on Wednesday, December 16. The evening brought together members of Miami’s media and creative communities to enjoy signature cocktails courtesy of spirits sponsor BACARDÍ, while Chef Coton Stine was on hand to show",
-      "starts_at": null,
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Wynwood",
-      "city": "Miami",
-      "url": "https://worldredeye.com/2026/12/festive-cocktail-reception-to-celebrate-the-holiday-season-at-alma-wynwood/",
-      "rsvp_url": "https://worldredeye.com/2026/12/festive-cocktail-reception-to-celebrate-the-holiday-season-at-alma-wynwood/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "editorial",
-        "nightlife"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://worldredeye.com/2026/12/festive-cocktail-reception-to-celebrate-the-holiday-season-at-alma-wynwood/",
-      "contact_email": null,
-      "ask_for": "The host or sponsor named in the World Red Eye article",
-      "score": 92,
-      "confidence": 0.6,
-      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — luxury / hospitality keywords",
-      "source_id": "world_red_eye",
-      "source_name": "World Red Eye",
-      "source_url": "https://worldredeye.com/feed/",
-      "first_seen_at": "2026-12-18T17:57:52.176251+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
-      "lead_hours": null,
-      "source_trail": [
-        {
-          "source_id": "world_red_eye",
-          "source_name": "World Red Eye",
-          "seen_at": "2026-12-18T17:57:52.176251+00:00",
-          "url": "https://worldredeye.com/2026/12/festive-cocktail-reception-to-celebrate-the-holiday-season-at-alma-wynwood/"
         }
       ]
     },
@@ -1116,7 +1022,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1158,7 +1064,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-16T06:19:09.156298+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 689,
       "source_trail": [
         {
@@ -1200,7 +1106,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1208,6 +1114,48 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-12T21:28:12.732047+00:00",
           "url": "https://miami.eater.com/maps/miami-best-restaurants-38"
+        }
+      ]
+    },
+    {
+      "id": "144c843948f2e9fd5e5306f37175afb8383b8e2d",
+      "title": "Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
+      "summary": "Favorite Event Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
+      "starts_at": "2027-02-25T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/seia/",
+      "rsvp_url": "https://sobewff.org/events/seia/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "luxury",
+        "networking"
+      ],
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 82,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-21T21:25:45.264338+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "lead_hours": 1562,
+      "source_trail": [
+        {
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-21T21:25:45.264338+00:00",
+          "url": "https://sobewff.org/events/seia/"
         }
       ]
     },
@@ -1241,7 +1189,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1253,43 +1201,44 @@
       ]
     },
     {
-      "id": "691d5af796fdcbf49fb71d44248b1d86e5df4e70",
-      "title": "Pop-Up with Yew Yew",
-      "summary": "Shop smoking accessories reimagined through contemporary design, from sculptural glass pipes and bongs to colorful ashtrays, grinders and hemp gummies. Inspired by art and interior design, Yew Yew gives everyday objects playful shapes and unexpected color.",
-      "starts_at": "2026-12-20T12:00:00-05:00",
+      "id": "3503fe915f3fafab9eeedf574c47602bd9d960c7",
+      "title": "Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
+      "summary": "Favorite Event Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
+      "starts_at": "2027-02-26T00:00:00+00:00",
       "ends_at": null,
       "all_day": false,
-      "venue": "The Standard Spa Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up",
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/toc/",
+      "rsvp_url": "https://sobewff.org/events/toc/",
       "image_url": null,
       "access": "public",
-      "industry": "hospitality",
+      "industry": "culinary",
       "categories": [
-        "hospitality",
-        "luxury"
+        "culinary",
+        "luxury",
+        "networking"
       ],
-      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
-      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
-      "contact_email": "MiamiEvents@StandardMiami.com",
-      "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 74,
-      "confidence": 0.9,
-      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
-      "source_id": "the_standard_miami",
-      "source_name": "The Standard Spa Miami Beach",
-      "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-12-16T06:19:03.550411+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
-      "lead_hours": 106,
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 73,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-21T21:25:45.263915+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "lead_hours": 1586,
       "source_trail": [
         {
-          "source_id": "the_standard_miami",
-          "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-12-16T06:19:03.550411+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/yew-yew-pop-up"
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-21T21:25:45.263915+00:00",
+          "url": "https://sobewff.org/events/toc/"
         }
       ]
     },
@@ -1317,14 +1266,14 @@
       "contact_url": "https://luma.com/backgammonsocialmiami",
       "contact_email": null,
       "ask_for": "Backgammon Social, Jeremias Barillas",
-      "score": 64,
+      "score": 70,
       "confidence": 0.8,
       "why_it_matters": "From Backgammon Social Miami — at 1801 Collins Ave, Miami Beach, FL 33139, USA",
       "source_id": "backgammon_social_miami",
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
@@ -1365,7 +1314,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
       "lead_hours": 370,
       "source_trail": [
         {
@@ -1377,42 +1326,44 @@
       ]
     },
     {
-      "id": "92c525bd7fda2ebc27f6d6f0b37d754c4ff87472",
-      "title": "View our Event Calendar",
-      "summary": "Home » Resort Home » View our Event Calendar » December 2026",
-      "starts_at": "2026-12-20T00:00:00+00:00",
-      "ends_at": null,
+      "id": "4ccb8a0b829cabc8fb0a432c7dca72482a9f526f",
+      "title": "Backgammon Social x The Moore",
+      "summary": "",
+      "starts_at": "2027-01-21T19:00:00-05:00",
+      "ends_at": "2027-01-21T22:00:00-05:00",
       "all_day": false,
-      "venue": "",
+      "venue": "4040 NE 2nd Ave, Miami, FL 33137, USA",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://www.loewshotels.com/miami-beach/event-calendar",
-      "rsvp_url": "https://www.loewshotels.com/miami-beach/event-calendar",
-      "image_url": null,
+      "url": "https://luma.com/backga-hcqk",
+      "rsvp_url": "https://luma.com/backga-hcqk",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/sd/3ab64f71-4d8e-4726-9c41-1f698d230843.jpg",
       "access": "public",
-      "industry": "hospitality",
+      "industry": "sports",
       "categories": [
-        "hospitality"
+        "hospitality",
+        "networking",
+        "sports"
       ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://www.loewshotels.com/miami-beach/event-calendar",
+      "access_tip": "Register through the official Backgammon Social Miami Luma calendar. The event co-host shown on the event page is the correct person to request.",
+      "contact_url": "https://luma.com/backgammonsocialmiami",
       "contact_email": null,
-      "ask_for": "",
-      "score": 42,
-      "confidence": 0.7,
-      "why_it_matters": "From Loews Miami Beach",
-      "source_id": "loews_miami",
-      "source_name": "Loews Miami Beach",
-      "source_url": "https://www.loewshotels.com/miami-beach/event-calendar",
-      "first_seen_at": "2026-12-20T17:35:41.190178+00:00",
-      "last_seen_at": "2026-12-20T17:36:03.224854+00:00",
-      "lead_hours": -18,
+      "ask_for": "Backgammon Social, Catherine Manley, Lydia Menendez",
+      "score": 60,
+      "confidence": 0.9,
+      "why_it_matters": "From Backgammon Social Miami — luxury / hospitality keywords — at 4040 NE 2nd Ave, Miami, FL 33137, USA",
+      "source_id": "backgammon_social_miami",
+      "source_name": "Backgammon Social Miami",
+      "source_url": "https://luma.com/backgammonsocialmiami",
+      "first_seen_at": "2026-12-21T21:25:47.124258+00:00",
+      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "lead_hours": 746,
       "source_trail": [
         {
-          "source_id": "loews_miami",
-          "source_name": "Loews Miami Beach",
-          "seen_at": "2026-12-20T17:35:41.190178+00:00",
-          "url": "https://www.loewshotels.com/miami-beach/event-calendar"
+          "source_id": "backgammon_social_miami",
+          "source_name": "Backgammon Social Miami",
+          "seen_at": "2026-12-21T21:25:47.124258+00:00",
+          "url": "https://luma.com/backga-hcqk"
         }
       ]
     }
