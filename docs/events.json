@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:26:18.099750+00:00",
+  "generated_at": "2026-12-22T19:48:08.533434+00:00",
   "timezone": "America/New_York",
   "version": 1,
   "event_count": 19,
@@ -316,6 +316,28 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "b6817de81a2325df",
+      "name": "Tanya Bhatt",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 71,
+      "mentions": 5,
+      "event_count": 2,
+      "why_connect": "Published in 5 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/04/delano-miami-beach-ribbon-cutting/",
+        "https://worldredeye.com/2026/12/south-pointe-taverns-10th-anniversary-celebration/"
+      ],
+      "event_titles": [
+        "Delano Miami Beach Ribbon Cutting",
+        "South Pointe Tavern’s 10th Anniversary Celebration"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "9d78a6c3ea84dd8f",
       "name": "Rodney Barreto",
       "role": "Recurring name in curated event coverage",
@@ -336,26 +358,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "9c965625a85143e7",
-      "name": "Camilla Araujo",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 69,
-      "mentions": 15,
-      "event_count": 1,
-      "why_connect": "Published in 15 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/12/camilla-araujos-christmas-celebration-at-gekko/"
-      ],
-      "event_titles": [
-        "Camilla Araujo’s Christmas Celebration at Gekkō"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "83fc295b8fe006a7",
       "name": "Russell Galbut",
       "role": "Recurring name in curated event coverage",
@@ -372,6 +374,26 @@
       ],
       "event_titles": [
         "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "336f0794f69cb60f",
+      "name": "Carmen Villalobos",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 69,
+      "mentions": 12,
+      "event_count": 1,
+      "why_connect": "Published in 12 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/12/imagen-magazine-end-of-year-cover-release-celebrating-carmen-villalobos-at-casadonna/"
+      ],
+      "event_titles": [
+        "Imagen Magazine End of Year Cover Release Celebrating Carmen Villalobos at Casadonna"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
@@ -536,42 +558,22 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "4ef0d988fe48ffde",
-      "name": "Daniel De La Vega",
+      "id": "a6ec342af06b7d6e",
+      "name": "Ryan Castro",
       "role": "Recurring name in curated event coverage",
       "organization": "Miami luxury and industry network",
       "industry": "hospitality",
-      "priority": 65,
-      "mentions": 8,
+      "priority": 66,
+      "mentions": 9,
       "event_count": 1,
-      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "why_connect": "Published in 9 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
       "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
       "source_name": "World Red Eye",
       "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+        "https://worldredeye.com/2026/12/ryan-castro-at-e11even/"
       ],
       "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "0865f3d968c4ce96",
-      "name": "Fernanda Sosa",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 65,
-      "mentions": 8,
-      "event_count": 1,
-      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/12/fernanda-sosa-launches-drinks-mua-at-backyard-miami-beach/"
-      ],
-      "event_titles": [
-        "Fernanda Sosa Launches Drinks Mua at Backyard Miami Beach"
+        "Ryan Castro at E11EVEN"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     }
@@ -607,7 +609,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-19T17:26:50.941299+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 79,
       "source_trail": [
         {
@@ -648,7 +650,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-20T17:35:46.829659+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 74,
       "source_trail": [
         {
@@ -689,7 +691,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-20T17:35:46.829674+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 77,
       "source_trail": [
         {
@@ -697,6 +699,90 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-20T17:35:46.829674+00:00",
           "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-23-6"
+        }
+      ]
+    },
+    {
+      "id": "b507841f59d77c04c0a930944ec2cdfcbbf528c0",
+      "title": "Christmas Eve at Los Fuegos by Francis Mallmann",
+      "summary": "Christmas Eve dinner at Los Fuegos by Francis Mallmann, Faena Miami Beach, with wood-fired holiday specialties including Moulard Duck Breast, Branzino à la Plancha and Wood-Fired Lamb Saddle, finished with the Sweet Winter Wonderland Sampler of holiday desserts.",
+      "starts_at": "2026-12-24T00:00:00+00:00",
+      "ends_at": "2026-12-24T00:00:00+00:00",
+      "all_day": false,
+      "venue": "Los Fuegos by Francis Mallmann at Faena Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/DSC_1571.jpg?h=58c8a5e7&amp;itok=MBCC1xoZ",
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury",
+        "nightlife"
+      ],
+      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
+      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "contact_email": null,
+      "ask_for": "Faena Miami Beach",
+      "score": 100,
+      "confidence": 0.98,
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Los Fuegos by Francis Mallmann at Faena Miami Beach",
+      "source_id": "faena",
+      "source_name": "Faena Miami Beach",
+      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
+      "lead_hours": 516,
+      "source_trail": [
+        {
+          "source_id": "faena",
+          "source_name": "Faena Miami Beach",
+          "seen_at": "2026-12-02T11:32:23.001234+00:00",
+          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
+        }
+      ]
+    },
+    {
+      "id": "ad308c55bd43c84b73bf4859d5b8a12dc3c6c009",
+      "title": "Christmas Eve at Pao by Paul Qui",
+      "summary": "Christmas Eve dinner at Pao by Paul Qui, Faena Miami Beach, with Asian-inspired holiday dishes including Seared Scallops with smoked trout roe and toasted hazelnuts, Duck Tobanyaki with foie gras, and Short Rib Pares with black winter truffle.",
+      "starts_at": "2026-12-24T00:00:00+00:00",
+      "ends_at": "2026-12-24T00:00:00+00:00",
+      "all_day": false,
+      "venue": "Pao by Paul Qui at Faena Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/DSC_1571.jpg?h=58c8a5e7&amp;itok=MBCC1xoZ",
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury",
+        "nightlife"
+      ],
+      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
+      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "contact_email": null,
+      "ask_for": "Faena Miami Beach",
+      "score": 100,
+      "confidence": 0.98,
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Pao by Paul Qui at Faena Miami Beach",
+      "source_id": "faena",
+      "source_name": "Faena Miami Beach",
+      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
+      "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
+      "lead_hours": 305,
+      "source_trail": [
+        {
+          "source_id": "faena",
+          "source_name": "Faena Miami Beach",
+          "seen_at": "2026-12-11T06:22:14.884233+00:00",
+          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
         }
       ]
     },
@@ -730,7 +816,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-21T21:25:47.078067+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 72,
       "source_trail": [
         {
@@ -771,7 +857,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-21T21:25:47.078005+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 72,
       "source_trail": [
         {
@@ -812,7 +898,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-20T17:35:46.829717+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 105,
       "source_trail": [
         {
@@ -854,7 +940,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -896,7 +982,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-02T11:32:23.704518+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 684,
       "source_trail": [
         {
@@ -908,86 +994,44 @@
       ]
     },
     {
-      "id": "b507841f59d77c04c0a930944ec2cdfcbbf528c0",
-      "title": "Christmas Eve at Los Fuegos by Francis Mallmann",
-      "summary": "Christmas Eve dinner at Los Fuegos by Francis Mallmann, Faena Miami Beach, with wood-fired holiday specialties including Moulard Duck Breast, Branzino à la Plancha and Wood-Fired Lamb Saddle, finished with the Sweet Winter Wonderland Sampler of holiday desserts.",
-      "starts_at": "2026-12-24T00:00:00+00:00",
-      "ends_at": "2026-12-24T00:00:00+00:00",
+      "id": "ee95305a0bc1c739e94d2d222646a6e2eb90c413",
+      "title": "Backgammon Society — Soho Beach House",
+      "summary": "Official Backgammon Society Miami tournament at Soho Beach House.",
+      "starts_at": "2027-01-20T19:00:00-05:00",
+      "ends_at": null,
       "all_day": false,
-      "venue": "Los Fuegos by Francis Mallmann at Faena Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
-      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/DSC_1571.jpg?h=58c8a5e7&amp;itok=MBCC1xoZ",
-      "access": "public",
-      "industry": "hospitality",
+      "venue": "Soho Beach House",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://www.thebackgammonsociety.com/tournaments/miami/soho-beach-house-27",
+      "rsvp_url": "https://www.thebackgammonsociety.com/tournaments/miami/soho-beach-house-27",
+      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/480bc043-2c6a-44f4-ae9d-0c638aaac0bf/f62f2c8610ab92e478f09141edd4550e4c6be4b6b718c1d2fd42019e39982a1b.png",
+      "access": "members",
+      "industry": "sports",
       "categories": [
         "hospitality",
-        "luxury",
-        "nightlife"
+        "networking",
+        "sports"
       ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "access_tip": "Register on the official Backgammon Society tournament page. For members-club venues, ask the tournament host and the venue membership or concierge team.",
+      "contact_url": "https://www.thebackgammonsociety.com/",
       "contact_email": null,
-      "ask_for": "Faena Miami Beach",
-      "score": 97,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Los Fuegos by Francis Mallmann at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
-      "first_seen_at": "2026-12-02T11:32:23.001234+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
-      "lead_hours": 516,
+      "ask_for": "The Backgammon Society",
+      "score": 92,
+      "confidence": 0.9,
+      "why_it_matters": "From The Backgammon Society — members access — luxury / hospitality keywords — at Soho Beach House",
+      "source_id": "backgammon_society",
+      "source_name": "The Backgammon Society",
+      "source_url": "https://www.thebackgammonsociety.com/",
+      "first_seen_at": "2026-12-22T19:47:42.254512+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
+      "lead_hours": 700,
       "source_trail": [
         {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-02T11:32:23.001234+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
-        }
-      ]
-    },
-    {
-      "id": "ad308c55bd43c84b73bf4859d5b8a12dc3c6c009",
-      "title": "Christmas Eve at Pao by Paul Qui",
-      "summary": "Christmas Eve dinner at Pao by Paul Qui, Faena Miami Beach, with Asian-inspired holiday dishes including Seared Scallops with smoked trout roe and toasted hazelnuts, Duck Tobanyaki with foie gras, and Short Rib Pares with black winter truffle.",
-      "starts_at": "2026-12-24T00:00:00+00:00",
-      "ends_at": "2026-12-24T00:00:00+00:00",
-      "all_day": false,
-      "venue": "Pao by Paul Qui at Faena Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
-      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/DSC_1571.jpg?h=58c8a5e7&amp;itok=MBCC1xoZ",
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury",
-        "nightlife"
-      ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
-      "contact_email": null,
-      "ask_for": "Faena Miami Beach",
-      "score": 97,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Pao by Paul Qui at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach",
-      "first_seen_at": "2026-12-11T06:22:14.884233+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
-      "lead_hours": 305,
-      "source_trail": [
-        {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-11T06:22:14.884233+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/festive-at-faena-miami-beach"
+          "source_id": "backgammon_society",
+          "source_name": "The Backgammon Society",
+          "seen_at": "2026-12-22T19:47:42.254512+00:00",
+          "url": "https://www.thebackgammonsociety.com/tournaments/miami/soho-beach-house-27"
         }
       ]
     },
@@ -1022,7 +1066,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1030,48 +1074,6 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-30T18:23:37.970494+00:00",
           "url": "https://miami.eater.com/maps/best-miami-cocktail-bars-guide-map"
-        }
-      ]
-    },
-    {
-      "id": "92a67bf49cb802c69a1473ba4a8f5cbe62a4542f",
-      "title": "Backgammon Society — Edition Hotel Miami Beach",
-      "summary": "Official Backgammon Society Miami tournament at Edition Hotel Miami Beach.",
-      "starts_at": "2027-01-13T19:00:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "Edition Hotel Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami",
-      "url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach",
-      "rsvp_url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach",
-      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/c9b809b9-e32a-45e8-8cea-3dd8f0d93e28/0afeddfcba26e223c69d5fb3f5edaa99a0ea15fb6513f9e79a81503bc66702b8.png",
-      "access": "registration",
-      "industry": "sports",
-      "categories": [
-        "hospitality",
-        "networking",
-        "sports"
-      ],
-      "access_tip": "Register on the official Backgammon Society tournament page. For members-club venues, ask the tournament host and the venue membership or concierge team.",
-      "contact_url": "https://www.thebackgammonsociety.com/",
-      "contact_email": null,
-      "ask_for": "The Backgammon Society",
-      "score": 86,
-      "confidence": 0.9,
-      "why_it_matters": "From The Backgammon Society — luxury / hospitality keywords — at Edition Hotel Miami Beach",
-      "source_id": "backgammon_society",
-      "source_name": "The Backgammon Society",
-      "source_url": "https://www.thebackgammonsociety.com/",
-      "first_seen_at": "2026-12-16T06:19:09.156298+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
-      "lead_hours": 689,
-      "source_trail": [
-        {
-          "source_id": "backgammon_society",
-          "source_name": "The Backgammon Society",
-          "seen_at": "2026-12-16T06:19:09.156298+00:00",
-          "url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach"
         }
       ]
     },
@@ -1106,7 +1108,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1118,17 +1120,17 @@
       ]
     },
     {
-      "id": "144c843948f2e9fd5e5306f37175afb8383b8e2d",
-      "title": "Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
-      "summary": "Favorite Event Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
-      "starts_at": "2027-02-25T00:00:00+00:00",
+      "id": "3a3a3a22f4607d5499f94fc954bcc7daffcb13a4",
+      "title": "Dinner hosted by David Shim of COTE part of The New York Times Dinner Series February 26, 2027 7:00 PM",
+      "summary": "Favorite Event Dinner hosted by David Shim of COTE part of The New York Times Dinner Series February 26, 2027 7:00 PM",
+      "starts_at": "2027-02-26T00:00:00+00:00",
       "ends_at": null,
       "all_day": false,
       "venue": "",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://sobewff.org/events/seia/",
-      "rsvp_url": "https://sobewff.org/events/seia/",
+      "url": "https://sobewff.org/events/cote/",
+      "rsvp_url": "https://sobewff.org/events/cote/",
       "image_url": null,
       "access": "public",
       "industry": "culinary",
@@ -1147,15 +1149,15 @@
       "source_id": "sobewff",
       "source_name": "SOBEWFF",
       "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-12-21T21:25:45.264338+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
-      "lead_hours": 1562,
+      "first_seen_at": "2026-12-22T19:47:35.481158+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
+      "lead_hours": 1564,
       "source_trail": [
         {
           "source_id": "sobewff",
           "source_name": "SOBEWFF",
-          "seen_at": "2026-12-21T21:25:45.264338+00:00",
-          "url": "https://sobewff.org/events/seia/"
+          "seen_at": "2026-12-22T19:47:35.481158+00:00",
+          "url": "https://sobewff.org/events/cote/"
         }
       ]
     },
@@ -1189,7 +1191,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1201,17 +1203,17 @@
       ]
     },
     {
-      "id": "3503fe915f3fafab9eeedf574c47602bd9d960c7",
-      "title": "Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
-      "summary": "Favorite Event Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
-      "starts_at": "2027-02-26T00:00:00+00:00",
+      "id": "dd1a308e58a2bd2ea90abc8eeee074a6beefabb2",
+      "title": "Build-Your-Own Package Bundle now and save 15% - 20%! February 25, 2027 Package",
+      "summary": "Favorite Event Build-Your-Own Package Bundle now and save 15% - 20%! February 25, 2027 Package",
+      "starts_at": "2027-02-25T00:00:00+00:00",
       "ends_at": null,
       "all_day": false,
       "venue": "",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://sobewff.org/events/toc/",
-      "rsvp_url": "https://sobewff.org/events/toc/",
+      "url": "https://sobewff.org/events/build-your-own-package/",
+      "rsvp_url": "https://sobewff.org/events/build-your-own-package/",
       "image_url": null,
       "access": "public",
       "industry": "culinary",
@@ -1230,15 +1232,15 @@
       "source_id": "sobewff",
       "source_name": "SOBEWFF",
       "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-12-21T21:25:45.263915+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
-      "lead_hours": 1586,
+      "first_seen_at": "2026-12-22T19:47:35.480946+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
+      "lead_hours": 1540,
       "source_trail": [
         {
           "source_id": "sobewff",
           "source_name": "SOBEWFF",
-          "seen_at": "2026-12-21T21:25:45.263915+00:00",
-          "url": "https://sobewff.org/events/toc/"
+          "seen_at": "2026-12-22T19:47:35.480946+00:00",
+          "url": "https://sobewff.org/events/build-your-own-package/"
         }
       ]
     },
@@ -1273,7 +1275,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-04T21:20:39.049374+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 434,
       "source_trail": [
         {
@@ -1314,7 +1316,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 370,
       "source_trail": [
         {
@@ -1356,7 +1358,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-21T21:25:47.124258+00:00",
-      "last_seen_at": "2026-12-21T21:26:02.939457+00:00",
+      "last_seen_at": "2026-12-22T19:47:53.331508+00:00",
       "lead_hours": 746,
       "source_trail": [
         {
