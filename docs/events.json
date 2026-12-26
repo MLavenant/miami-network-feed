@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T19:11:23.343636+00:00",
+  "generated_at": "2026-12-26T17:55:25.510678+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 20,
+  "event_count": 21,
   "industries": [
     "hospitality",
     "sports",
@@ -578,170 +578,6 @@
   ],
   "events": [
     {
-      "id": "1b0d5a5239c2a2451daaf08d22bc044885223afa",
-      "title": "Dim Sum Christmas at ZZ's Miami",
-      "summary": "ZZ's Club Miami invites you to gather for a four-course prix-fixe menu featuring our most beloved Chinese delicacies. Highlights include Lobster Dumplings, Char Siu Spare Ribs, Black Pepper Strip Steak, Typhoon Shelter Shrimp, Stir-Fried Mushrooms, ZZ's Fried Rice, and more. And be sure to save room for the Golden Tangerine Bao Bing. A 20% gratuity will be added to all reservations without preselected gratuity.  If you’d like to change the amount of your gratuity, please speak to a manager on si",
-      "starts_at": "2026-12-25T12:00:00-05:00",
-      "ends_at": "2026-12-25T14:30:00-05:00",
-      "all_day": false,
-      "venue": "ZZ's Lunch",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/dim-sum-christmas-at-zz-s-miami-2026-12-25-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/dim-sum-christmas-at-zz-s-miami-2026-12-25-6",
-      "image_url": "https://image.resy.com/3/003/2/76356/492fadbd1e43a22b4e71305310ffb52160206cb4/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at ZZ's Lunch",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-24T19:22:02.940847+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
-      "lead_hours": 21,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-24T19:22:02.940847+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/dim-sum-christmas-at-zz-s-miami-2026-12-25-6"
-        }
-      ]
-    },
-    {
-      "id": "49b8f3404a19e44b9b86d2cefc04d076ad9f4715",
-      "title": "Christmas Brunch at Americana Kitchen",
-      "summary": "Celebrate the season at our festive, signature Christmas buffet at Loews Coral Gables Hotel, thoughtfully crafted for gathering with family and friends.\n\nEnjoy holiday favorites at Americana Kitchen, including:\n\n•\tMade-to-order omelets with traditional accompaniments\n\n•\tBreakfast classics including scrambled eggs, bacon, sausage, and herb-roasted potatoes\n\n•\tSeasonal salads featuring burrata, red quinoa, butternut squash, and little gem lettuce\n\n•\tA chef-attended carving station with herb-cruste",
-      "starts_at": "2026-12-25T14:45:00-05:00",
-      "ends_at": "2026-12-25T16:15:00-05:00",
-      "all_day": false,
-      "venue": "Americana Kitchen at Loews Coral Gables Hotel",
-      "neighborhood": "Coral Gables",
-      "city": "Coral Gables",
-      "url": "https://resy.com/cities/miami-fl/events/christmas-brunch-at-americana-kitchen-2026-12-25-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/christmas-brunch-at-americana-kitchen-2026-12-25-6",
-      "image_url": "https://image.resy.com/3/003/2/65279/9ef7132cae07f1b8f0643ee7df4359726e87a47f/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Americana Kitchen at Loews Coral Gables Hotel",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-23T19:26:41.015515+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
-      "lead_hours": 48,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-23T19:26:41.015515+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/christmas-brunch-at-americana-kitchen-2026-12-25-6"
-        }
-      ]
-    },
-    {
-      "id": "36ecb2f8b467d33fc8903df86acde82477ce4334",
-      "title": "Christmas Lunch",
-      "summary": "This Christmas, San Marco opens its doors for a festive lunch in the spirit of the Italian holiday table.\n\nIt is an invitation to slow down, gather your loved ones and celebrate the season the way Italians do, around a table full of good food and warmth. Please note that the ticket is required solely to secure your reservation. The amount paid will be applied as a deposit and deducted from your final bill at the restaurant.",
-      "starts_at": "2026-12-25T14:45:00-05:00",
-      "ends_at": "2026-12-25T16:15:00-05:00",
-      "all_day": false,
-      "venue": "San Marco",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/christmas-brunch-buffet-2026-12-25-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/christmas-brunch-buffet-2026-12-25-6",
-      "image_url": "https://image.resy.com/3/003/2/94059/eb97f772141e33737ed79e5aa636f61c7829db01/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at San Marco",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-24T19:22:02.940807+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
-      "lead_hours": 24,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-24T19:22:02.940807+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/christmas-brunch-buffet-2026-12-25-6"
-        }
-      ]
-    },
-    {
-      "id": "a55b3595bb9d32e75e493fc1896496a2918543b2",
-      "title": "Christmas Dinner",
-      "summary": "Celebrate Christmas at Carbone Miami with our holiday prix-fixe menu. Begin with Antipasti like Caesar alla ZZ and Carpaccio Piemontese before moving into Spicy Rigatoni Vodka and Truffle Tortellini for the table. Dine on entrées like Prime Rib with Jus and Flag Sauces and complete your festive feast with Panettone Anglaise. A 20% gratuity will be added to all reservations without preselected gratuity.  If you’d like to change the amount of your gratuity, please speak to a manager on site.\n\nWe o",
-      "starts_at": "2026-12-25T16:15:00-05:00",
-      "ends_at": "2026-12-25T18:45:00-05:00",
-      "all_day": false,
-      "venue": "Carbone Miami",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/christmas-dinner-2026-2026-12-25-04",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/christmas-dinner-2026-2026-12-25-04",
-      "image_url": "https://image.resy.com/3/003/2/43225/1e9730119f65ca0571973f4b9cc62860ae22d1ef/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Carbone Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-25T19:10:48.953260+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
-      "lead_hours": 2,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-25T19:10:48.953260+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/christmas-dinner-2026-2026-12-25-04"
-        }
-      ]
-    },
-    {
       "id": "7cd460888d015565f207f7e84a197b3438be820f",
       "title": "Cin Cin Brunch | Bottomless Cocktails $35",
       "summary": "Say cin cin to the weekend at LITO, a Southern European restaurant in Wynwood. Every Saturday and Sunday, from 11am to 3pm, add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. Pair them with our weekend brunch menu, ordered separately, and stay for a long, sunny lunch with good company. The Cin Cin Brunch is paid at the restaurant. This booking rese",
@@ -771,7 +607,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-25T19:10:48.953388+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 21,
       "source_trail": [
         {
@@ -787,7 +623,7 @@
       "title": "Exclusive Wine Tasting Experience",
       "summary": "*A multi-sensory journey of flavor, aroma, and texture.*",
       "starts_at": "2026-12-26T15:00:00-05:00",
-      "ends_at": "2026-12-26T15:45:00-05:00",
+      "ends_at": "2026-12-26T17:30:00-05:00",
       "all_day": false,
       "venue": "Hakkasan Miami",
       "neighborhood": "Miami",
@@ -812,7 +648,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-25T19:10:48.953411+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 24,
       "source_trail": [
         {
@@ -820,6 +656,129 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-25T19:10:48.953411+00:00",
           "url": "https://resy.com/cities/miami-fl/events/exclusive-wine-tasting-experience-2026-12-26-6"
+        }
+      ]
+    },
+    {
+      "id": "6bdc177cabb1440c6a74123c17b5427e6e2dbbe8",
+      "title": "Embers Over South Beach – A Woodfire Grill Dinner Experience",
+      "summary": "Fire. Flavor. Miami nights.\n\nExperience the spirit of the Argentine asado reimagined for South Beach at Loews Miami Beach Hotel. Set beneath the palms on our poolside, oceanfront terrace, this open-flame dining experience features an expansive wood fire grill menu of prime steaks, fresh seafood and house-made sausages alongside vibrant crudos, seasonal salads and more.\n\nWith smoky flavors, handcrafted cocktails and ocean breezes setting the tone, it’s an al fresco evening designed for nights to ",
+      "starts_at": "2026-12-26T18:00:00-05:00",
+      "ends_at": "2026-12-26T20:00:00-05:00",
+      "all_day": false,
+      "venue": "Preston's Market at Loews Miami Beach Hotel",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/embers-over-south-beach-a-woodfire-grill-dinner-experience-2026-12-26-7",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/embers-over-south-beach-a-woodfire-grill-dinner-experience-2026-12-26-7",
+      "image_url": "https://image.resy.com/3/003/2/32639/5d10a20264148e1569dbf48d85dfc01bdc77cf10/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Preston's Market at Loews Miami Beach Hotel",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-26T17:54:50.831290+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
+      "lead_hours": 5,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-26T17:54:50.831290+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/embers-over-south-beach-a-woodfire-grill-dinner-experience-2026-12-26-7"
+        }
+      ]
+    },
+    {
+      "id": "56abd629421d5dd54c106387f7953d608a77e136",
+      "title": "AVIV Sunday Brunch",
+      "summary": "**Sunday, December 27th**\n\n**12pm - 3pm**\n\n**$85 per Adult plus Tax & Gratuity**\n\n**$55 per Child plus Tax & Gratuity**\n\nDiscover a new Sunday ritual at AVIV.\n\nStep into the kitchen and savor the flavors of the Eastern Mediterranean, from coffee-braised brisket and chicken shawarma to smoked fish, caviar, made-to-order omelets, and freshly baked pastries. With flowing bubbles, a tableside mimosa cart, and live DJ sounds, it's an afternoon made for gathering.\n\n[View Menu ](https://www.avivsb.com/",
+      "starts_at": "2026-12-27T12:15:00-05:00",
+      "ends_at": "2026-12-27T14:15:00-05:00",
+      "all_day": false,
+      "venue": "AVIV",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-27-7",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-27-7",
+      "image_url": "https://image.resy.com/3/003/2/87357/dde4dfea278e96ae568033bb75eb734f8bd5ef61/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at AVIV",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-26T17:54:50.831339+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
+      "lead_hours": 23,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-26T17:54:50.831339+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-27-7"
+        }
+      ]
+    },
+    {
+      "id": "a6fe5a66a610f941bae19b66ca1d4afa004a0a99",
+      "title": "AVIV Hummus Making Class",
+      "summary": "Join us for an intimate Hummus Making Class led by Chef De Cuisine Moritz in AVIV. Learn the art of crafting our signature hummus step by step, paired with curated sips and chef-selected AVIV bites.\n\n\n\nTicket Includes:\n\n**Hummus-making demonstration**\n\n**Choice of one AVIV cocktail or mocktail**\n\n**Tasting of chef-selected bites:**\n\n*- Hummus Tehina: Whipped Herb Tehina, Paprika, Extra Virgin Olive Oil*\n\n*- House Made Saluf Bread*\n\n*- Salatim: Beets with Tehina, Cannellini and Corn, Cabbage with",
+      "starts_at": "2026-12-30T18:00:00-05:00",
+      "ends_at": "2026-12-30T19:00:00-05:00",
+      "all_day": false,
+      "venue": "AVIV",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/aviv-hummus-making-class-2026-12-30-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/aviv-hummus-making-class-2026-12-30-6",
+      "image_url": "https://image.resy.com/3/003/2/87357/87e911dadd7d37e365a9bd09b232355e7d2b7582/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at AVIV",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-26T17:54:50.831369+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
+      "lead_hours": 101,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-26T17:54:50.831369+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/aviv-hummus-making-class-2026-12-30-6"
         }
       ]
     },
@@ -854,7 +813,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -862,6 +821,47 @@
           "source_name": "The Backgammon Society",
           "seen_at": "2026-11-19T21:09:27.814067+00:00",
           "url": "https://www.thebackgammonsociety.com/tournaments/miami/rare-collects-x-yellowpop-collab"
+        }
+      ]
+    },
+    {
+      "id": "b2f4f8476f0663410203108bd985ea175c0fcf11",
+      "title": "Pasta Omakase",
+      "summary": "Pasta Omakase continues! A collection of specialty crudos and pastas. Brought to you by chefs Mike Pirolo & Trevor Zwaan.\n\nBar seating only. Begins promptly at 6:30 PM. We are unfortunately not able to modify this menu.",
+      "starts_at": "2026-12-30T21:00:00-05:00",
+      "ends_at": "2026-12-30T22:30:00-05:00",
+      "all_day": false,
+      "venue": "Macchialina Taverna Rustica",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-30-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-30-6",
+      "image_url": "https://image.resy.com/3/003/2/8803/91bd5e3f2a032ba4699878d704328000b38e03c9/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Macchialina Taverna Rustica",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-26T17:54:50.831382+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
+      "lead_hours": 104,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-26T17:54:50.831382+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-30-6"
         }
       ]
     },
@@ -896,7 +896,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-24T19:21:58.735820+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 148,
       "source_trail": [
         {
@@ -938,7 +938,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-25T19:10:44.529116+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 124,
       "source_trail": [
         {
@@ -980,7 +980,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-25T19:10:44.529734+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 124,
       "source_trail": [
         {
@@ -1022,7 +1022,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-22T19:47:42.254512+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 700,
       "source_trail": [
         {
@@ -1064,7 +1064,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1106,7 +1106,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1147,7 +1147,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1189,7 +1189,7 @@
       "source_name": "SOBEWFF",
       "source_url": "https://corporate.sobewff.org/",
       "first_seen_at": "2026-12-23T19:26:39.529564+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 1516,
       "source_trail": [
         {
@@ -1231,7 +1231,7 @@
       "source_name": "SOBEWFF",
       "source_url": "https://corporate.sobewff.org/",
       "first_seen_at": "2026-12-24T19:22:01.470172+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 1516,
       "source_trail": [
         {
@@ -1272,7 +1272,7 @@
       "source_name": "World Red Eye",
       "source_url": "https://worldredeye.com/feed/",
       "first_seen_at": "2026-12-23T19:26:33.770666+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1313,7 +1313,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 370,
       "source_trail": [
         {
@@ -1355,7 +1355,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-21T21:25:47.124258+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 746,
       "source_trail": [
         {
@@ -1397,7 +1397,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-23T19:26:41.057990+00:00",
-      "last_seen_at": "2026-12-25T19:11:05.688065+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
       "lead_hours": 364,
       "source_trail": [
         {
@@ -1405,6 +1405,46 @@
           "source_name": "Backgammon Social Miami",
           "seen_at": "2026-12-23T19:26:41.057990+00:00",
           "url": "https://luma.com/backga-xdzg"
+        }
+      ]
+    },
+    {
+      "id": "d4482f038fa82740620b29f51a5fe544c6e92dbc",
+      "title": "View our Event Calendar",
+      "summary": "Home » Resort Home » View our Event Calendar » December 2026",
+      "starts_at": "2026-12-26T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://www.loewshotels.com/miami-beach/event-calendar",
+      "rsvp_url": "https://www.loewshotels.com/miami-beach/event-calendar",
+      "image_url": null,
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://www.loewshotels.com/miami-beach/event-calendar",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 42,
+      "confidence": 0.7,
+      "why_it_matters": "From Loews Miami Beach",
+      "source_id": "loews_miami",
+      "source_name": "Loews Miami Beach",
+      "source_url": "https://www.loewshotels.com/miami-beach/event-calendar",
+      "first_seen_at": "2026-12-26T17:54:45.585168+00:00",
+      "last_seen_at": "2026-12-26T17:55:07.863268+00:00",
+      "lead_hours": -18,
+      "source_trail": [
+        {
+          "source_id": "loews_miami",
+          "source_name": "Loews Miami Beach",
+          "seen_at": "2026-12-26T17:54:45.585168+00:00",
+          "url": "https://www.loewshotels.com/miami-beach/event-calendar"
         }
       ]
     }
