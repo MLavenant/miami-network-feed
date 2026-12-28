@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:20:40.413323+00:00",
+  "generated_at": "2026-12-28T23:11:12.255904+00:00",
   "timezone": "America/New_York",
   "version": 1,
   "event_count": 20,
@@ -416,46 +416,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "7bd8152d3b728eea",
-      "name": "Brian McDermott",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 68,
-      "mentions": 11,
-      "event_count": 1,
-      "why_connect": "Published in 11 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/12/miami-beach-key-to-the-city-honoree-sabrina-cohen-and-fiance-brian-mcdermott-celebrate-engagement-at-maps-backlot/"
-      ],
-      "event_titles": [
-        "Miami Beach Key to the City Honoree Sabrina Cohen and Fiancé Brian McDermott Celebrate Engagement at MAPS Backlot"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "1218c531b4452f4d",
-      "name": "Sabrina Cohen",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 68,
-      "mentions": 11,
-      "event_count": 1,
-      "why_connect": "Published in 11 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/12/miami-beach-key-to-the-city-honoree-sabrina-cohen-and-fiance-brian-mcdermott-celebrate-engagement-at-maps-backlot/"
-      ],
-      "event_titles": [
-        "Miami Beach Key to the City Honoree Sabrina Cohen and Fiancé Brian McDermott Celebrate Engagement at MAPS Backlot"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "45a12898bc683ec2",
       "name": "Jon Paul Pérez",
       "role": "Recurring name in curated event coverage",
@@ -516,26 +476,6 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
-      "id": "02c5c70820043804",
-      "name": "Anapaula Morales",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 66,
-      "mentions": 9,
-      "event_count": 1,
-      "why_connect": "Published in 9 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/12/fernanda-sosa-launches-drinks-mua-at-backyard-miami-beach/"
-      ],
-      "event_titles": [
-        "Fernanda Sosa Launches Drinks Mua at Backyard Miami Beach"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
       "id": "4442c07fbb3b2533",
       "name": "Robert Rivani",
       "role": "Recurring name in curated event coverage",
@@ -574,91 +514,69 @@
         "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "0ca2ef09782ada2a",
+      "name": "Valerio Morabito",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 65,
+      "mentions": 8,
+      "event_count": 1,
+      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+      ],
+      "event_titles": [
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "d5d7ca2907f2d702",
+      "name": "Donahue Peebles III",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 64,
+      "mentions": 7,
+      "event_count": 1,
+      "why_connect": "Published in 7 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+      ],
+      "event_titles": [
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "42dd1bc65e3f9c5c",
+      "name": "Nathan Lieberman",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 64,
+      "mentions": 7,
+      "event_count": 1,
+      "why_connect": "Published in 7 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
+      ],
+      "event_titles": [
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
     }
   ],
   "events": [
-    {
-      "id": "5078fd727ece6320cec0c1e9f5559f60409287f2",
-      "title": "Cin Cin Brunch | Bottomless Cocktails $35",
-      "summary": "Say cin cin to the weekend at LITO, a Southern European restaurant in Wynwood. Every Saturday and Sunday, from 11am to 3pm, add the Cin Cin Brunch to your table: for $35 per person, enjoy two hours of bottomless brunch cocktails, including Mimosa, Aperol Spritz, Di Capri Limoncello Spritz, Espresso Martini and Bloody Mary. Pair them with our weekend brunch menu, ordered separately, and stay for a long, sunny lunch with good company. The Cin Cin Brunch is paid at the restaurant. This booking rese",
-      "starts_at": "2026-12-27T12:00:00-05:00",
-      "ends_at": "2026-12-27T15:00:00-05:00",
-      "all_day": false,
-      "venue": "Lito Miami",
-      "neighborhood": "Wynwood",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-27-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-27-6",
-      "image_url": "https://image.resy.com/3/003/2/99726/506fe5e5cbd65cf2040ee6ad868ab14422b090be/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Lito Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-27T18:20:05.746064+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
-      "lead_hours": -2,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-27T18:20:05.746064+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/cin-cin-brunch-bottomless-cocktails-35-2026-12-27-6"
-        }
-      ]
-    },
-    {
-      "id": "56abd629421d5dd54c106387f7953d608a77e136",
-      "title": "AVIV Sunday Brunch",
-      "summary": "**Sunday, December 27th**\n\n**12pm - 3pm**\n\n**$85 per Adult plus Tax & Gratuity**\n\n**$55 per Child plus Tax & Gratuity**\n\nDiscover a new Sunday ritual at AVIV.\n\nStep into the kitchen and savor the flavors of the Eastern Mediterranean, from coffee-braised brisket and chicken shawarma to smoked fish, caviar, made-to-order omelets, and freshly baked pastries. With flowing bubbles, a tableside mimosa cart, and live DJ sounds, it's an afternoon made for gathering.\n\n[View Menu ](https://www.avivsb.com/",
-      "starts_at": "2026-12-27T13:45:00-05:00",
-      "ends_at": "2026-12-27T15:45:00-05:00",
-      "all_day": false,
-      "venue": "AVIV",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-27-7",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-27-7",
-      "image_url": "https://image.resy.com/3/003/2/87357/dde4dfea278e96ae568033bb75eb734f8bd5ef61/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at AVIV",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-26T17:54:50.831339+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
-      "lead_hours": 24,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-26T17:54:50.831339+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/holiday-brunch-2026-12-27-7"
-        }
-      ]
-    },
     {
       "id": "f923fa081c80dbde8d3332741b62145df21f5021",
       "title": "Bay Club Comedy Night",
@@ -689,7 +607,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-27T18:20:05.746112+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 31,
       "source_trail": [
         {
@@ -730,7 +648,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-26T17:54:50.831369+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 101,
       "source_trail": [
         {
@@ -753,7 +671,7 @@
       "city": "Miami",
       "url": "https://www.thebackgammonsociety.com/tournaments/miami/rare-collects-x-yellowpop-collab",
       "rsvp_url": "https://www.thebackgammonsociety.com/tournaments/miami/rare-collects-x-yellowpop-collab",
-      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/55adf33f-a4eb-4bab-a728-2a23b56731cd/78179d95d4ba763e23d885ec4fef674b6937ee39020a417262d1870ebf8131c8.png",
+      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/55adf33f-a4eb-4bab-a728-2a23b56731cd/d976fd0008c20ff53ef5a193e2c5b8d0e7b3806fbefea1cac0619566713a77f1.jpg",
       "access": "registration",
       "industry": "sports",
       "categories": [
@@ -772,7 +690,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -813,7 +731,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-26T17:54:50.831382+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 104,
       "source_trail": [
         {
@@ -855,7 +773,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-24T19:21:58.735820+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 148,
       "source_trail": [
         {
@@ -896,7 +814,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-27T18:20:05.746193+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 98,
       "source_trail": [
         {
@@ -904,6 +822,88 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-27T18:20:05.746193+00:00",
           "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-prix-fixe-dinner-2026-12-31-6"
+        }
+      ]
+    },
+    {
+      "id": "9100d41920af4b14b09b223be378c8b323f6ffd0",
+      "title": "New Year 2027",
+      "summary": "**Ring in the New Year in Gold at Semilla!**\n\nCelebrate New Year’s Eve with family and friends over an exquisite three-course dinner inspired by French culinary traditions, specially crafted by Chef Frédéric Joulin.\n\n**New Year’s Eve Prix Fixe Menu | $138++ per person**\n\nBegin with a selection of amuse-bouches, followed by your choice of one appetizer, one entrée and one dessert from six appetizers, six entrées and four desserts.\n\nHighlights include Beausoleil oysters, stone crab claws, American",
+      "starts_at": "2026-12-31T17:00:00-05:00",
+      "ends_at": "2026-12-31T19:00:00-05:00",
+      "all_day": false,
+      "venue": "Semilla Eatery & Bar",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/new-year-2027-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-year-2027-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/68559/98d32765f6afb4f411160a669634a0704cdcc651/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Semilla Eatery & Bar",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-28T23:10:42.740704+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "lead_hours": 70,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-28T23:10:42.740704+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-year-2027-2026-12-31-6"
+        }
+      ]
+    },
+    {
+      "id": "15c7c1068a33e97920e5206f0344c5c516535a8e",
+      "title": "New Years Eve",
+      "summary": "Welcome 2027 with an unforgettable evening at Americana Kitchen. Enjoy live music and a festive atmosphere while exploring a selection of exclusive New Year's Eve culinary specials alongside our regular dinner menu.\n\nHighlights include:\n\nFoie Gras\n\nLobster Raviolis Brown Butter\n\nPoached Lobster Tail\n\nGrilled Lamb Rack\n\nTruffled Carbonara\n\nCaviar Service\n\n& Holiday Cocktail Specials\n\nTo view the full menu, please [click here.](https://www.americanakitchen.com/menus)",
+      "starts_at": "2026-12-31T17:00:00-05:00",
+      "ends_at": "2026-12-31T23:00:00-05:00",
+      "all_day": false,
+      "venue": "Americana Kitchen at Loews Coral Gables Hotel",
+      "neighborhood": "Coral Gables",
+      "city": "Coral Gables",
+      "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/65279/6faba47937df9f58dafcb631f55855899aba410a/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Americana Kitchen at Loews Coral Gables Hotel",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-28T23:10:42.740576+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "lead_hours": 70,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-28T23:10:42.740576+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6"
         }
       ]
     },
@@ -938,7 +938,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-25T19:10:44.529116+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 124,
       "source_trail": [
         {
@@ -980,7 +980,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-25T19:10:44.529734+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 124,
       "source_trail": [
         {
@@ -1022,7 +1022,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-22T19:47:42.254512+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 700,
       "source_trail": [
         {
@@ -1064,7 +1064,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1106,7 +1106,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1147,7 +1147,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1155,48 +1155,6 @@
           "source_name": "The Standard Spa Miami Beach",
           "seen_at": "2026-12-10T03:54:37.308656+00:00",
           "url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026"
-        }
-      ]
-    },
-    {
-      "id": "544a0044abf92a239ffbc3d71ac42244cc265447",
-      "title": "Dinner hosted by Brian Nasajon, Hiroshi Shintaku and Shota Nakajima February 25, 2027 7:00 PM",
-      "summary": "Favorite Event Dinner hosted by Brian Nasajon, Hiroshi Shintaku and Shota Nakajima February 25, 2027 7:00 PM",
-      "starts_at": "2027-02-25T00:00:00+00:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://sobewff.org/events/mottai/",
-      "rsvp_url": "https://sobewff.org/events/mottai/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "luxury",
-        "networking"
-      ],
-      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
-      "contact_url": "https://sobewff.org/events/",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 82,
-      "confidence": 0.8,
-      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
-      "source_id": "sobewff",
-      "source_name": "SOBEWFF",
-      "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-12-23T19:26:39.529564+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
-      "lead_hours": 1516,
-      "source_trail": [
-        {
-          "source_id": "sobewff",
-          "source_name": "SOBEWFF",
-          "seen_at": "2026-12-23T19:26:39.529564+00:00",
-          "url": "https://sobewff.org/events/mottai/"
         }
       ]
     },
@@ -1231,7 +1189,7 @@
       "source_name": "SOBEWFF",
       "source_url": "https://corporate.sobewff.org/",
       "first_seen_at": "2026-12-24T19:22:01.470172+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 1516,
       "source_trail": [
         {
@@ -1243,43 +1201,86 @@
       ]
     },
     {
-      "id": "1387fe94e422b0c939d743bc6e705d4d80970736",
-      "title": "An Evening for the Sacramento Kings at Miami Tropic Sales Gallery",
-      "summary": "Miami, FL - December 19, 2026 - On Saturday, December 19th, the NBA's Sacramento Kings enjoyed a private dinner and celebration at the Jean-Georges Miami Tropic Residences sales gallery ahead of the game against the Miami Heat the following day. Hosted by David Martin, CEO of Terra; Sacramento Kings forward and future Miami Tropic resident Precious Achiuwa; and Simon S. Mass, founder of ALTARISS and The Condo Store R",
+      "id": "caa9d54bcce03ac71ffd1b1abeb81e20004e0178",
+      "title": "Eats & Beats hosted by Mr. Eats 305 February 27, 2027 4:00 PM",
+      "summary": "Favorite Event Eats & Beats hosted by Mr. Eats 305 February 27, 2027 4:00 PM",
+      "starts_at": "2027-02-27T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/zeyzey/",
+      "rsvp_url": "https://sobewff.org/events/zeyzey/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "luxury",
+        "networking"
+      ],
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 73,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-28T23:10:40.956883+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "lead_hours": 1440,
+      "source_trail": [
+        {
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-28T23:10:40.956883+00:00",
+          "url": "https://sobewff.org/events/zeyzey/"
+        }
+      ]
+    },
+    {
+      "id": "9a03966e60abc125a9d43c82c9343d611687c9e1",
+      "title": "New Miami tapas bar wants to make dining out affordable again",
+      "summary": "The owner of South Miami's popular CalaMillor is opening an affordable Barcelona-inspired tapas restaurant in North Miami.",
       "starts_at": null,
       "ends_at": null,
       "all_day": false,
       "venue": "",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://worldredeye.com/2026/12/an-evening-for-the-sacramento-kings-at-miami-tropic-sales-gallery/",
-      "rsvp_url": "https://worldredeye.com/2026/12/an-evening-for-the-sacramento-kings-at-miami-tropic-sales-gallery/",
+      "url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/",
+      "rsvp_url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/",
       "image_url": null,
-      "access": "invitation-only",
+      "access": "public",
       "industry": "culinary",
       "categories": [
-        "editorial",
-        "nightlife"
+        "culinary",
+        "culture",
+        "editorial"
       ],
-      "access_tip": "No public RSVP is listed. Follow the official organizer and venue, join their newsletter, then request a host, member, concierge or PR introduction. Never use unofficial ticket links.",
-      "contact_url": "https://worldredeye.com/2026/12/an-evening-for-the-sacramento-kings-at-miami-tropic-sales-gallery/",
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/",
       "contact_email": null,
-      "ask_for": "The host or sponsor named in the World Red Eye article",
-      "score": 73,
-      "confidence": 0.6,
-      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — invitation-only access — luxury / hospitality keywords",
-      "source_id": "world_red_eye",
-      "source_name": "World Red Eye",
-      "source_url": "https://worldredeye.com/feed/",
-      "first_seen_at": "2026-12-23T19:26:33.770666+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "ask_for": "",
+      "score": 71,
+      "confidence": 0.5,
+      "why_it_matters": "From Miami New Times · Food — networking keywords",
+      "source_id": "miami_new_times_food",
+      "source_name": "Miami New Times · Food",
+      "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
+      "first_seen_at": "2026-12-28T23:10:41.756467+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": null,
       "source_trail": [
         {
-          "source_id": "world_red_eye",
-          "source_name": "World Red Eye",
-          "seen_at": "2026-12-23T19:26:33.770666+00:00",
-          "url": "https://worldredeye.com/2026/12/an-evening-for-the-sacramento-kings-at-miami-tropic-sales-gallery/"
+          "source_id": "miami_new_times_food",
+          "source_name": "Miami New Times · Food",
+          "seen_at": "2026-12-28T23:10:41.756467+00:00",
+          "url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/"
         }
       ]
     },
@@ -1313,7 +1314,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 370,
       "source_trail": [
         {
@@ -1355,7 +1356,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-21T21:25:47.124258+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 746,
       "source_trail": [
         {
@@ -1397,7 +1398,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-23T19:26:41.057990+00:00",
-      "last_seen_at": "2026-12-27T18:20:22.787577+00:00",
+      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
       "lead_hours": 364,
       "source_trail": [
         {
