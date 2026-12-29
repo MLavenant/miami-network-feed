@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T23:11:12.255904+00:00",
+  "generated_at": "2026-12-29T20:37:08.318737+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 20,
+  "event_count": 19,
   "industries": [
     "hospitality",
     "sports",
@@ -578,47 +578,6 @@
   ],
   "events": [
     {
-      "id": "f923fa081c80dbde8d3332741b62145df21f5021",
-      "title": "Bay Club Comedy Night",
-      "summary": "Welcome Back to Bay Club Comedy Night! We’ve been bringing the laughs longer than most Miami flings last — and we’re just getting started.\n\nCome laugh, sip, snack, and vibe with us. 21+ Only.   Strictly 21+. Guests must arrive by 8:30 PM to guarantee entry.\nTickets will not be accepted after 8:45 PM — no exceptions.\n\nWe want everyone to enjoy the full comedy experience without interruptions, so please plan ahead and arrive on time. Trust us — you don’t want to miss the opening laughs or lose you",
-      "starts_at": "2026-12-28T20:30:00-05:00",
-      "ends_at": "2026-12-28T22:30:00-05:00",
-      "all_day": false,
-      "venue": "Lucali Miami",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/bay-club-comedy-night-2026-12-28-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/bay-club-comedy-night-2026-12-28-6",
-      "image_url": "https://image.resy.com/3/003/2/89393/6a6ecb2507e8512c6365344d37c884099af4d70c/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury + networking keywords — at Lucali Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-27T18:20:05.746112+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
-      "lead_hours": 31,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-27T18:20:05.746112+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/bay-club-comedy-night-2026-12-28-6"
-        }
-      ]
-    },
-    {
       "id": "a6fe5a66a610f941bae19b66ca1d4afa004a0a99",
       "title": "AVIV Hummus Making Class",
       "summary": "Join us for an intimate Hummus Making Class led by Chef De Cuisine Moritz in AVIV. Learn the art of crafting our signature hummus step by step, paired with curated sips and chef-selected AVIV bites.\n\n\n\nTicket Includes:\n\n**Hummus-making demonstration**\n\n**Choice of one AVIV cocktail or mocktail**\n\n**Tasting of chef-selected bites:**\n\n*- Hummus Tehina: Whipped Herb Tehina, Paprika, Extra Virgin Olive Oil*\n\n*- House Made Saluf Bread*\n\n*- Salatim: Beets with Tehina, Cannellini and Corn, Cabbage with",
@@ -648,7 +607,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-26T17:54:50.831369+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 101,
       "source_trail": [
         {
@@ -690,7 +649,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -731,7 +690,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-26T17:54:50.831382+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 104,
       "source_trail": [
         {
@@ -743,13 +702,13 @@
       ]
     },
     {
-      "id": "b50e7ba11cc3ea9b1d5db314e4f3c022b475eadc",
-      "title": "New Year's Eve Omakase at El Secreto Omakase",
-      "summary": "An exclusive 15-course omakase dining experience at El Secreto Omakase, Faena Miami Beach, with a curated selection of fine beverage pairings and the midnight fireworks display.",
+      "id": "8d1829d24cd8925dce762c527a55398be293e3b5",
+      "title": "Ivory Terrace: New Year's Eve 2026 at Faena Miami Beach",
+      "summary": "Exclusive access to the Ivory Terrace overlooking the Tree of Life celebration, with an elevated culinary buffet featuring caviar and a champagne tower, an open bar throughout the evening and unobstructed views of the midnight fireworks. Limited seating.",
       "starts_at": "2026-12-31T00:00:00+00:00",
       "ends_at": "2027-01-01T00:00:00+00:00",
       "all_day": false,
-      "venue": "El Secreto Omakase at Faena Miami Beach",
+      "venue": "Ivory Terrace at Faena Miami Beach",
       "neighborhood": "Miami Beach",
       "city": "Miami Beach",
       "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
@@ -768,18 +727,102 @@
       "ask_for": "Faena Miami Beach",
       "score": 100,
       "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at El Secreto Omakase at Faena Miami Beach",
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Ivory Terrace at Faena Miami Beach",
       "source_id": "faena",
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "first_seen_at": "2026-12-24T19:21:58.735820+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
-      "lead_hours": 148,
+      "first_seen_at": "2026-12-25T19:10:44.529116+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "lead_hours": 124,
       "source_trail": [
         {
           "source_id": "faena",
           "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-24T19:21:58.735820+00:00",
+          "seen_at": "2026-12-25T19:10:44.529116+00:00",
+          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
+        }
+      ]
+    },
+    {
+      "id": "b85530b14adc63e68200531efe11cc0879b1f8f3",
+      "title": "New Year's Eve Dinner at Los Fuegos by Francis Mallmann",
+      "summary": "An exclusive New Year's Eve prix fixe dining menu at Los Fuegos by Francis Mallmann, Faena Miami Beach, with an open bar throughout the evening and the midnight fireworks display.",
+      "starts_at": "2026-12-31T00:00:00+00:00",
+      "ends_at": "2027-01-01T00:00:00+00:00",
+      "all_day": false,
+      "venue": "Los Fuegos by Francis Mallmann at Faena Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury",
+        "nightlife"
+      ],
+      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
+      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "contact_email": null,
+      "ask_for": "Faena Miami Beach",
+      "score": 100,
+      "confidence": 0.98,
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Los Fuegos by Francis Mallmann at Faena Miami Beach",
+      "source_id": "faena",
+      "source_name": "Faena Miami Beach",
+      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "first_seen_at": "2026-12-25T19:10:44.529734+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "lead_hours": 124,
+      "source_trail": [
+        {
+          "source_id": "faena",
+          "source_name": "Faena Miami Beach",
+          "seen_at": "2026-12-25T19:10:44.529734+00:00",
+          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
+        }
+      ]
+    },
+    {
+      "id": "f92ff915120bc24a5f394038f08e5eb8f71bdf5b",
+      "title": "New Year's Eve Dinner at Pao by Paul Qui",
+      "summary": "An exclusive New Year's Eve prix fixe dining menu at Pao by Paul Qui, Faena Miami Beach, with an open bar throughout the evening and the midnight fireworks display.",
+      "starts_at": "2026-12-31T00:00:00+00:00",
+      "ends_at": "2027-01-01T00:00:00+00:00",
+      "all_day": false,
+      "venue": "Pao by Paul Qui at Faena Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury",
+        "nightlife"
+      ],
+      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
+      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "contact_email": null,
+      "ask_for": "Faena Miami Beach",
+      "score": 100,
+      "confidence": 0.98,
+      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Pao by Paul Qui at Faena Miami Beach",
+      "source_id": "faena",
+      "source_name": "Faena Miami Beach",
+      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
+      "first_seen_at": "2026-12-29T20:36:35.610891+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "lead_hours": 27,
+      "source_trail": [
+        {
+          "source_id": "faena",
+          "source_name": "Faena Miami Beach",
+          "seen_at": "2026-12-29T20:36:35.610891+00:00",
           "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
         }
       ]
@@ -814,7 +857,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-27T18:20:05.746193+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 98,
       "source_trail": [
         {
@@ -855,7 +898,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-28T23:10:42.740704+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 70,
       "source_trail": [
         {
@@ -896,7 +939,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-28T23:10:42.740576+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 70,
       "source_trail": [
         {
@@ -908,86 +951,43 @@
       ]
     },
     {
-      "id": "8d1829d24cd8925dce762c527a55398be293e3b5",
-      "title": "Ivory Terrace: New Year's Eve 2026 at Faena Miami Beach",
-      "summary": "Exclusive access to the Ivory Terrace overlooking the Tree of Life celebration, with an elevated culinary buffet featuring caviar and a champagne tower, an open bar throughout the evening and unobstructed views of the midnight fireworks. Limited seating.",
-      "starts_at": "2026-12-31T00:00:00+00:00",
-      "ends_at": "2027-01-01T00:00:00+00:00",
+      "id": "c506957aa3b4fe298fb670b4a19f32c39b7436be",
+      "title": "New Years Eve! 5pm Seating",
+      "summary": "Close out the year the Gold Standard way. Chef Ronnie and the team are serving two premium omakase experiences on New Year's Eve at 2201 Collins Avenue, Miami Beach. It's refined, luxurious and not your average omakase: pristine fish, hand-pressed nigiri and a few extravagant touches, allClose out the year the Gold Standard way. Chef Ronnie and the team are serving two premium omakase experiences on New Year's Eve at 2201 Collins Avenue, Miami Beach. It's refined, luxurious and not your average ",
+      "starts_at": "2026-12-31T17:00:00-05:00",
+      "ends_at": "2026-12-31T19:00:00-05:00",
       "all_day": false,
-      "venue": "Ivory Terrace at Faena Miami Beach",
+      "venue": "Gold Standard Sushi",
       "neighborhood": "Miami Beach",
       "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
-      "access": "public",
-      "industry": "hospitality",
+      "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/81199/b83cd9fa3ea9c339317d977f23a4730e2f4aff8f/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
       "categories": [
-        "hospitality",
-        "luxury",
-        "nightlife"
+        "culinary",
+        "hospitality"
       ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
       "contact_email": null,
-      "ask_for": "Faena Miami Beach",
-      "score": 97,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Ivory Terrace at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "first_seen_at": "2026-12-25T19:10:44.529116+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
-      "lead_hours": 124,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Gold Standard Sushi",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-29T20:36:41.268782+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "lead_hours": 49,
       "source_trail": [
         {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-25T19:10:44.529116+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
-        }
-      ]
-    },
-    {
-      "id": "b85530b14adc63e68200531efe11cc0879b1f8f3",
-      "title": "New Year's Eve Dinner at Los Fuegos by Francis Mallmann",
-      "summary": "An exclusive New Year's Eve prix fixe dining menu at Los Fuegos by Francis Mallmann, Faena Miami Beach, with an open bar throughout the evening and the midnight fireworks display.",
-      "starts_at": "2026-12-31T00:00:00+00:00",
-      "ends_at": "2027-01-01T00:00:00+00:00",
-      "all_day": false,
-      "venue": "Los Fuegos by Francis Mallmann at Faena Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury",
-        "nightlife"
-      ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
-      "contact_email": null,
-      "ask_for": "Faena Miami Beach",
-      "score": 97,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Los Fuegos by Francis Mallmann at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "first_seen_at": "2026-12-25T19:10:44.529734+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
-      "lead_hours": 124,
-      "source_trail": [
-        {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-25T19:10:44.529734+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-29T20:36:41.268782+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-22T19:47:42.254512+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 700,
       "source_trail": [
         {
@@ -1064,7 +1064,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1106,7 +1106,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1147,7 +1147,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1155,90 +1155,6 @@
           "source_name": "The Standard Spa Miami Beach",
           "seen_at": "2026-12-10T03:54:37.308656+00:00",
           "url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026"
-        }
-      ]
-    },
-    {
-      "id": "3503fe915f3fafab9eeedf574c47602bd9d960c7",
-      "title": "Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
-      "summary": "Favorite Event Coca-Cola presents Tournament of Champions LIVE hosted by Guy Fieri February 26, 2027 7:30 PM",
-      "starts_at": "2027-02-26T00:00:00+00:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://sobewff.org/events/toc/",
-      "rsvp_url": "https://sobewff.org/events/toc/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "luxury",
-        "networking"
-      ],
-      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
-      "contact_url": "https://sobewff.org/events/",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 73,
-      "confidence": 0.8,
-      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
-      "source_id": "sobewff",
-      "source_name": "SOBEWFF",
-      "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-12-24T19:22:01.470172+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
-      "lead_hours": 1516,
-      "source_trail": [
-        {
-          "source_id": "sobewff",
-          "source_name": "SOBEWFF",
-          "seen_at": "2026-12-24T19:22:01.470172+00:00",
-          "url": "https://sobewff.org/events/toc/"
-        }
-      ]
-    },
-    {
-      "id": "caa9d54bcce03ac71ffd1b1abeb81e20004e0178",
-      "title": "Eats & Beats hosted by Mr. Eats 305 February 27, 2027 4:00 PM",
-      "summary": "Favorite Event Eats & Beats hosted by Mr. Eats 305 February 27, 2027 4:00 PM",
-      "starts_at": "2027-02-27T00:00:00+00:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://sobewff.org/events/zeyzey/",
-      "rsvp_url": "https://sobewff.org/events/zeyzey/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "luxury",
-        "networking"
-      ],
-      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
-      "contact_url": "https://sobewff.org/events/",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 73,
-      "confidence": 0.8,
-      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
-      "source_id": "sobewff",
-      "source_name": "SOBEWFF",
-      "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-12-28T23:10:40.956883+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
-      "lead_hours": 1440,
-      "source_trail": [
-        {
-          "source_id": "sobewff",
-          "source_name": "SOBEWFF",
-          "seen_at": "2026-12-28T23:10:40.956883+00:00",
-          "url": "https://sobewff.org/events/zeyzey/"
         }
       ]
     },
@@ -1273,7 +1189,7 @@
       "source_name": "Miami New Times · Food",
       "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
       "first_seen_at": "2026-12-28T23:10:41.756467+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1281,6 +1197,47 @@
           "source_name": "Miami New Times · Food",
           "seen_at": "2026-12-28T23:10:41.756467+00:00",
           "url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/"
+        }
+      ]
+    },
+    {
+      "id": "6d6da300ea08875dba73549a0180ecf7ea90fc2a",
+      "title": "WRE News: Sip&Guzzle x The Joyce Presented by Dorsia in Miami Beach January 7-9",
+      "summary": "Miami, FL - December 29, 2026 - North America’s No. 1 bar is heading to Miami Beach — From January 7–9, The Joyce Restaurant will host New York City’s acclaimed Sip&Guzzle for an exclusive three-night takeover, presented by Dorsia. Ranked No. 1 on North America’s 50 Best Bars and No. 14 on The World’s 50 Best Bars, Sip&Guzzle will bring its celebrated cocktail program to Miami alongside a collaborative culinary menu ",
+      "starts_at": null,
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami Beach",
+      "city": "Miami",
+      "url": "https://worldredeye.com/2026/12/wre-news-sipguzzle-x-the-joyce-presented-by-dorsia-in-miami-beach-january-7-9/",
+      "rsvp_url": "https://worldredeye.com/2026/12/wre-news-sipguzzle-x-the-joyce-presented-by-dorsia-in-miami-beach-january-7-9/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "editorial",
+        "nightlife"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://worldredeye.com/2026/12/wre-news-sipguzzle-x-the-joyce-presented-by-dorsia-in-miami-beach-january-7-9/",
+      "contact_email": null,
+      "ask_for": "The host or sponsor named in the World Red Eye article",
+      "score": 70,
+      "confidence": 0.6,
+      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — luxury / hospitality keywords",
+      "source_id": "world_red_eye",
+      "source_name": "World Red Eye",
+      "source_url": "https://worldredeye.com/feed/",
+      "first_seen_at": "2026-12-29T20:36:33.327594+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "lead_hours": null,
+      "source_trail": [
+        {
+          "source_id": "world_red_eye",
+          "source_name": "World Red Eye",
+          "seen_at": "2026-12-29T20:36:33.327594+00:00",
+          "url": "https://worldredeye.com/2026/12/wre-news-sipguzzle-x-the-joyce-presented-by-dorsia-in-miami-beach-january-7-9/"
         }
       ]
     },
@@ -1314,7 +1271,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 370,
       "source_trail": [
         {
@@ -1356,7 +1313,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-21T21:25:47.124258+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 746,
       "source_trail": [
         {
@@ -1398,7 +1355,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-23T19:26:41.057990+00:00",
-      "last_seen_at": "2026-12-28T23:10:58.342432+00:00",
+      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
       "lead_hours": 364,
       "source_trail": [
         {
