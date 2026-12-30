@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T20:37:08.318737+00:00",
+  "generated_at": "2026-12-30T20:01:47.238669+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 19,
+  "event_count": 20,
   "industries": [
     "hospitality",
     "sports",
@@ -607,7 +607,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-26T17:54:50.831369+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 101,
       "source_trail": [
         {
@@ -649,7 +649,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 986,
       "source_trail": [
         {
@@ -690,7 +690,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-26T17:54:50.831382+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 104,
       "source_trail": [
         {
@@ -732,7 +732,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-25T19:10:44.529116+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 124,
       "source_trail": [
         {
@@ -774,7 +774,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-25T19:10:44.529734+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 124,
       "source_trail": [
         {
@@ -816,7 +816,7 @@
       "source_name": "Faena Miami Beach",
       "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
       "first_seen_at": "2026-12-29T20:36:35.610891+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 27,
       "source_trail": [
         {
@@ -857,7 +857,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-27T18:20:05.746193+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 98,
       "source_trail": [
         {
@@ -865,6 +865,47 @@
           "source_name": "Resy Experiences · Miami",
           "seen_at": "2026-12-27T18:20:05.746193+00:00",
           "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-prix-fixe-dinner-2026-12-31-6"
+        }
+      ]
+    },
+    {
+      "id": "5b99dd6b8d9cfd026121ad09aaed138abfa15f17",
+      "title": "Midnight Pearls New Year's Eve",
+      "summary": "Seating is available starting at 5pm, we require a minimum spend deposit of $150 per person for the table which will be used towards your food and beverage. Please note your table is reserved for 2 hours and you may order a la carte.  Tax and service charge is not included in the minimum spend.   The minimum spend deposit must be used on the evening of your dinner, any balance is non-refundable. Please know we will hold your reservation for 10 minutes. After 10 minutes, the reservation will be r",
+      "starts_at": "2026-12-31T17:00:00-05:00",
+      "ends_at": "2026-12-31T19:00:00-05:00",
+      "all_day": false,
+      "venue": "Sexy Fish - Miami",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/midnight-pearls-new-year-s-eve-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/midnight-pearls-new-year-s-eve-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/69602/78bd24639252a2286ea3f681cbd988962da79429/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Sexy Fish - Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-30T20:01:19.555858+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "lead_hours": 25,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-30T20:01:19.555858+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/midnight-pearls-new-year-s-eve-2026-12-31-6"
         }
       ]
     },
@@ -898,7 +939,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-28T23:10:42.740704+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 70,
       "source_trail": [
         {
@@ -910,59 +951,18 @@
       ]
     },
     {
-      "id": "15c7c1068a33e97920e5206f0344c5c516535a8e",
-      "title": "New Years Eve",
-      "summary": "Welcome 2027 with an unforgettable evening at Americana Kitchen. Enjoy live music and a festive atmosphere while exploring a selection of exclusive New Year's Eve culinary specials alongside our regular dinner menu.\n\nHighlights include:\n\nFoie Gras\n\nLobster Raviolis Brown Butter\n\nPoached Lobster Tail\n\nGrilled Lamb Rack\n\nTruffled Carbonara\n\nCaviar Service\n\n& Holiday Cocktail Specials\n\nTo view the full menu, please [click here.](https://www.americanakitchen.com/menus)",
-      "starts_at": "2026-12-31T17:00:00-05:00",
-      "ends_at": "2026-12-31T23:00:00-05:00",
-      "all_day": false,
-      "venue": "Americana Kitchen at Loews Coral Gables Hotel",
-      "neighborhood": "Coral Gables",
-      "city": "Coral Gables",
-      "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
-      "image_url": "https://image.resy.com/3/003/2/65279/6faba47937df9f58dafcb631f55855899aba410a/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Americana Kitchen at Loews Coral Gables Hotel",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-28T23:10:42.740576+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
-      "lead_hours": 70,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-28T23:10:42.740576+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6"
-        }
-      ]
-    },
-    {
-      "id": "c506957aa3b4fe298fb670b4a19f32c39b7436be",
-      "title": "New Years Eve! 5pm Seating",
-      "summary": "Close out the year the Gold Standard way. Chef Ronnie and the team are serving two premium omakase experiences on New Year's Eve at 2201 Collins Avenue, Miami Beach. It's refined, luxurious and not your average omakase: pristine fish, hand-pressed nigiri and a few extravagant touches, allClose out the year the Gold Standard way. Chef Ronnie and the team are serving two premium omakase experiences on New Year's Eve at 2201 Collins Avenue, Miami Beach. It's refined, luxurious and not your average ",
+      "id": "d1aa2d7755b3e405db8fe89be47b7c8db01e9d45",
+      "title": "New Year's Eve at Bellini",
+      "summary": "**New Year’s Eve at Bellini at Mr. C Miami Coconut Grove**\n\nAll dinners include a welcome glass of Prosecco.\n\nFirst / Second seating, per guest\n\nPrix-fixe dinner $340 / $380\nWith Laurent-Perrier $425 / $495\nWith Dom Pérignon $675 / $735\n*Champagne packages include one bottle to share for two guests.*\n\n**Amuse-bouche**\n\n**King Crab** with lemon zest\n\n**Appetizers**\n\n**Tuna Carpaccio** with crostino, crème fraîche, cucumber, chives and caviar. **Stracciatella di Puglia** with pistachios, basil cav",
       "starts_at": "2026-12-31T17:00:00-05:00",
       "ends_at": "2026-12-31T19:00:00-05:00",
       "all_day": false,
-      "venue": "Gold Standard Sushi",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
-      "image_url": "https://image.resy.com/3/003/2/81199/b83cd9fa3ea9c339317d977f23a4730e2f4aff8f/jpg/640x360",
+      "venue": "Bellini Miami",
+      "neighborhood": "Coconut Grove",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-at-bellini-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-at-bellini-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/44969/2c5af58622e5da690a1008036743adf409b2ba3d/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
       "categories": [
@@ -975,19 +975,19 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Gold Standard Sushi",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Bellini Miami",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-29T20:36:41.268782+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
-      "lead_hours": 49,
+      "first_seen_at": "2026-12-30T20:01:19.555897+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "lead_hours": 25,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-29T20:36:41.268782+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6"
+          "seen_at": "2026-12-30T20:01:19.555897+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-at-bellini-2026-12-31-6"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-22T19:47:42.254512+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 700,
       "source_trail": [
         {
@@ -1064,7 +1064,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1072,6 +1072,47 @@
           "source_name": "Eater Miami",
           "seen_at": "2026-10-30T18:23:37.970494+00:00",
           "url": "https://miami.eater.com/maps/best-miami-cocktail-bars-guide-map"
+        }
+      ]
+    },
+    {
+      "id": "93da4542b4af58d181c17dfd7d270b45132962f6",
+      "title": "New Year's Eve Dinner at Lido Bayside",
+      "summary": "Celebrate New Year's Eve 2026 with waterfront dining at Lido Bayside at The Standard Spa, Miami Beach. Explore two dinner seatings and reserve on RESY.",
+      "starts_at": "2026-12-31T12:00:00-05:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "The Standard Spa Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026",
+      "image_url": null,
+      "access": "public",
+      "industry": "hospitality",
+      "categories": [
+        "hospitality",
+        "luxury"
+      ],
+      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
+      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+      "contact_email": "MiamiEvents@StandardMiami.com",
+      "ask_for": "The Standard Miami Events Team or Spa Concierge",
+      "score": 88,
+      "confidence": 0.9,
+      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
+      "source_id": "the_standard_miami",
+      "source_name": "The Standard Spa Miami Beach",
+      "source_url": "https://www.standardhotels.com/happenings",
+      "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "lead_hours": 517,
+      "source_trail": [
+        {
+          "source_id": "the_standard_miami",
+          "source_name": "The Standard Spa Miami Beach",
+          "seen_at": "2026-12-10T03:54:37.308656+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026"
         }
       ]
     },
@@ -1106,7 +1147,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1118,17 +1159,101 @@
       ]
     },
     {
-      "id": "93da4542b4af58d181c17dfd7d270b45132962f6",
-      "title": "New Year's Eve Dinner at Lido Bayside",
-      "summary": "Celebrate New Year's Eve 2026 with waterfront dining at Lido Bayside at The Standard Spa, Miami Beach. Explore two dinner seatings and reserve on RESY.",
+      "id": "144c843948f2e9fd5e5306f37175afb8383b8e2d",
+      "title": "Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
+      "summary": "Favorite Event Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
+      "starts_at": "2027-02-25T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/seia/",
+      "rsvp_url": "https://sobewff.org/events/seia/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "luxury",
+        "networking"
+      ],
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 82,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-30T20:01:18.325264+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "lead_hours": 1347,
+      "source_trail": [
+        {
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-30T20:01:18.325264+00:00",
+          "url": "https://sobewff.org/events/seia/"
+        }
+      ]
+    },
+    {
+      "id": "3a3a3a22f4607d5499f94fc954bcc7daffcb13a4",
+      "title": "Dinner hosted by David Shim of COTE part of The New York Times Dinner Series February 26, 2027 7:00 PM",
+      "summary": "Favorite Event Dinner hosted by David Shim of COTE part of The New York Times Dinner Series February 26, 2027 7:00 PM",
+      "starts_at": "2027-02-26T00:00:00+00:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://sobewff.org/events/cote/",
+      "rsvp_url": "https://sobewff.org/events/cote/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "luxury",
+        "networking"
+      ],
+      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
+      "contact_url": "https://sobewff.org/events/",
+      "contact_email": null,
+      "ask_for": "",
+      "score": 82,
+      "confidence": 0.8,
+      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
+      "source_id": "sobewff",
+      "source_name": "SOBEWFF",
+      "source_url": "https://corporate.sobewff.org/",
+      "first_seen_at": "2026-12-30T20:01:18.325049+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "lead_hours": 1371,
+      "source_trail": [
+        {
+          "source_id": "sobewff",
+          "source_name": "SOBEWFF",
+          "seen_at": "2026-12-30T20:01:18.325049+00:00",
+          "url": "https://sobewff.org/events/cote/"
+        }
+      ]
+    },
+    {
+      "id": "d7df2da3c38f04c0d0c10872aabcef7d93adf149",
+      "title": "Eve's | A New Year's Eve Affair",
+      "summary": "There's a new hostess in town.She's brought a jazz trio, invited a few interesting people, and made certain the champagne is cold. The kitchen has a few indulgences of its own.At midnight, we make a scene.On the final night of our 20th year, a little old-world glamour returns to Belle Isle.The",
       "starts_at": "2026-12-31T12:00:00-05:00",
       "ends_at": null,
       "all_day": false,
       "venue": "The Standard Spa Miami Beach",
       "neighborhood": "Miami Beach",
       "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026",
+      "url": "https://www.standardhotels.com/miami/happenings/eves-at-belle",
+      "rsvp_url": "https://www.standardhotels.com/miami/happenings/eves-at-belle",
       "image_url": null,
       "access": "public",
       "industry": "hospitality",
@@ -1140,63 +1265,21 @@
       "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
       "contact_email": "MiamiEvents@StandardMiami.com",
       "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 82,
-      "confidence": 0.9,
-      "why_it_matters": "From The Standard Spa Miami Beach — luxury / hospitality keywords — at The Standard Spa Miami Beach",
+      "score": 73,
+      "confidence": 0.8,
+      "why_it_matters": "From The Standard Spa Miami Beach — at The Standard Spa Miami Beach",
       "source_id": "the_standard_miami",
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
-      "lead_hours": 517,
+      "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "lead_hours": 370,
       "source_trail": [
         {
           "source_id": "the_standard_miami",
           "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-12-10T03:54:37.308656+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/new-years-eve-dinner-miami-beach-2026"
-        }
-      ]
-    },
-    {
-      "id": "9a03966e60abc125a9d43c82c9343d611687c9e1",
-      "title": "New Miami tapas bar wants to make dining out affordable again",
-      "summary": "The owner of South Miami's popular CalaMillor is opening an affordable Barcelona-inspired tapas restaurant in North Miami.",
-      "starts_at": null,
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/",
-      "rsvp_url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "culture",
-        "editorial"
-      ],
-      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
-      "contact_url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 71,
-      "confidence": 0.5,
-      "why_it_matters": "From Miami New Times · Food — networking keywords",
-      "source_id": "miami_new_times_food",
-      "source_name": "Miami New Times · Food",
-      "source_url": "https://www.miaminewtimes.com/miami/Rss.xml",
-      "first_seen_at": "2026-12-28T23:10:41.756467+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
-      "lead_hours": null,
-      "source_trail": [
-        {
-          "source_id": "miami_new_times_food",
-          "source_name": "Miami New Times · Food",
-          "seen_at": "2026-12-28T23:10:41.756467+00:00",
-          "url": "https://www.miaminewtimes.com/food-drink/new-miami-tapas-bar-wants-to-make-dining-out-affordable-again-40606843/"
+          "seen_at": "2026-12-16T06:19:07.280097+00:00",
+          "url": "https://www.standardhotels.com/miami/happenings/eves-at-belle"
         }
       ]
     },
@@ -1230,7 +1313,7 @@
       "source_name": "World Red Eye",
       "source_url": "https://worldredeye.com/feed/",
       "first_seen_at": "2026-12-29T20:36:33.327594+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1238,47 +1321,6 @@
           "source_name": "World Red Eye",
           "seen_at": "2026-12-29T20:36:33.327594+00:00",
           "url": "https://worldredeye.com/2026/12/wre-news-sipguzzle-x-the-joyce-presented-by-dorsia-in-miami-beach-january-7-9/"
-        }
-      ]
-    },
-    {
-      "id": "d7df2da3c38f04c0d0c10872aabcef7d93adf149",
-      "title": "Eve's | A New Year's Eve Affair",
-      "summary": "There's a new hostess in town.She's brought a jazz trio, invited a few interesting people, and made certain the champagne is cold. The kitchen has a few indulgences of its own.At midnight, we make a scene.On the final night of our 20th year, a little old-world glamour returns to Belle Isle.The",
-      "starts_at": "2026-12-31T12:00:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "The Standard Spa Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.standardhotels.com/miami/happenings/eves-at-belle",
-      "rsvp_url": "https://www.standardhotels.com/miami/happenings/eves-at-belle",
-      "image_url": null,
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury"
-      ],
-      "access_tip": "Book directly from the official happening. For private-event access, contact the hotel's official events team.",
-      "contact_url": "https://www.standardhotels.com/miami/properties/miami-beach",
-      "contact_email": "MiamiEvents@StandardMiami.com",
-      "ask_for": "The Standard Miami Events Team or Spa Concierge",
-      "score": 67,
-      "confidence": 0.8,
-      "why_it_matters": "From The Standard Spa Miami Beach — at The Standard Spa Miami Beach",
-      "source_id": "the_standard_miami",
-      "source_name": "The Standard Spa Miami Beach",
-      "source_url": "https://www.standardhotels.com/happenings",
-      "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
-      "lead_hours": 370,
-      "source_trail": [
-        {
-          "source_id": "the_standard_miami",
-          "source_name": "The Standard Spa Miami Beach",
-          "seen_at": "2026-12-16T06:19:07.280097+00:00",
-          "url": "https://www.standardhotels.com/miami/happenings/eves-at-belle"
         }
       ]
     },
@@ -1313,7 +1355,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-21T21:25:47.124258+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 746,
       "source_trail": [
         {
@@ -1355,7 +1397,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-23T19:26:41.057990+00:00",
-      "last_seen_at": "2026-12-29T20:36:56.845245+00:00",
+      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
       "lead_hours": 364,
       "source_trail": [
         {
