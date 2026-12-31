@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T20:01:47.238669+00:00",
+  "generated_at": "2026-12-31T20:23:34.037908+00:00",
   "timezone": "America/New_York",
   "version": 1,
-  "event_count": 20,
+  "event_count": 18,
   "industries": [
     "hospitality",
     "sports",
@@ -84,6 +84,28 @@
   ],
   "people": [
     {
+      "id": "5b5df60760c3680e",
+      "name": "Seth Browarnik",
+      "role": "Founder",
+      "organization": "World Red Eye",
+      "industry": "hospitality",
+      "priority": 100,
+      "mentions": 33,
+      "event_count": 2,
+      "why_connect": "Founder at World Red Eye; explicitly named in public coverage of 2 curated Miami event(s).",
+      "how_to_connect": "Use World Red Eye's official contact/editorial route or a WRE-hosted event; reference the specific coverage where he was host.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
+      ],
+      "event_titles": [
+        "Pizza Studio Tamaki Preview in North Beach",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "37c9c21dcd211dd6",
       "name": "Ben Pundole",
       "role": "Chief Brand Officer",
@@ -124,26 +146,6 @@
       "event_titles": [
         "Delano Miami Beach Ribbon Cutting",
         "Delano Residences Miami Launch"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "5b5df60760c3680e",
-      "name": "Seth Browarnik",
-      "role": "Founder",
-      "organization": "World Red Eye",
-      "industry": "hospitality",
-      "priority": 95,
-      "mentions": 29,
-      "event_count": 1,
-      "why_connect": "Founder at World Red Eye; explicitly named in public coverage of 1 curated Miami event(s).",
-      "how_to_connect": "Use World Red Eye's official contact/editorial route or a WRE-hosted event; reference the specific coverage where he was host.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
@@ -316,6 +318,116 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "1b324fd35bdb1450",
+      "name": "Andre Sakhai",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 72,
+      "mentions": 6,
+      "event_count": 2,
+      "why_connect": "Published in 6 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
+      ],
+      "event_titles": [
+        "Pizza Studio Tamaki Preview in North Beach",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "b03c0c38616c0170",
+      "name": "Jason Gallus",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 71,
+      "mentions": 5,
+      "event_count": 2,
+      "why_connect": "Published in 5 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
+      ],
+      "event_titles": [
+        "Pizza Studio Tamaki Preview in North Beach",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "2c3647966e7ada9f",
+      "name": "Eric Marx",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 70,
+      "mentions": 4,
+      "event_count": 2,
+      "why_connect": "Published in 4 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
+      ],
+      "event_titles": [
+        "Pizza Studio Tamaki Preview in North Beach",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "26aa687e41896b98",
+      "name": "Lauren Gnazzo",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 70,
+      "mentions": 4,
+      "event_count": 2,
+      "why_connect": "Published in 4 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
+      ],
+      "event_titles": [
+        "Pizza Studio Tamaki Preview in North Beach",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
+      "id": "8fed6364758420ab",
+      "name": "Marita Stavrou",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 70,
+      "mentions": 4,
+      "event_count": 2,
+      "why_connect": "Published in 4 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
+      ],
+      "event_titles": [
+        "Pizza Studio Tamaki Preview in North Beach",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "9d78a6c3ea84dd8f",
       "name": "Rodney Barreto",
       "role": "Recurring name in curated event coverage",
@@ -396,6 +508,28 @@
       "basis": "Public caption or professional role text; no face recognition or private contact data."
     },
     {
+      "id": "8b2cf2d1d0ffef54",
+      "name": "Bill Spector",
+      "role": "Recurring name in curated event coverage",
+      "organization": "Miami luxury and industry network",
+      "industry": "hospitality",
+      "priority": 68,
+      "mentions": 2,
+      "event_count": 2,
+      "why_connect": "Published in 2 World Red Eye caption(s) across 2 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
+      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
+      "source_name": "World Red Eye",
+      "source_urls": [
+        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/",
+        "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
+      ],
+      "event_titles": [
+        "Pizza Studio Tamaki Preview in North Beach",
+        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
+      ],
+      "basis": "Public caption or professional role text; no face recognition or private contact data."
+    },
+    {
       "id": "bbb1369e336dfd3f",
       "name": "Alejandra Castillo",
       "role": "Recurring name in curated event coverage",
@@ -454,392 +588,22 @@
         "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
       ],
       "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "ac8585c20fee65bb",
-      "name": "Verónica Gorson",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 67,
-      "mentions": 10,
-      "event_count": 1,
-      "why_connect": "Published in 10 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/04/delano-residences-miami-launch/"
-      ],
-      "event_titles": [
-        "Delano Residences Miami Launch"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "4442c07fbb3b2533",
-      "name": "Robert Rivani",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 66,
-      "mentions": 9,
-      "event_count": 1,
-      "why_connect": "Published in 9 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "4ef0d988fe48ffde",
-      "name": "Daniel De La Vega",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 65,
-      "mentions": 8,
-      "event_count": 1,
-      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "0ca2ef09782ada2a",
-      "name": "Valerio Morabito",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 65,
-      "mentions": 8,
-      "event_count": 1,
-      "why_connect": "Published in 8 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "d5d7ca2907f2d702",
-      "name": "Donahue Peebles III",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 64,
-      "mentions": 7,
-      "event_count": 1,
-      "why_connect": "Published in 7 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
-    },
-    {
-      "id": "42dd1bc65e3f9c5c",
-      "name": "Nathan Lieberman",
-      "role": "Recurring name in curated event coverage",
-      "organization": "Miami luxury and industry network",
-      "industry": "hospitality",
-      "priority": 64,
-      "mentions": 7,
-      "event_count": 1,
-      "why_connect": "Published in 7 World Red Eye caption(s) across 1 curated event(s); a possible warm-network connector, not a guaranteed decision-maker.",
-      "how_to_connect": "Use the named event host, sponsor, or venue as the introduction path. Reference the sourced event; no private contact data is used.",
-      "source_name": "World Red Eye",
-      "source_urls": [
-        "https://worldredeye.com/2026/05/world-red-eye-preview-dinner-hosted-by-seth-browarnik-at-gigi-rigolatto-celebrating-delano/"
-      ],
-      "event_titles": [
-        "World Red Eye Preview Dinner Hosted by Seth Browarnik at Gigi Rigolatto Celebrating Delano"
-      ],
-      "basis": "Public caption or professional role text; no face recognition or private contact data."
     }
   ],
   "events": [
     {
-      "id": "a6fe5a66a610f941bae19b66ca1d4afa004a0a99",
-      "title": "AVIV Hummus Making Class",
-      "summary": "Join us for an intimate Hummus Making Class led by Chef De Cuisine Moritz in AVIV. Learn the art of crafting our signature hummus step by step, paired with curated sips and chef-selected AVIV bites.\n\n\n\nTicket Includes:\n\n**Hummus-making demonstration**\n\n**Choice of one AVIV cocktail or mocktail**\n\n**Tasting of chef-selected bites:**\n\n*- Hummus Tehina: Whipped Herb Tehina, Paprika, Extra Virgin Olive Oil*\n\n*- House Made Saluf Bread*\n\n*- Salatim: Beets with Tehina, Cannellini and Corn, Cabbage with",
-      "starts_at": "2026-12-30T18:00:00-05:00",
-      "ends_at": "2026-12-30T19:00:00-05:00",
-      "all_day": false,
-      "venue": "AVIV",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/aviv-hummus-making-class-2026-12-30-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/aviv-hummus-making-class-2026-12-30-6",
-      "image_url": "https://image.resy.com/3/003/2/87357/87e911dadd7d37e365a9bd09b232355e7d2b7582/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at AVIV",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-26T17:54:50.831369+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 101,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-26T17:54:50.831369+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/aviv-hummus-making-class-2026-12-30-6"
-        }
-      ]
-    },
-    {
-      "id": "3a675850a877bb14f80f5087a2e67d6cafdeb131",
-      "title": "Backgammon Society — Rare Collects x Yellowpop Collab",
-      "summary": "Official Backgammon Society Miami tournament at Rare Collects x Yellowpop Collab.",
-      "starts_at": "2026-12-30T19:00:00-05:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "Rare Collects x Yellowpop Collab",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://www.thebackgammonsociety.com/tournaments/miami/rare-collects-x-yellowpop-collab",
-      "rsvp_url": "https://www.thebackgammonsociety.com/tournaments/miami/rare-collects-x-yellowpop-collab",
-      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/55adf33f-a4eb-4bab-a728-2a23b56731cd/d976fd0008c20ff53ef5a193e2c5b8d0e7b3806fbefea1cac0619566713a77f1.jpg",
-      "access": "registration",
-      "industry": "sports",
-      "categories": [
-        "hospitality",
-        "networking",
-        "sports"
-      ],
-      "access_tip": "Register on the official Backgammon Society tournament page. For members-club venues, ask the tournament host and the venue membership or concierge team.",
-      "contact_url": "https://www.thebackgammonsociety.com/",
-      "contact_email": null,
-      "ask_for": "The Backgammon Society",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "From The Backgammon Society — luxury / hospitality keywords — at Rare Collects x Yellowpop Collab",
-      "source_id": "backgammon_society",
-      "source_name": "The Backgammon Society",
-      "source_url": "https://www.thebackgammonsociety.com/",
-      "first_seen_at": "2026-11-19T21:09:27.814067+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 986,
-      "source_trail": [
-        {
-          "source_id": "backgammon_society",
-          "source_name": "The Backgammon Society",
-          "seen_at": "2026-11-19T21:09:27.814067+00:00",
-          "url": "https://www.thebackgammonsociety.com/tournaments/miami/rare-collects-x-yellowpop-collab"
-        }
-      ]
-    },
-    {
-      "id": "b2f4f8476f0663410203108bd985ea175c0fcf11",
-      "title": "Pasta Omakase",
-      "summary": "Pasta Omakase continues! A collection of specialty crudos and pastas. Brought to you by chefs Mike Pirolo & Trevor Zwaan.\n\nBar seating only. Begins promptly at 6:30 PM. We are unfortunately not able to modify this menu.",
-      "starts_at": "2026-12-30T21:00:00-05:00",
-      "ends_at": "2026-12-30T22:30:00-05:00",
-      "all_day": false,
-      "venue": "Macchialina Taverna Rustica",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-30-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-30-6",
-      "image_url": "https://image.resy.com/3/003/2/8803/91bd5e3f2a032ba4699878d704328000b38e03c9/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Macchialina Taverna Rustica",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-26T17:54:50.831382+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 104,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-26T17:54:50.831382+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/pasta-omakase-2026-12-30-6"
-        }
-      ]
-    },
-    {
-      "id": "8d1829d24cd8925dce762c527a55398be293e3b5",
-      "title": "Ivory Terrace: New Year's Eve 2026 at Faena Miami Beach",
-      "summary": "Exclusive access to the Ivory Terrace overlooking the Tree of Life celebration, with an elevated culinary buffet featuring caviar and a champagne tower, an open bar throughout the evening and unobstructed views of the midnight fireworks. Limited seating.",
-      "starts_at": "2026-12-31T00:00:00+00:00",
-      "ends_at": "2027-01-01T00:00:00+00:00",
-      "all_day": false,
-      "venue": "Ivory Terrace at Faena Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury",
-        "nightlife"
-      ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
-      "contact_email": null,
-      "ask_for": "Faena Miami Beach",
-      "score": 100,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Ivory Terrace at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "first_seen_at": "2026-12-25T19:10:44.529116+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 124,
-      "source_trail": [
-        {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-25T19:10:44.529116+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
-        }
-      ]
-    },
-    {
-      "id": "b85530b14adc63e68200531efe11cc0879b1f8f3",
-      "title": "New Year's Eve Dinner at Los Fuegos by Francis Mallmann",
-      "summary": "An exclusive New Year's Eve prix fixe dining menu at Los Fuegos by Francis Mallmann, Faena Miami Beach, with an open bar throughout the evening and the midnight fireworks display.",
-      "starts_at": "2026-12-31T00:00:00+00:00",
-      "ends_at": "2027-01-01T00:00:00+00:00",
-      "all_day": false,
-      "venue": "Los Fuegos by Francis Mallmann at Faena Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury",
-        "nightlife"
-      ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
-      "contact_email": null,
-      "ask_for": "Faena Miami Beach",
-      "score": 100,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Los Fuegos by Francis Mallmann at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "first_seen_at": "2026-12-25T19:10:44.529734+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 124,
-      "source_trail": [
-        {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-25T19:10:44.529734+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
-        }
-      ]
-    },
-    {
-      "id": "f92ff915120bc24a5f394038f08e5eb8f71bdf5b",
-      "title": "New Year's Eve Dinner at Pao by Paul Qui",
-      "summary": "An exclusive New Year's Eve prix fixe dining menu at Pao by Paul Qui, Faena Miami Beach, with an open bar throughout the evening and the midnight fireworks display.",
-      "starts_at": "2026-12-31T00:00:00+00:00",
-      "ends_at": "2027-01-01T00:00:00+00:00",
-      "all_day": false,
-      "venue": "Pao by Paul Qui at Faena Miami Beach",
-      "neighborhood": "Miami Beach",
-      "city": "Miami Beach",
-      "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "rsvp_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "image_url": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/NYE%20-%20Faena%20Header%20%281%29.png?h=8f74817f&amp;itok=-v5PwaE7",
-      "access": "public",
-      "industry": "hospitality",
-      "categories": [
-        "hospitality",
-        "luxury",
-        "nightlife"
-      ],
-      "access_tip": "Use the event booking link for public programming. For Faena Rose events, submit the official membership-interest form.",
-      "contact_url": "https://forms.rosemembers.faena.com/membership-interest",
-      "contact_email": null,
-      "ask_for": "Faena Miami Beach",
-      "score": 100,
-      "confidence": 0.98,
-      "why_it_matters": "Listed on Faena Miami Beach — luxury / hospitality keywords — at Pao by Paul Qui at Faena Miami Beach",
-      "source_id": "faena",
-      "source_name": "Faena Miami Beach",
-      "source_url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026",
-      "first_seen_at": "2026-12-29T20:36:35.610891+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 27,
-      "source_trail": [
-        {
-          "source_id": "faena",
-          "source_name": "Faena Miami Beach",
-          "seen_at": "2026-12-29T20:36:35.610891+00:00",
-          "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/new-years-eve-2026"
-        }
-      ]
-    },
-    {
-      "id": "32346ae81c655da431b44f970b0dbda477191943",
-      "title": "New Years Eve 2026 Prix-Fixe Dinner",
-      "summary": "Celebrate New Year's Eve with us on December 31, 2026! Enjoy a three-course menu available only on NYE. After 4:00 PM, the NYE prix fixe is the only dining option. Presale Price: $99.00++ per person (Reg. $120.00++ pp). Tax and gratuity are not included.\n\n\n\nFIRST COURSE (choice of): Spicy Tuna Crispy Rice; Pork Belly (Chef's Seasonal Topping); Charbroiled Oysters\n\n\n\nSECOND COURSE (choice of): Brown Sugar Crusted Alaskan Salmon, Sweet Chili Aioli, Roasted Potatoes, Garlic Sauteed Spinach; 10 oz P",
+      "id": "bf73d5b9b3ad2ab0f99ff038502802d4682f4a38",
+      "title": "New Year's Eve Dinner 2026",
+      "summary": "On December 31st we will be serving our menu, from our signature golden cotoletta to our classic pastas, shared antipasti and homemade desserts, in an atmosphere made for lingering conversations and joyful toasts. \n\nWhether you are starting the night with us or making Cotoletta your destination until the clock strikes midnight, we will be delighted to welcome you.\n\n\n\nReservations are highly recommended, as availability on New Year’s Eve is limited. For parties larger than 8 guests, please contac",
       "starts_at": "2026-12-31T16:00:00-05:00",
-      "ends_at": "2026-12-31T17:30:00-05:00",
+      "ends_at": "2026-12-31T23:00:00-05:00",
       "all_day": false,
-      "venue": "Chef Adrianne's Vineyard Restaurant and Bar",
+      "venue": "Cotoletta",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-prix-fixe-dinner-2026-12-31-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-prix-fixe-dinner-2026-12-31-6",
-      "image_url": "https://image.resy.com/3/003/2/98870/e53d8d89bcd392c74fc93205b4b2b7b4f8f5f4ff/jpg/640x360",
+      "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-dinner-2026-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-dinner-2026-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/94057/a9cf702b46a0e9035307afe7c7b4871344ab5863/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
       "categories": [
@@ -852,60 +616,19 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Chef Adrianne's Vineyard Restaurant and Bar",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Cotoletta",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-27T18:20:05.746193+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 98,
+      "first_seen_at": "2026-12-31T20:23:07.200227+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 0,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-27T18:20:05.746193+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-prix-fixe-dinner-2026-12-31-6"
-        }
-      ]
-    },
-    {
-      "id": "5b99dd6b8d9cfd026121ad09aaed138abfa15f17",
-      "title": "Midnight Pearls New Year's Eve",
-      "summary": "Seating is available starting at 5pm, we require a minimum spend deposit of $150 per person for the table which will be used towards your food and beverage. Please note your table is reserved for 2 hours and you may order a la carte.  Tax and service charge is not included in the minimum spend.   The minimum spend deposit must be used on the evening of your dinner, any balance is non-refundable. Please know we will hold your reservation for 10 minutes. After 10 minutes, the reservation will be r",
-      "starts_at": "2026-12-31T17:00:00-05:00",
-      "ends_at": "2026-12-31T19:00:00-05:00",
-      "all_day": false,
-      "venue": "Sexy Fish - Miami",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/midnight-pearls-new-year-s-eve-2026-12-31-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/midnight-pearls-new-year-s-eve-2026-12-31-6",
-      "image_url": "https://image.resy.com/3/003/2/69602/78bd24639252a2286ea3f681cbd988962da79429/jpg/640x360",
-      "access": "registration",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "hospitality"
-      ],
-      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
-      "contact_url": "https://resy.com/cities/miami-fl/events",
-      "contact_email": null,
-      "ask_for": "Restaurant events team via Resy",
-      "score": 100,
-      "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Sexy Fish - Miami",
-      "source_id": "resy_experiences",
-      "source_name": "Resy Experiences · Miami",
-      "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-30T20:01:19.555858+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 25,
-      "source_trail": [
-        {
-          "source_id": "resy_experiences",
-          "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-30T20:01:19.555858+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/midnight-pearls-new-year-s-eve-2026-12-31-6"
+          "seen_at": "2026-12-31T20:23:07.200227+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-dinner-2026-2026-12-31-6"
         }
       ]
     },
@@ -939,7 +662,7 @@
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
       "first_seen_at": "2026-12-28T23:10:42.740704+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": 70,
       "source_trail": [
         {
@@ -951,18 +674,18 @@
       ]
     },
     {
-      "id": "d1aa2d7755b3e405db8fe89be47b7c8db01e9d45",
-      "title": "New Year's Eve at Bellini",
-      "summary": "**New Year’s Eve at Bellini at Mr. C Miami Coconut Grove**\n\nAll dinners include a welcome glass of Prosecco.\n\nFirst / Second seating, per guest\n\nPrix-fixe dinner $340 / $380\nWith Laurent-Perrier $425 / $495\nWith Dom Pérignon $675 / $735\n*Champagne packages include one bottle to share for two guests.*\n\n**Amuse-bouche**\n\n**King Crab** with lemon zest\n\n**Appetizers**\n\n**Tuna Carpaccio** with crostino, crème fraîche, cucumber, chives and caviar. **Stracciatella di Puglia** with pistachios, basil cav",
+      "id": "15c7c1068a33e97920e5206f0344c5c516535a8e",
+      "title": "New Years Eve",
+      "summary": "Welcome 2027 with an unforgettable evening at Americana Kitchen. Enjoy live music and a festive atmosphere while exploring a selection of exclusive New Year's Eve culinary specials alongside our regular dinner menu.\n\nHighlights include:\n\nFoie Gras\n\nLobster Raviolis Brown Butter\n\nPoached Lobster Tail\n\nGrilled Lamb Rack\n\nTruffled Carbonara\n\nCaviar Service\n\n& Holiday Cocktail Specials\n\nTo view the full menu, please [click here.](https://www.americanakitchen.com/menus)",
       "starts_at": "2026-12-31T17:00:00-05:00",
-      "ends_at": "2026-12-31T19:00:00-05:00",
+      "ends_at": "2026-12-31T23:00:00-05:00",
       "all_day": false,
-      "venue": "Bellini Miami",
-      "neighborhood": "Coconut Grove",
-      "city": "Miami",
-      "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-at-bellini-2026-12-31-6",
-      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-at-bellini-2026-12-31-6",
-      "image_url": "https://image.resy.com/3/003/2/44969/2c5af58622e5da690a1008036743adf409b2ba3d/jpg/640x360",
+      "venue": "Americana Kitchen at Loews Coral Gables Hotel",
+      "neighborhood": "Coral Gables",
+      "city": "Coral Gables",
+      "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/65279/6faba47937df9f58dafcb631f55855899aba410a/jpg/640x360",
       "access": "registration",
       "industry": "culinary",
       "categories": [
@@ -975,19 +698,184 @@
       "ask_for": "Restaurant events team via Resy",
       "score": 100,
       "confidence": 0.9,
-      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Bellini Miami",
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Americana Kitchen at Loews Coral Gables Hotel",
       "source_id": "resy_experiences",
       "source_name": "Resy Experiences · Miami",
       "source_url": "https://resy.com/cities/miami-fl/events",
-      "first_seen_at": "2026-12-30T20:01:19.555897+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 25,
+      "first_seen_at": "2026-12-31T20:23:07.200326+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 1,
       "source_trail": [
         {
           "source_id": "resy_experiences",
           "source_name": "Resy Experiences · Miami",
-          "seen_at": "2026-12-30T20:01:19.555897+00:00",
-          "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-at-bellini-2026-12-31-6"
+          "seen_at": "2026-12-31T20:23:07.200326+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6"
+        }
+      ]
+    },
+    {
+      "id": "c506957aa3b4fe298fb670b4a19f32c39b7436be",
+      "title": "New Years Eve! 5pm Seating",
+      "summary": "Close out the year the Gold Standard way. Chef Ronnie and the team are serving two premium omakase experiences on New Year's Eve at 2201 Collins Avenue, Miami Beach. It's refined, luxurious and not your average omakase: pristine fish, hand-pressed nigiri and a few extravagant touches, allClose out the year the Gold Standard way. Chef Ronnie and the team are serving two premium omakase experiences on New Year's Eve at 2201 Collins Avenue, Miami Beach. It's refined, luxurious and not your average ",
+      "starts_at": "2026-12-31T17:00:00-05:00",
+      "ends_at": "2026-12-31T19:00:00-05:00",
+      "all_day": false,
+      "venue": "Gold Standard Sushi",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/81199/b83cd9fa3ea9c339317d977f23a4730e2f4aff8f/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Gold Standard Sushi",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-31T20:23:07.200292+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 1,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-31T20:23:07.200292+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-years-eve-2026-12-31-6"
+        }
+      ]
+    },
+    {
+      "id": "475bbf6bc643adee8847b0f8f09f8a15aa05dcdb",
+      "title": "New Year' Eve 2027- 1st Seating",
+      "summary": "This New Year’s Eve, GAIA presents an elegant celebration inspired by the allure of the alter ego.\n\nThe evening embraces a sense of intrigue and individuality, with a black-tie dress code elevated by daring details, distinctive silhouettes and statement accessories that reveal a different side of oneself.\n\nBeloved Greek-Mediterranean dishes from the à la carte menu remain at the heart of the experience, complemented by a vibrant and festive atmosphere that builds towards the midnight countdown. ",
+      "starts_at": "2026-12-31T17:30:00-05:00",
+      "ends_at": "2026-12-31T19:30:00-05:00",
+      "all_day": false,
+      "venue": "GAIA Miami",
+      "neighborhood": "Miami Beach",
+      "city": "Miami Beach",
+      "url": "https://resy.com/cities/miami-fl/events/new-year-eve-2027-1-st-seating-2026-12-31-6",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-year-eve-2027-1-st-seating-2026-12-31-6",
+      "image_url": "https://image.resy.com/3/003/2/95798/f07b99d2089cecde072a7f07344589ebd20ed01d/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at GAIA Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-31T20:23:07.200437+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 2,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-31T20:23:07.200437+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-year-eve-2027-1-st-seating-2026-12-31-6"
+        }
+      ]
+    },
+    {
+      "id": "ca947ee085938e4758553f824eda01c91581992d",
+      "title": "New Year's Eve - 1st Seating",
+      "summary": "Ring in the New Year with elegance and excitement at Osaka! Join us for an unforgettable evening of culinary delights, with our first seating available from **5:30 PM to 7:30 PM**, featuring our à la carte menu alongside specially curated New Year's Eve selections.\n\nYour **$200 per person ticket** includes a **complimentary promotional discount of up to $50 per guest toward food and beverages**, as well as **an 187 ml bottle of Moët & Chandon per guest**. Any remaining balance will be settled at",
+      "starts_at": "2026-12-31T17:30:00-05:00",
+      "ends_at": "2026-12-31T20:30:00-05:00",
+      "all_day": false,
+      "venue": "Osaka Nikkei Miami",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-1-st-seating-2026-12-31-7",
+      "rsvp_url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-1-st-seating-2026-12-31-7",
+      "image_url": "https://image.resy.com/3/003/2/68381/baf9820d8ca4b1ee5527f022dbde9d8e94a89e33/jpg/640x360",
+      "access": "registration",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality"
+      ],
+      "access_tip": "Book on Resy as soon as listings drop — guest-chef nights often sell out the same week.",
+      "contact_url": "https://resy.com/cities/miami-fl/events",
+      "contact_email": null,
+      "ask_for": "Restaurant events team via Resy",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "Listed on Resy Experiences — book before hotel calendars catch it — luxury / hospitality keywords — at Osaka Nikkei Miami",
+      "source_id": "resy_experiences",
+      "source_name": "Resy Experiences · Miami",
+      "source_url": "https://resy.com/cities/miami-fl/events",
+      "first_seen_at": "2026-12-31T20:23:07.200451+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 2,
+      "source_trail": [
+        {
+          "source_id": "resy_experiences",
+          "source_name": "Resy Experiences · Miami",
+          "seen_at": "2026-12-31T20:23:07.200451+00:00",
+          "url": "https://resy.com/cities/miami-fl/events/new-year-s-eve-1-st-seating-2026-12-31-7"
+        }
+      ]
+    },
+    {
+      "id": "766b7ba5c246eb318fc5552c550198ac0a37a8aa",
+      "title": "The Model Club x La Dolce Vita: New Year's Day edition",
+      "summary": "",
+      "starts_at": "2027-01-01T20:00:00-05:00",
+      "ends_at": "2027-01-01T23:30:00-05:00",
+      "all_day": false,
+      "venue": "Serafina Downtown Miami | Italian Restaurant & Wine Bar",
+      "neighborhood": "Miami",
+      "city": "Miami",
+      "url": "https://luma.com/62yw32nx",
+      "rsvp_url": "https://luma.com/62yw32nx",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/0f/4607257a-500a-448c-9cd2-d3f000b9d30c.png",
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "culinary",
+        "hospitality",
+        "networking"
+      ],
+      "access_tip": "Chef collabs and restaurant pop-ups often sell out same-day — reserve on Luma or call the venue directly.",
+      "contact_url": null,
+      "contact_email": null,
+      "ask_for": "Simisola Lawal, Liv Brooklyn, The Mr Coleman",
+      "score": 100,
+      "confidence": 0.9,
+      "why_it_matters": "From Luma Miami · Food & Chef — luxury / hospitality keywords — at Serafina Downtown Miami | Italian Restaurant & Wine Bar",
+      "source_id": "luma_culinary_miami",
+      "source_name": "Luma Miami · Food & Chef",
+      "source_url": "https://luma.com/miami",
+      "first_seen_at": "2026-12-31T20:23:05.600455+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 28,
+      "source_trail": [
+        {
+          "source_id": "luma_culinary_miami",
+          "source_name": "Luma Miami · Food & Chef",
+          "seen_at": "2026-12-31T20:23:05.600455+00:00",
+          "url": "https://luma.com/62yw32nx"
         }
       ]
     },
@@ -1022,7 +910,7 @@
       "source_name": "The Backgammon Society",
       "source_url": "https://www.thebackgammonsociety.com/",
       "first_seen_at": "2026-12-22T19:47:42.254512+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": 700,
       "source_trail": [
         {
@@ -1064,7 +952,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-30T18:23:37.970494+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1105,7 +993,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-10T03:54:37.308656+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": 517,
       "source_trail": [
         {
@@ -1147,7 +1035,7 @@
       "source_name": "Eater Miami",
       "source_url": "https://miami.eater.com/rss/index.xml",
       "first_seen_at": "2026-10-12T21:28:12.732047+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1159,59 +1047,17 @@
       ]
     },
     {
-      "id": "144c843948f2e9fd5e5306f37175afb8383b8e2d",
-      "title": "Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
-      "summary": "Favorite Event Dinner hosted by Stefano Secchi and Salvatore Martone February 25, 2027 7:00 PM",
-      "starts_at": "2027-02-25T00:00:00+00:00",
-      "ends_at": null,
-      "all_day": false,
-      "venue": "",
-      "neighborhood": "Miami",
-      "city": "Miami",
-      "url": "https://sobewff.org/events/seia/",
-      "rsvp_url": "https://sobewff.org/events/seia/",
-      "image_url": null,
-      "access": "public",
-      "industry": "culinary",
-      "categories": [
-        "culinary",
-        "luxury",
-        "networking"
-      ],
-      "access_tip": "Buy or reserve only through the official SOBEWFF event page; high-demand dinners sell out early.",
-      "contact_url": "https://sobewff.org/events/",
-      "contact_email": null,
-      "ask_for": "",
-      "score": 82,
-      "confidence": 0.8,
-      "why_it_matters": "From SOBEWFF — luxury / hospitality keywords",
-      "source_id": "sobewff",
-      "source_name": "SOBEWFF",
-      "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-12-30T20:01:18.325264+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 1347,
-      "source_trail": [
-        {
-          "source_id": "sobewff",
-          "source_name": "SOBEWFF",
-          "seen_at": "2026-12-30T20:01:18.325264+00:00",
-          "url": "https://sobewff.org/events/seia/"
-        }
-      ]
-    },
-    {
-      "id": "3a3a3a22f4607d5499f94fc954bcc7daffcb13a4",
-      "title": "Dinner hosted by David Shim of COTE part of The New York Times Dinner Series February 26, 2027 7:00 PM",
-      "summary": "Favorite Event Dinner hosted by David Shim of COTE part of The New York Times Dinner Series February 26, 2027 7:00 PM",
+      "id": "209c344c85dfd0f7294562c53bf0f20e7b7d8d20",
+      "title": "Dinner hosted by Richard Blais, Jose Enrique and Gian Morales February 26, 2027 7:00 PM",
+      "summary": "Favorite Event Dinner hosted by Richard Blais, Jose Enrique and Gian Morales February 26, 2027 7:00 PM",
       "starts_at": "2027-02-26T00:00:00+00:00",
       "ends_at": null,
       "all_day": false,
       "venue": "",
       "neighborhood": "Miami",
       "city": "Miami",
-      "url": "https://sobewff.org/events/cote/",
-      "rsvp_url": "https://sobewff.org/events/cote/",
+      "url": "https://sobewff.org/events/pauline/",
+      "rsvp_url": "https://sobewff.org/events/pauline/",
       "image_url": null,
       "access": "public",
       "industry": "culinary",
@@ -1230,15 +1076,57 @@
       "source_id": "sobewff",
       "source_name": "SOBEWFF",
       "source_url": "https://corporate.sobewff.org/",
-      "first_seen_at": "2026-12-30T20:01:18.325049+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
-      "lead_hours": 1371,
+      "first_seen_at": "2026-12-31T20:23:05.147468+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 1347,
       "source_trail": [
         {
           "source_id": "sobewff",
           "source_name": "SOBEWFF",
-          "seen_at": "2026-12-30T20:01:18.325049+00:00",
-          "url": "https://sobewff.org/events/cote/"
+          "seen_at": "2026-12-31T20:23:05.147468+00:00",
+          "url": "https://sobewff.org/events/pauline/"
+        }
+      ]
+    },
+    {
+      "id": "7528488b59f3b69ae9b0ed02657e3a571e1327a5",
+      "title": "Backgammon Society — Edition Hotel Miami Beach",
+      "summary": "Official Backgammon Society Miami tournament at Edition Hotel Miami Beach.",
+      "starts_at": "2027-02-11T19:00:00-05:00",
+      "ends_at": null,
+      "all_day": false,
+      "venue": "Edition Hotel Miami Beach",
+      "neighborhood": "Miami Beach",
+      "city": "Miami",
+      "url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach",
+      "rsvp_url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach",
+      "image_url": "https://budyxfmlimzpkgcjzmbi.supabase.co/storage/v1/object/public/tournament-images/c9b809b9-e32a-45e8-8cea-3dd8f0d93e28/0afeddfcba26e223c69d5fb3f5edaa99a0ea15fb6513f9e79a81503bc66702b8.png",
+      "access": "registration",
+      "industry": "sports",
+      "categories": [
+        "hospitality",
+        "networking",
+        "sports"
+      ],
+      "access_tip": "Register on the official Backgammon Society tournament page. For members-club venues, ask the tournament host and the venue membership or concierge team.",
+      "contact_url": "https://www.thebackgammonsociety.com/",
+      "contact_email": null,
+      "ask_for": "The Backgammon Society",
+      "score": 80,
+      "confidence": 0.9,
+      "why_it_matters": "From The Backgammon Society — luxury / hospitality keywords — at Edition Hotel Miami Beach",
+      "source_id": "backgammon_society",
+      "source_name": "The Backgammon Society",
+      "source_url": "https://www.thebackgammonsociety.com/",
+      "first_seen_at": "2026-12-31T20:23:12.119672+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": 1011,
+      "source_trail": [
+        {
+          "source_id": "backgammon_society",
+          "source_name": "The Backgammon Society",
+          "seen_at": "2026-12-31T20:23:12.119672+00:00",
+          "url": "https://www.thebackgammonsociety.com/tournaments/miami/edition-hotel-miami-beach"
         }
       ]
     },
@@ -1272,7 +1160,7 @@
       "source_name": "The Standard Spa Miami Beach",
       "source_url": "https://www.standardhotels.com/happenings",
       "first_seen_at": "2026-12-16T06:19:07.280097+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": 370,
       "source_trail": [
         {
@@ -1313,7 +1201,7 @@
       "source_name": "World Red Eye",
       "source_url": "https://worldredeye.com/feed/",
       "first_seen_at": "2026-12-29T20:36:33.327594+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": null,
       "source_trail": [
         {
@@ -1321,6 +1209,47 @@
           "source_name": "World Red Eye",
           "seen_at": "2026-12-29T20:36:33.327594+00:00",
           "url": "https://worldredeye.com/2026/12/wre-news-sipguzzle-x-the-joyce-presented-by-dorsia-in-miami-beach-january-7-9/"
+        }
+      ]
+    },
+    {
+      "id": "4327c119fe8a052a6f9bf4daaa82d472478bb9a2",
+      "title": "Pizza Studio Tamaki Preview in North Beach",
+      "summary": "Miami Beach, FL - December 28, 2026 - Opening early January 2027, Pizza Studio Tamaki (PST), one of Japan’s most celebrated pizzerias, is bringing its internationally acclaimed Tokyo-style pizza to Miami Beach. Founded by award-winning Chef Tsubasa Tamaki, PST is renowned for its signature flour blend and distinctive Japanese approach to pizza-making. Seth Browarnik, Lauren Gnazzo and Andre Sakhai hosted an exclusive",
+      "starts_at": null,
+      "ends_at": null,
+      "all_day": false,
+      "venue": "",
+      "neighborhood": "Miami Beach",
+      "city": "Miami",
+      "url": "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/",
+      "rsvp_url": "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/",
+      "image_url": null,
+      "access": "public",
+      "industry": "culinary",
+      "categories": [
+        "editorial",
+        "nightlife"
+      ],
+      "access_tip": "Open the official source for current admission details. Reserve early if a booking option is shown.",
+      "contact_url": "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/",
+      "contact_email": null,
+      "ask_for": "The host or sponsor named in the World Red Eye article",
+      "score": 67,
+      "confidence": 0.5,
+      "why_it_matters": "World Red Eye coverage (often same-day / post-event) — networking keywords",
+      "source_id": "world_red_eye",
+      "source_name": "World Red Eye",
+      "source_url": "https://worldredeye.com/feed/",
+      "first_seen_at": "2026-12-31T20:22:59.032114+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
+      "lead_hours": null,
+      "source_trail": [
+        {
+          "source_id": "world_red_eye",
+          "source_name": "World Red Eye",
+          "seen_at": "2026-12-31T20:22:59.032114+00:00",
+          "url": "https://worldredeye.com/2026/12/pizza-studio-tamaki-preview-in-north-beach/"
         }
       ]
     },
@@ -1355,7 +1284,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-21T21:25:47.124258+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": 746,
       "source_trail": [
         {
@@ -1397,7 +1326,7 @@
       "source_name": "Backgammon Social Miami",
       "source_url": "https://luma.com/backgammonsocialmiami",
       "first_seen_at": "2026-12-23T19:26:41.057990+00:00",
-      "last_seen_at": "2026-12-30T20:01:35.821418+00:00",
+      "last_seen_at": "2026-12-31T20:23:22.560058+00:00",
       "lead_hours": 364,
       "source_trail": [
         {
